@@ -1,0 +1,656 @@
+{
+    "com.smartisanos.appstore": {
+        "name": "应用商店",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.appstore.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.appstore_2.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.appstore_3.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.appstore_4.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.android.gallery3d": {
+        "name": "相册",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.android.gallery3d.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.android.gallery3d_2.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.android.gallery3d_3.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.music": {
+        "name": "音乐",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.music.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.android.camera2": {
+        "name": "相机",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.android.camera2_extra.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.android.camera2_jianguopro3.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.android.camera2_m1.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.android.camera2_r1.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.android.camera2_r2.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.android.camera2_t1.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.android.camera2_u1.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.calendar": {
+        "name": "日历",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.calendar.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.android.settings": {
+        "name": "设置",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.android.settings.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.calculator": {
+        "name": "计算器",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.calculator.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.gamestore": {
+        "name": "游戏中心",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.gamestore.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.gamestore_2.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.recorder": {
+        "name": "录音机",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.recorder.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.recorder_old.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.android.email": {
+        "name": "邮件",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.android.email.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.clock": {
+        "name": "时钟",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.clock.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.weather": {
+        "name": "天气",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.weather.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.weather_2.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.weather_extra.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.weather_extra_2.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisan.reader": {
+        "name": "锤子阅读",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisan.reader.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisan.reader_2.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisan.reader_3.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisan.reader_4.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisan.reader_5.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisan.reader_6.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.cloudsync": {
+        "name": "欢喜云服务",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.cloudsync.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.ideapills": {
+        "name": "闪念胶囊",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.ideapills.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.wallet": {
+        "name": "卡包",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.wallet.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.wallet_extra.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.security": {
+        "name": "手机管理",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.security.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.notes": {
+        "name": "便签",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.notes.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.notes_extra.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.notes_old.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisan.bbs": {
+        "name": "锤子科技论坛",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisan.bbs.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.filemanager": {
+        "name": "文件管理器",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.filemanager.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.android.contacts": {
+        "name": "电话",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.android.contacts.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.android.contacts_extra.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.android.contacts_old.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.browser": {
+        "name": "浏览器",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.browser.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.browser_old.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.android.mms": {
+        "name": "短信",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.android.mms.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.android.mms_old.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.sidebar": {
+        "name": "一步",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.sidebar.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.sidebar_3.7.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.quicksearch": {
+        "name": "搜索",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.quicksearch.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.screenrecorder": {
+        "name": "屏幕录像",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.screenrecorder.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.screenrecorder_2.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.screenrecorder_3.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.smartfolder.aoa": {
+        "name": "HandShake",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.smartfolder.aoa.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisan.smartisanstore": {
+        "name": "锤子商城",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisan.smartisanstore.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.videoplayerproject": {
+        "name": "视频播放器",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.videoplayerproject.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.compass": {
+        "name": "指南针",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.compass.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.compass_old.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.handinhand": {
+        "name": "远程协助",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.handinhand.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.textboom": {
+        "name": "大爆炸",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.textboom.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.writer": {
+        "name": "写作 Beta",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.writer.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.whiteboard": {
+        "name": "白板",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.whiteboard.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.handbook": {
+        "name": "使用手册",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.handbook.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.handbook_extra.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.handbook_extra_2.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.handbook_extra_3.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.perspective": {
+        "name": "无限屏 (Beta)",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.perspective.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.android.fmradio": {
+        "name": "调频收音机",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.android.fmradio.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.bullet.messenger": {
+        "name": "子弹短信",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.bullet.messenger.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.bullet.messenger_new.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.yozo.sts.office.pg": {
+        "name": "坚果Office",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.yozo.sts.office.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.yozo.sts.office.pg.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.yozo.sts.office.ss.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.yozo.sts.office.wp.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisan.drivingmode": {
+        "name": "锤子驾驶",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisan.drivingmode.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.lbt.gms": {
+        "name": "谷歌服务下载器",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.lbt.gms.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisan.muse": {
+        "name": "大卫和希瑞",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisan.muse.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisan.muse_2.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.bug2go": {
+        "name": "用户反馈",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.bug2go.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.cleaner": {
+        "name": "垃圾清理",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.cleaner.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.desktop": {
+        "name": "桌面",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.desktop.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.ime": {
+        "name": "Smartisan输入法",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.ime.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.security.ime.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.mover": {
+        "name": "转至锤子",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.mover.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.support": {
+        "name": "锤子服务",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.support.png",
+                "comment": ""
+            }
+        ]
+    },
+    "com.smartisanos.tpassword": {
+        "name": "密码钥匙",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.tpassword.png",
+                "comment": ""
+            }
+        ]
+    }
+}
