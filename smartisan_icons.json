@@ -14628,5 +14628,59 @@
             "logo": "http://icon.smartisan.com/drawable/com.tencent.tmgp.carrot2/icon.png",
             "md5": "http://icon.smartisan.com/info/com.tencent.tmgp.carrot2/icon.xml"
         }
+    ],
+    "com.skytouch.monument.hk": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.skytouch.monument.hk/icon_provided_by_smartisan.png",
+            "md5": "http://icon.smartisan.com/info/com.skytouch.monument.hk/icon_provided_by_smartisan.xml"
+        }
+    ],
+    "com.htc.videohub.ui": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.htc.videohub.ui/icon_provided_by_smartisan.png",
+            "md5": "http://icon.smartisan.com/info/com.htc.videohub.ui/icon_provided_by_smartisan.xml"
+        }
+    ],
+    "com.sohuott.tv.vod": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.sohuott.tv.vod/com.sohuott.tv.vod.png",
+            "md5": "http://icon.smartisan.com/info/com.sohuott.tv.vod/com.sohuott.tv.vod.xml"
+        }
+    ],
+    "com.pptv.tvsports": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.pptv.tvsports/com.pptv.tvsports.png",
+            "md5": "http://icon.smartisan.com/info/com.pptv.tvsports/com.pptv.tvsports.xml"
+        }
+    ],
+    "com.pplive.androidxl": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.pplive.androidxl/com.pplive.androidxl.png",
+            "md5": "http://icon.smartisan.com/info/com.pplive.androidxl/com.pplive.androidxl.xml"
+        }
+    ],
+    "com.douyu.xl.douyutv": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.douyu.xl.douyutv/com.douyu.xl.douyutv.png",
+            "md5": "http://icon.smartisan.com/info/com.douyu.xl.douyutv/com.douyu.xl.douyutv.xml"
+        }
+    ],
+    "com.changba.sd": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.changba.sd/com.changba.sd.png",
+            "md5": "http://icon.smartisan.com/info/com.changba.sd/com.changba.sd.xml"
+        }
+    ],
+    "com.ktcp.video": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.ktcp.video/com.ktcp.video.png",
+            "md5": "http://icon.smartisan.com/info/com.ktcp.video/com.ktcp.video.xml"
+        }
+    ],
+    "com.xiaodianshi.tv.yst": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.xiaodianshi.tv.yst/com.xiaodianshi.tv.yst.png",
+            "md5": "http://icon.smartisan.com/info/com.xiaodianshi.tv.yst/com.xiaodianshi.tv.yst.xml"
+        }
     ]
 }

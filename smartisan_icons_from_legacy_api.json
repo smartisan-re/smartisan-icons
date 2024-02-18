@@ -12940,5 +12940,59 @@
         "file": "icon_provided_by_smartisan.png",
         "md5": "19e416c3dbb6891528d51f36ccc7ee80",
         "last_update_time": "2017-01-03 16:35:51"
+    },
+    "com.htc.videohub.ui": {
+        "package": "com.htc.videohub.ui",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "b56d567920d726f196ce08308c7b13db",
+        "last_update_time": "2015-12-28 11:58:04"
+    },
+    "com.skytouch.monument.hk": {
+        "package": "com.skytouch.monument.hk",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "c6f4c391df7d1207c123f64a82fc3c72",
+        "last_update_time": "2015-12-29 11:47:38"
+    },
+    "com.ktcp.video": {
+        "package": "com.ktcp.video",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "8ac3c1b02460357b3186ae10ee822227",
+        "last_update_time": "2021-04-26 09:36:24"
+    },
+    "com.xiaodianshi.tv.yst": {
+        "package": "com.xiaodianshi.tv.yst",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "519669f2f11bc750802cd8dd08f8b5d7",
+        "last_update_time": "2021-04-26 09:36:24"
+    },
+    "com.douyu.xl.douyutv": {
+        "package": "com.douyu.xl.douyutv",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "9612ceb9a47c44944f956d69fe8e2f55",
+        "last_update_time": "2021-05-23 11:56:57"
+    },
+    "com.pplive.androidxl": {
+        "package": "com.pplive.androidxl",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "9d27ab6c704aba5486b2f2c4fd2809be",
+        "last_update_time": "2021-05-23 11:56:57"
+    },
+    "com.pptv.tvsports": {
+        "package": "com.pptv.tvsports",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "2fc91aa4ef1b68d4f562aed2f7d0be8b",
+        "last_update_time": "2021-05-23 11:56:57"
+    },
+    "com.changba.sd": {
+        "package": "com.changba.sd",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "08f5a89dfa041857f30f6fe4dfbc5a5f",
+        "last_update_time": "2021-05-23 11:56:57"
+    },
+    "com.sohuott.tv.vod": {
+        "package": "com.sohuott.tv.vod",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "8ae909599388fdd2581c69ea1be80484",
+        "last_update_time": "2021-05-23 11:56:57"
     }
 }

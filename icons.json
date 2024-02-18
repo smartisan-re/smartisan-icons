@@ -29,7 +29,7 @@
         ]
     },
     "com.shutterstock.consumer": {
-        "name": "",
+        "name": "Shutterstock",
         "icons": [
             {
                 "md5": "892fe7a0219afa1bb5c194a37b517155",
@@ -3517,7 +3517,7 @@
         ]
     },
     "com.ustwo.monumentvalley": {
-        "name": "纪念碑谷",
+        "name": "纪念碑谷完美版",
         "icons": [
             {
                 "md5": "c6f4c391df7d1207c123f64a82fc3c72",
@@ -6261,7 +6261,7 @@
         ]
     },
     "wenhr.Mcdonalds": {
-        "name": "麦当劳优惠券",
+        "name": "麦当劳优惠券完美版",
         "icons": [
             {
                 "md5": "31c3db4c0390833bb5909bec5a430053",
@@ -8682,7 +8682,7 @@
         ]
     },
     "com.zynga.fatpebble.clayjam": {
-        "name": "粘土世界",
+        "name": "粘土世界 完美版",
         "icons": [
             {
                 "md5": "0fbbe6c6b4c917f524f3e28bf9991380",
@@ -10811,7 +10811,7 @@
         ]
     },
     "com.westriversw.RWS": {
-        "name": "退休巫师的故事",
+        "name": "退休巫师的故事 完美版",
         "icons": [
             {
                 "md5": "ced763b85637bff71e171e9c21392f88",
@@ -19987,7 +19987,7 @@
         ]
     },
     "com.lasoo.android.target": {
-        "name": "",
+        "name": "Target",
         "icons": [
             {
                 "md5": "b149fbeb1252594a322724b5827c4fc3",
@@ -20676,7 +20676,7 @@
         ]
     },
     "com.kakapo.freeslots": {
-        "name": "",
+        "name": "Slots Fever",
         "icons": [
             {
                 "md5": "579eab928ab83caab5977a61dc2b0731",
@@ -23945,7 +23945,7 @@
         ]
     },
     "com.gameloft.android.ANMP.GloftM4HM": {
-        "name": "现代战争4",
+        "name": "现代战争4完美版",
         "icons": [
             {
                 "md5": "7dd4242d165de51d7fa4c89179d1b956",
@@ -26828,7 +26828,7 @@
         ]
     },
     "com.crossfield.namsterlife": {
-        "name": "仓鼠的日常",
+        "name": "仓鼠的日常 完美版",
         "icons": [
             {
                 "md5": "c54861a661fcc47b9731de55d534158e",
@@ -36121,7 +36121,7 @@
         ]
     },
     "com.bytedance.ee.feishu.docs": {
-        "name": "",
+        "name": "飞书文档",
         "icons": [
             {
                 "md5": "1d81142f38249256e1fba838d0d8b098",
@@ -36138,7 +36138,7 @@
         ]
     },
     "com.ss.android.ugc.live": {
-        "name": "",
+        "name": "抖音火山版",
         "icons": [
             {
                 "md5": "520ce0c74d9b48f2f8a61a1b7915207d",
@@ -36149,7 +36149,7 @@
         ]
     },
     "com.gitvdemo.video": {
-        "name": "",
+        "name": "银河·奇异果",
         "icons": [
             {
                 "md5": "3f89f5c326927fd3e1c9ded18dd8684b",
@@ -36160,7 +36160,7 @@
         ]
     },
     "com.tencent.tmgp.yongyong.mrzh": {
-        "name": "",
+        "name": "明日之后",
         "icons": [
             {
                 "md5": "a47c01d0767e1fa9049ae768446b0a5e",
@@ -36171,7 +36171,7 @@
         ]
     },
     "com.yinhan.hunter.tx": {
-        "name": "",
+        "name": "时空猎人",
         "icons": [
             {
                 "md5": "5db50a220e4b4c63131e8c01d86cddfc",
@@ -36193,7 +36193,7 @@
         ]
     },
     "jp.radiko.Player": {
-        "name": "",
+        "name": "radiko.jp for Android",
         "icons": [
             {
                 "md5": "41bf9e7bcb9b9476f1e937ee22cf3c0c",
@@ -36204,7 +36204,7 @@
         ]
     },
     "com.locojoy.punchbox.immt.a.chs.wdj": {
-        "name": "",
+        "name": "我叫MT",
         "icons": [
             {
                 "md5": "96c39e882ebca157b29c4010d27288f0",
@@ -36215,7 +36215,7 @@
         ]
     },
     "com.ss.android.lark": {
-        "name": "",
+        "name": "飞书",
         "icons": [
             {
                 "md5": "f5b3b089ba73b9c847b6e57a7e17ebf4",
@@ -36226,7 +36226,7 @@
         ]
     },
     "com.locojoy.immt_a_chs": {
-        "name": "",
+        "name": "我叫MT",
         "icons": [
             {
                 "md5": "96c39e882ebca157b29c4010d27288f0",
@@ -36237,7 +36237,7 @@
         ]
     },
     "com.usatoday.android": {
-        "name": "",
+        "name": "USA Today Classroom",
         "icons": [
             {
                 "md5": "6b89f4af7e8b1aeb852d1e91f0aed484",
@@ -36248,7 +36248,7 @@
         ]
     },
     "com.diandian": {
-        "name": "",
+        "name": "点点",
         "icons": [
             {
                 "md5": "322e36c452817ada90784d30fcd40d07",
@@ -36259,7 +36259,7 @@
         ]
     },
     "com.locojoy.immt.a.chs": {
-        "name": "",
+        "name": "我叫MT",
         "icons": [
             {
                 "md5": "96c39e882ebca157b29c4010d27288f0",
@@ -36270,7 +36270,7 @@
         ]
     },
     "com.ubisoft.rayman.fiestarun.cn.wdj": {
-        "name": "",
+        "name": "雷曼嘉年华",
         "icons": [
             {
                 "md5": "1a9c5ecdbebef84ef093544619dd1a89",
@@ -36281,7 +36281,7 @@
         ]
     },
     "zhongxinjiantou.szkingdom.android.phone": {
-        "name": "",
+        "name": "中信建投通用版",
         "icons": [
             {
                 "md5": "ecc9341f92f1623e96d3023e47957e25",
@@ -36292,7 +36292,7 @@
         ]
     },
     "com.szzx.pvzsuper.wdj": {
-        "name": "",
+        "name": "植物大战全明星",
         "icons": [
             {
                 "md5": "19e416c3dbb6891528d51f36ccc7ee80",
@@ -36303,7 +36303,7 @@
         ]
     },
     "hugh.android.app.gushi": {
-        "name": "",
+        "name": "成语故事",
         "icons": [
             {
                 "md5": "90ffe508bb07e1f24c9af498b521adc7",
@@ -36314,7 +36314,7 @@
         ]
     },
     "com.volvapps.ef3.x.wdj": {
-        "name": "",
+        "name": "现代空战3D",
         "icons": [
             {
                 "md5": "2caa8c45a7e121675beb7389628f5182",
@@ -36325,7 +36325,7 @@
         ]
     },
     "sh.lilith.dgame.wdj": {
-        "name": "",
+        "name": "小冰冰传奇",
         "icons": [
             {
                 "md5": "20ba8aff424c13d30afa74ffbfda5e73",
@@ -36336,7 +36336,7 @@
         ]
     },
     "com.tencent.tmgp.ldxy2": {
-        "name": "",
+        "name": "乱斗西游2",
         "icons": [
             {
                 "md5": "dd344de825035c911ccdca24649bd9f0",
@@ -36347,7 +36347,7 @@
         ]
     },
     "com.tencent.tmgp.carrot2": {
-        "name": "",
+        "name": "保卫萝卜2",
         "icons": [
             {
                 "md5": "d6dde8fc9044ce1d6c6a2ab461b55e3d",
@@ -36358,7 +36358,7 @@
         ]
     },
     "com.cungu.callrecorder.ui": {
-        "name": "",
+        "name": "匹诺曹通话录音",
         "icons": [
             {
                 "filename": "icons_0.9.9.3/com_cungu_callrecorder_ui_icon.png",
@@ -36369,7 +36369,7 @@
         ]
     },
     "com.meizu.flyme.find": {
-        "name": "",
+        "name": "查找手机",
         "icons": [
             {
                 "filename": "icons_t1-1.1.0-2014092818/com_meizu_flyme_find_icon.png",
@@ -36386,7 +36386,7 @@
         ]
     },
     "com.baidu.bus": {
-        "name": "",
+        "name": "百度公交",
         "icons": [
             {
                 "filename": "icons_t1-1.1.0-2014092818/com_baidu_bus_icon.png",
@@ -36397,7 +36397,7 @@
         ]
     },
     "com.dns.portals.package2312": {
-        "name": "",
+        "name": "拉手网",
         "icons": [
             {
                 "filename": "icons_t1-1.1.0-2014092818/com_dns_portals_package2312_icon.png",
@@ -36408,7 +36408,7 @@
         ]
     },
     "com.google.android.GoogleCamera": {
-        "name": "",
+        "name": "谷歌相机",
         "icons": [
             {
                 "filename": "icons_t1-1.1.0-2014092818/com_google_android_GoogleCamera_icon.png",
@@ -36419,7 +36419,7 @@
         ]
     },
     "com.groupon.dev": {
-        "name": "",
+        "name": "Groupon",
         "icons": [
             {
                 "filename": "icons_t1-1.1.0-2014092818/com_groupon_dev_icon.png",
@@ -36430,7 +36430,7 @@
         ]
     },
     "com.iflytek.speechcloud": {
-        "name": "",
+        "name": "讯飞语音+",
         "icons": [
             {
                 "filename": "icons_t1-1.1.0-2014092818/com_iflytek_speechcloud_icon.png",
@@ -36441,7 +36441,7 @@
         ]
     },
     "com.kuxun.scliang.travel": {
-        "name": "",
+        "name": "酷讯旅游宝典",
         "icons": [
             {
                 "filename": "icons_t1-1.1.0-2014092818/com_kuxun_scliang_travel_icon.png",
@@ -36452,7 +36452,7 @@
         ]
     },
     "com.zst.flight": {
-        "name": "",
+        "name": "爱飞行机票",
         "icons": [
             {
                 "filename": "icons_t1-1.1.0-2014092818/com_zst_flight_icon.png",
@@ -36463,7 +36463,7 @@
         ]
     },
     "cz.rosada.st": {
-        "name": "",
+        "name": "Sx Speed Tests",
         "icons": [
             {
                 "filename": "icons_t1-1.1.0-2014092818/cz_rosada_st_icon.png",
@@ -36474,7 +36474,7 @@
         ]
     },
     "Doit.im": {
-        "name": "",
+        "name": "Doit.im",
         "icons": [
             {
                 "filename": "icons_t1-1.1.0-2014092818/Doit_im_icon.png",
@@ -36485,13 +36485,112 @@
         ]
     },
     "jianshu.io.app": {
-        "name": "",
+        "name": "简书",
         "icons": [
             {
                 "filename": "icons_t1-1.1.0-2014092818/jianshu_io_app_icon.png",
                 "md5": "c10b52df978bb210b209eedaf51c955e",
                 "last_update_time": "2014-09-28 18:00:00",
                 "from": "rom_t1-1.1.0-2014092818"
+            }
+        ]
+    },
+    "com.skytouch.monument.hk": {
+        "name": "纪念碑谷HK",
+        "icons": [
+            {
+                "md5": "c6f4c391df7d1207c123f64a82fc3c72",
+                "last_update_time": "2015-12-29 11:47:38",
+                "from": "api",
+                "filename": "icons/c6f4c391df7d1207c123f64a82fc3c72.png"
+            }
+        ]
+    },
+    "com.htc.videohub.ui": {
+        "name": "HTC Sense TV",
+        "icons": [
+            {
+                "md5": "b56d567920d726f196ce08308c7b13db",
+                "last_update_time": "2015-12-28 11:58:04",
+                "from": "api",
+                "filename": "icons/b56d567920d726f196ce08308c7b13db.png"
+            }
+        ]
+    },
+    "com.sohuott.tv.vod": {
+        "name": "搜狐视频TV版",
+        "icons": [
+            {
+                "md5": "8ae909599388fdd2581c69ea1be80484",
+                "last_update_time": "2021-05-23 11:56:57",
+                "from": "api",
+                "filename": "icons/8ae909599388fdd2581c69ea1be80484.png"
+            }
+        ]
+    },
+    "com.pptv.tvsports": {
+        "name": "PP体育",
+        "icons": [
+            {
+                "md5": "2fc91aa4ef1b68d4f562aed2f7d0be8b",
+                "last_update_time": "2021-05-23 11:56:57",
+                "from": "api",
+                "filename": "icons/2fc91aa4ef1b68d4f562aed2f7d0be8b.png"
+            }
+        ]
+    },
+    "com.pplive.androidxl": {
+        "name": "CIBN聚精彩",
+        "icons": [
+            {
+                "md5": "9d27ab6c704aba5486b2f2c4fd2809be",
+                "last_update_time": "2021-05-23 11:56:57",
+                "from": "api",
+                "filename": "icons/9d27ab6c704aba5486b2f2c4fd2809be.png"
+            }
+        ]
+    },
+    "com.douyu.xl.douyutv": {
+        "name": "斗鱼TV",
+        "icons": [
+            {
+                "md5": "9612ceb9a47c44944f956d69fe8e2f55",
+                "last_update_time": "2021-05-23 11:56:57",
+                "from": "api",
+                "filename": "icons/9612ceb9a47c44944f956d69fe8e2f55.png"
+            }
+        ]
+    },
+    "com.changba.sd": {
+        "name": "唱吧HD",
+        "icons": [
+            {
+                "md5": "08f5a89dfa041857f30f6fe4dfbc5a5f",
+                "last_update_time": "2021-05-23 11:56:57",
+                "from": "api",
+                "filename": "icons/08f5a89dfa041857f30f6fe4dfbc5a5f.png"
+            }
+        ]
+    },
+    "com.ktcp.video": {
+        "name": "腾讯视频·云视听",
+        "icons": [
+            {
+                "md5": "8ac3c1b02460357b3186ae10ee822227",
+                "last_update_time": "2021-04-26 09:36:24",
+                "from": "api",
+                "filename": "icons/8ac3c1b02460357b3186ae10ee822227.png"
+            }
+        ]
+    },
+    "com.xiaodianshi.tv.yst": {
+        "name": "云视听小电视",
+        "icons": [
+            {
+                "md5": "519669f2f11bc750802cd8dd08f8b5d7",
+                "last_update_time": "2021-04-26 09:36:24",
+                "from": "api",
+                "filename": "icons/519669f2f11bc750802cd8dd08f8b5d7.png"
             }
         ]
     }
