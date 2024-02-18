@@ -258,7 +258,7 @@
         ]
     },
     "com.google.android.gms": {
-        "name": "microG settings",
+        "name": "Google Mobile Services",
         "icons": [
             {
                 "md5": "ac939ff97faa1b932eb534185bd1f0c2",
@@ -2147,7 +2147,7 @@
         ]
     },
     "com.supercell.clashroyale.wdj": {
-        "name": "皇室战争账号绑定工具",
+        "name": "皇室战争",
         "icons": [
             {
                 "md5": "b6610134fef39ebaac635ec74e3e7e8c",
@@ -2741,7 +2741,7 @@
         ]
     },
     "com.ustwo.pause": {
-        "name": "Pause(禅修体验)",
+        "name": "Pause",
         "icons": [
             {
                 "md5": "0a304c7cc02238a02af7e4f1d4dd0027",
@@ -3313,7 +3313,7 @@
         ]
     },
     "com.oupeng.browser": {
-        "name": "欧朋浏览器极速版",
+        "name": "欧朋浏览器",
         "icons": [
             {
                 "md5": "a09c86e1d83f7f6a8b2c4a3392b62f19",
@@ -3517,7 +3517,7 @@
         ]
     },
     "com.ustwo.monumentvalley": {
-        "name": "纪念碑谷完美版",
+        "name": "纪念碑谷",
         "icons": [
             {
                 "md5": "c6f4c391df7d1207c123f64a82fc3c72",
@@ -4525,7 +4525,7 @@
         ]
     },
     "com.ustwo.monumentvalleyzz": {
-        "name": "纪念碑谷 完整版",
+        "name": "纪念碑谷",
         "icons": [
             {
                 "md5": "c6f4c391df7d1207c123f64a82fc3c72",
@@ -6261,7 +6261,7 @@
         ]
     },
     "wenhr.Mcdonalds": {
-        "name": "麦当劳优惠券完美版",
+        "name": "麦当劳优惠券",
         "icons": [
             {
                 "md5": "31c3db4c0390833bb5909bec5a430053",
@@ -6628,7 +6628,7 @@
         ]
     },
     "sh.lilith.dgame.uc": {
-        "name": "小冰冰传奇",
+        "name": "刀塔传奇",
         "icons": [
             {
                 "md5": "20ba8aff424c13d30afa74ffbfda5e73",
@@ -6639,7 +6639,7 @@
         ]
     },
     "sh.lilith.dgame.lemon": {
-        "name": "小冰冰传奇（怀旧服）",
+        "name": "刀塔传奇",
         "icons": [
             {
                 "md5": "20ba8aff424c13d30afa74ffbfda5e73",
@@ -7867,7 +7867,7 @@
         ]
     },
     "longbin.cal": {
-        "name": "人工智能计算器(语音版)",
+        "name": "人工智能计算器",
         "icons": [
             {
                 "md5": "e6adbe1ab126433dfbe9ddeead1cdd01",
@@ -8128,7 +8128,7 @@
         ]
     },
     "jb.activity.mbook": {
-        "name": "快读免费看书追书",
+        "name": "GGBook看书",
         "icons": [
             {
                 "md5": "2b864e96cbc01ad1e7b1575cd9a39968",
@@ -8337,7 +8337,7 @@
         ]
     },
     "im.doit.pro": {
-        "name": "日程时间管理Doit.im 谷歌版",
+        "name": "Doit.im",
         "icons": [
             {
                 "md5": "3f54d07aa94fb707987eb63ea2e336a0",
@@ -8682,7 +8682,7 @@
         ]
     },
     "com.zynga.fatpebble.clayjam": {
-        "name": "粘土世界 完美版",
+        "name": "粘土世界",
         "icons": [
             {
                 "md5": "0fbbe6c6b4c917f524f3e28bf9991380",
@@ -10811,7 +10811,7 @@
         ]
     },
     "com.westriversw.RWS": {
-        "name": "退休巫师的故事 完美版",
+        "name": "退休巫师的故事",
         "icons": [
             {
                 "md5": "ced763b85637bff71e171e9c21392f88",
@@ -12536,7 +12536,7 @@
         ]
     },
     "com.tf.thinkdroid.samsung": {
-        "name": "ThinkFree Office三星版",
+        "name": "ThinkFree Office",
         "icons": [
             {
                 "md5": "c27fa6f44ef3293b6e88a029f0f0ef33",
@@ -13651,7 +13651,7 @@
         ]
     },
     "com.supercell.boombeach.qihoo": {
-        "name": "海岛奇兵(快乐家族版)",
+        "name": "海岛奇兵",
         "icons": [
             {
                 "md5": "315a6d2f8bfb658294bc731b904dbb18",
@@ -15223,7 +15223,7 @@
         ]
     },
     "com.RutonyStd.CubeTrickFull": {
-        "name": "方块特技 完整版",
+        "name": "方块特技",
         "icons": [
             {
                 "md5": "06e22ae75c5aad573c442d69a68d36fd",
@@ -16899,7 +16899,7 @@
         ]
     },
     "com.outfit7.talkingtompro": {
-        "name": "会说话的汤姆猫中文版",
+        "name": "会说话的汤姆猫",
         "icons": [
             {
                 "md5": "a4e7950ada736e4729300c20375a5f25",
@@ -16961,7 +16961,7 @@
         ]
     },
     "com.outfit7.jigtyfree": {
-        "name": "Jigty拼图游戏（精简版）",
+        "name": "Jigty拼图游戏",
         "icons": [
             {
                 "md5": "edc829c1ed05a3d3783bd02f380fbc45",
@@ -17446,7 +17446,7 @@
         ]
     },
     "com.nikolaysoft.flashlight": {
-        "name": "手电筒LED灯去广告版",
+        "name": "手电筒LED灯",
         "icons": [
             {
                 "md5": "610a8aade2e70bf626dad1528f48efad",
@@ -18187,7 +18187,7 @@
         ]
     },
     "com.mybo.tetris": {
-        "name": "俄罗斯方块豪华版",
+        "name": "俄罗斯方块",
         "icons": [
             {
                 "md5": "1786325796c7e0a62849292040b16614",
@@ -19470,7 +19470,7 @@
         ]
     },
     "com.ludashi.benchmark": {
-        "name": "鲁大师安卓版",
+        "name": "鲁大师",
         "icons": [
             {
                 "md5": "726837c02c156e7ef17ab060a2fee61f",
@@ -19594,7 +19594,7 @@
         ]
     },
     "com.locojoy.punchbox.immt.a.chs.standard.wdj": {
-        "name": "我叫mt",
+        "name": "我叫MT",
         "icons": [
             {
                 "md5": "96c39e882ebca157b29c4010d27288f0",
@@ -21442,7 +21442,7 @@
         ]
     },
     "com.intsig.lic.camscanner": {
-        "name": "扫描全能王收费版",
+        "name": "扫描全能王",
         "icons": [
             {
                 "md5": "b0b721411075d742103300621d0e04cd",
@@ -23945,7 +23945,7 @@
         ]
     },
     "com.gameloft.android.ANMP.GloftM4HM": {
-        "name": "现代战争4完美版",
+        "name": "现代战争4",
         "icons": [
             {
                 "md5": "7dd4242d165de51d7fa4c89179d1b956",
@@ -24425,7 +24425,7 @@
         ]
     },
     "com.fiveone.sds.wdj": {
-        "name": "圣斗士（黄金十二宫篇）",
+        "name": "圣斗士",
         "icons": [
             {
                 "md5": "75db8510dd09e1386e1d36c55e923f52",
@@ -24912,7 +24912,7 @@
         ]
     },
     "com.ezone.Snowboard": {
-        "name": "疯狂滑雪3D专业版",
+        "name": "疯狂滑雪3D",
         "icons": [
             {
                 "md5": "b916d949fb8f300278402b9add3b25fe",
@@ -25283,7 +25283,7 @@
         ]
     },
     "com.environmentpollution.activity": {
-        "name": "蔚蓝天气空气地图",
+        "name": "蔚蓝天气",
         "icons": [
             {
                 "md5": "d034a655db450639a19a7d253a2e04d2",
@@ -26828,7 +26828,7 @@
         ]
     },
     "com.crossfield.namsterlife": {
-        "name": "仓鼠的日常 完美版",
+        "name": "仓鼠的日常",
         "icons": [
             {
                 "md5": "c54861a661fcc47b9731de55d534158e",
@@ -28019,7 +28019,7 @@
         ]
     },
     "com.bozhong.crazy": {
-        "name": "疯狂造人备孕怀孕",
+        "name": "疯狂造人",
         "icons": [
             {
                 "md5": "7de6f1abbd6323cfa10a863a05a8c357",
@@ -29358,7 +29358,7 @@
         ]
     },
     "com.auer.rbsummer.zhtw": {
-        "name": "燃烧吧！右脑的运动会2013夏季篇",
+        "name": "燃烧吧！右脑的运动会",
         "icons": [
             {
                 "md5": "adb7f1f6ec4b738387dc9c23b427c847",
@@ -35717,7 +35717,7 @@
         ]
     },
     "klb.android.lovelivecn": {
-        "name": "Love Live!",
+        "name": "Love Live! 学园偶像祭",
         "icons": [
             {
                 "md5": "f82fd12aa278ccbe5639ec89b2cd3994",
@@ -36325,7 +36325,7 @@
         ]
     },
     "sh.lilith.dgame.wdj": {
-        "name": "小冰冰传奇",
+        "name": "刀塔传奇",
         "icons": [
             {
                 "md5": "20ba8aff424c13d30afa74ffbfda5e73",
