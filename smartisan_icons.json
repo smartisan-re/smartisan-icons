@@ -14682,5 +14682,23 @@
             "logo": "http://icon.smartisan.com/drawable/com.xiaodianshi.tv.yst/com.xiaodianshi.tv.yst.png",
             "md5": "http://icon.smartisan.com/info/com.xiaodianshi.tv.yst/com.xiaodianshi.tv.yst.xml"
         }
+    ],
+    "com.htc.showme": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.htc.showme/icon_provided_by_smartisan.png",
+            "md5": "http://icon.smartisan.com/info/com.htc.showme/icon_provided_by_smartisan.xml"
+        }
+    ],
+    "com.zeptolab.monsters.free.google": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.zeptolab.monsters.free.google/icon.png",
+            "md5": "http://icon.smartisan.com/info/com.zeptolab.monsters.free.google/icon.xml"
+        }
+    ],
+    "com.sonyericsson.updatecenter": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.sonyericsson.updatecenter/icon_provided_by_smartisan.png",
+            "md5": "http://icon.smartisan.com/info/com.sonyericsson.updatecenter/icon_provided_by_smartisan.xml"
+        }
     ]
 }

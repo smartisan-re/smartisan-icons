@@ -12848,7 +12848,7 @@
         ]
     },
     "com.tencent.qqphonebook": {
-        "name": "QQ通讯录-最快最智能的通讯录",
+        "name": "QQ通讯录",
         "icons": [
             {
                 "md5": "1647b74660b47a9396532b77941aacff",
@@ -37017,6 +37017,39 @@
                 "last_update_time": "2021-04-26 09:36:24",
                 "from": "api",
                 "filename": "icons/519669f2f11bc750802cd8dd08f8b5d7.png"
+            }
+        ]
+    },
+    "com.htc.showme": {
+        "name": "",
+        "icons": [
+            {
+                "md5": "bffb0a50478cf249a3acbbc093368da6",
+                "last_update_time": "2015-12-28 11:58:04",
+                "from": "api",
+                "filename": "icons/bffb0a50478cf249a3acbbc093368da6.png"
+            }
+        ]
+    },
+    "com.zeptolab.monsters.free.google": {
+        "name": "",
+        "icons": [
+            {
+                "md5": "d6599016641d73e5cafce5fa7ce7b749",
+                "last_update_time": "2014-12-16 16:44:43",
+                "from": "api",
+                "filename": "icons/d6599016641d73e5cafce5fa7ce7b749.png"
+            }
+        ]
+    },
+    "com.sonyericsson.updatecenter": {
+        "name": "布丁怪兽",
+        "icons": [
+            {
+                "md5": "2c2d7c9f3025148b27d0b5c841525289",
+                "last_update_time": "2015-12-28 12:03:10",
+                "from": "api",
+                "filename": "icons/2c2d7c9f3025148b27d0b5c841525289.png"
             }
         ]
     }

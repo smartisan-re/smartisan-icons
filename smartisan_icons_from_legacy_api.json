@@ -12994,5 +12994,23 @@
         "file": "icon_provided_by_smartisan.png",
         "md5": "8ae909599388fdd2581c69ea1be80484",
         "last_update_time": "2021-05-23 11:56:57"
+    },
+    "com.htc.showme": {
+        "package": "com.htc.showme",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "bffb0a50478cf249a3acbbc093368da6",
+        "last_update_time": "2015-12-28 11:58:04"
+    },
+    "com.zeptolab.monsters.free.google": {
+        "package": "com.zeptolab.monsters.free.google",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "d6599016641d73e5cafce5fa7ce7b749",
+        "last_update_time": "2014-12-16 16:44:43"
+    },
+    "com.sonyericsson.updatecenter": {
+        "package": "com.sonyericsson.updatecenter",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "2c2d7c9f3025148b27d0b5c841525289",
+        "last_update_time": "2015-12-28 12:03:10"
     }
 }
