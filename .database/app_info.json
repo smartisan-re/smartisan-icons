@@ -37,7 +37,9 @@
         "activity": [
             "org.wikipedia.main.MainActivity",
             "org.wikipedia.WikipediaActivity",
-            "org.wikipedia.page.PageActivity"
+            "org.wikipedia.page.PageActivity",
+            "org.wikipedia.PageActivity",
+            "org.wikipedia.MainActivity"
         ]
     },
     {
@@ -103,7 +105,8 @@
             "com.twitter.android.StartActivity",
             "com.twitter.applib.StartActivity",
             "com.twitter.android.stub.MainActivity",
-            "com.twitter.android.StartAtivity"
+            "com.twitter.android.StartAtivity",
+            "com.twitter.android.MainActivity"
         ]
     },
     {
@@ -165,7 +168,8 @@
         "id": "com.snda.wifilocating",
         "name": "WiFi万能钥匙",
         "activity": [
-            "com.lantern.launcher.ui.MainActivity"
+            "com.lantern.launcher.ui.MainActivity",
+            "com.lantInfocom.android.voicedialercom.android.voicedialer.VoiceDialerLauncherActivity"
         ]
     },
     {
@@ -200,7 +204,8 @@
         "id": "com.pinterest",
         "name": "Pinterest",
         "activity": [
-            "com.pinterest.activity.PinterestActivity"
+            "com.pinterest.activity.PinterestActivity",
+            "com.pinterest.classic.activity.PinterestActivity"
         ]
     },
     {
@@ -220,7 +225,8 @@
         "activity": [
             "com.google.android.apps.snapseed.MainActivity",
             "com.google.android.apps.snapseed.WelcomeScreenActivity",
-            "com.niksoftware.snapseed.MainActivity"
+            "com.niksoftware.snapseed.MainActivity",
+            "com.google.android.apps.snapseeActivity_Splash"
         ]
     },
     {
@@ -236,7 +242,9 @@
         "id": "com.kugou.android",
         "name": "酷狗",
         "activity": [
-            "com.kugou.android.app.splash.SplashActivity"
+            "com.kugou.android.app.splash.SplashActivity",
+            "com.kugou.android.activity.SplashActivity",
+            "com.kugou.android.activity.MediaActivity"
         ]
     },
     {
@@ -266,7 +274,8 @@
             "com.google.android.youtube.app.froyo.phone.HomeActivity",
             "com.google.android.youtube.HomeActivity",
             "com.google.android.youtube.app.tablet.HomeActivity",
-            "com.google.android.youtube.HomePage"
+            "com.google.android.youtube.HomePage",
+            "com.ghareeb.YouTube.OGDownloadManager"
         ]
     },
     {
@@ -275,7 +284,39 @@
         "activity": [
             "com.android.calendar.AllInOneActivity",
             "com.android.calendar.LaunchActivity",
-            "com.android.calendar.HtcCalendarProvider"
+            "com.android.calendar.HtcCalendarProvider",
+            "com.android.calendar.AllInOneActivity_1",
+            "com.android.calendar.AllInOneActivity_2",
+            "com.android.calendar.AllInOneActivity_3",
+            "com.android.calendar.AllInOneActivity_4",
+            "com.android.calendar.AllInOneActivity_5",
+            "com.android.calendar.AllInOneActivity_6",
+            "com.android.calendar.AllInOneActivity_7",
+            "com.android.calendar.AllInOneActivity_8",
+            "com.android.calendar.AllInOneActivity_9",
+            "com.android.calendar.AllInOneActivity_10",
+            "com.android.calendar.AllInOneActivity_11",
+            "com.android.calendar.AllInOneActivity_12",
+            "com.android.calendar.AllInOneActivity_13",
+            "com.android.calendar.AllInOneActivity_14",
+            "com.android.calendar.AllInOneActivity_15",
+            "com.android.calendar.AllInOneActivity_16",
+            "com.android.calendar.AllInOneActivity_17",
+            "com.android.calendar.AllInOneActivity_18",
+            "com.android.calendar.AllInOneActivity_19",
+            "com.android.calendar.AllInOneActivity_20",
+            "com.android.calendar.AllInOneActivity_21",
+            "com.android.calendar.AllInOneActivity_22",
+            "com.android.calendar.AllInOneActivity_23",
+            "com.android.calendar.AllInOneActivity_24",
+            "com.android.calendar.AllInOneActivity_25",
+            "com.android.calendar.AllInOneActivity_26",
+            "com.android.calendar.AllInOneActivity_27",
+            "com.android.calendar.AllInOneActivity_28",
+            "com.android.calendar.AllInOneActivity_29",
+            "com.android.calendar.AllInOneActivity_30",
+            "com.android.calendar.AllInOneActivity_31",
+            "com.android.calendar.AllInOneActivity_bg"
         ]
     },
     {
@@ -289,7 +330,8 @@
         "id": "com.eg.android.AlipayGphone",
         "name": "支付宝",
         "activity": [
-            "com.eg.android.AlipayGphone.AlipayLogin"
+            "com.eg.android.AlipayGphone.AlipayLogin",
+            "com.alipay.android.client.WelcomeUse"
         ]
     },
     {
@@ -348,7 +390,10 @@
         "activity": [
             "cn.wps.moffice.documentmanager.PreStartActivity",
             "com.qihoo.util.StartActivity",
-            "cn.wps.moffice.main.local.HomeRootActivity"
+            "cn.wps.moffice.main.local.HomeRootActivity",
+            "cn.wps.moffice.Smart",
+            "cn.wps.moffice_eng.documentmanager.DocumentManager",
+            "cn.wps.moffice_eng.documentmanager.PreStartActivity"
         ]
     },
     {
@@ -379,7 +424,8 @@
             "com.instagram.mainactivity.LauncherActivity",
             "com.OM7753.gold.icon1",
             "com.instagram.android.iconfive",
-            "com.duapps.ad.DuAd"
+            "com.duapps.ad.DuAd",
+            "com.instagram.android.activity.MainTay"
         ]
     },
     {
@@ -415,7 +461,8 @@
         "name": "Chrome",
         "activity": [
             "com.android.chrome.Main",
-            "com.google.android.apps.chrome.Main"
+            "com.google.android.apps.chrome.Main",
+            "com.google.android.apps.chrome.Maines.MainActivity"
         ]
     },
     {
@@ -474,7 +521,8 @@
         "activity": [
             "com.tencent.mobileqq.activity.SplashActivity",
             "com.qihoo.util.StartActivity",
-            "com.TMore.qq.activity.InitializationActivity"
+            "com.TMore.qq.activity.InitializationActivity",
+            "com.tencent.mobilqiDquiz.vocabulary.VocabularyBuilder"
         ]
     },
     {
@@ -493,7 +541,8 @@
             "com.airbnb.android.feat.legacy.activities.HomeActivity",
             "com.airbnb.android.feat.homescreen.HomeActivity",
             "com.airbnb.android.feat.splashscreen.SplashScreenActivity",
-            "com.airbnb.android.activities.HomeActivityAlias"
+            "com.airbnb.android.activities.HomeActivityAlias",
+            "com.airbnb.android.activities.SplashActivity"
         ]
     },
     {
@@ -507,7 +556,8 @@
             "com.google.android.maps.driveabout.app.SettingsActivity",
             "com.android.internal.app.ResolverActivity",
             "com.google.android.maps.driveabout.app.DestinationActivity",
-            "com.google.android.maps.PlacesActivity"
+            "com.google.android.maps.PlacesActivity",
+            "com.google.android.maps.TrafficHubActivity"
         ]
     },
     {
@@ -796,7 +846,8 @@
             "com.google.android.apps.inputmethod.libs.framework.core.LauncherActivity",
             "com.google.android.inputmethod.japanese.MozcProxyPreferenceActivity",
             "com.google.android.inputmethod.japanese.MozcPreference",
-            "com.google.android.inputmethod.japanese.preference.MozcPreference"
+            "com.google.android.inputmethod.japanese.preference.MozcPreference",
+            "com.google.android.inputmethod.japanese.LauncherActivity"
         ]
     },
     {
@@ -848,7 +899,9 @@
         "id": "com.meitu.makeup",
         "name": "MakeupPlus",
         "activity": [
-            "com.meitu.makeup.startup.activity.LauncherSplashActivity"
+            "com.meitu.makeup.startup.activity.LauncherSplashActivity",
+            "com.meitu.makeup.startup.activity.MakeupStartupActivity",
+            "com.meitu.makeup.StartActivity"
         ]
     },
     {
@@ -916,7 +969,8 @@
             "com.fivehundredpx.viewer.MainActivity",
             "com.fivehundredpx.android.ui.GridGalleryActivity",
             "com.fivehundredpx.android.ui.PhotoGridActivity",
-            "com.fivehundredpx.android.main.MainActivityPhone"
+            "com.fivehundredpx.android.main.MainActivityPhone",
+            "com.fivehundredpx.viewer.onboard.OnboardActivity"
         ]
     },
     {
@@ -989,7 +1043,8 @@
         "name": "企鹅FM",
         "activity": [
             "com.tencent.radio.common.ui.LaunchActivity",
-            "com.tencent.radio.common.ui.MainActivity"
+            "com.tencent.radio.common.ui.MainActivity",
+            "com.itemcomponent"
         ]
     },
     {
@@ -1132,7 +1187,8 @@
             "org.videolan.vlc.gui.MainActivity",
             "org.videolan.vlc.StartActivity",
             "org.videolan.vlc.gui.SendCrashActivity",
-            "com.duapps.ad.DuAd"
+            "com.duapps.ad.DuAd",
+            "org.videolan.vlc.gui.tv.MainTvActivity"
         ]
     },
     {
@@ -1144,7 +1200,8 @@
             "org.telegram.messenger.AquaIcon",
             "org.telegram.messenger.NoxIcon",
             "org.telegram.messenger.VintageIcon",
-            "org.telegram.messenger.PremiumIcon"
+            "org.telegram.messenger.PremiumIcon",
+            "org.telegram.messenger.App"
         ]
     },
     {
@@ -1249,7 +1306,75 @@
             "com.mplus.lib.Main_ffffb74d",
             "com.mplus.lib.Main_ffff4081",
             "com.mplus.lib.Main_fff06292",
-            "com.mplus.lib.Main_ff2e7d32"
+            "com.mplus.lib.Main_ff2e7d32",
+            "com.mplus.lib.Main_ffe65100",
+            "com.mplus.lib.Main_ffab47bc",
+            "com.mplus.lib.Main_ffa1887f",
+            "com.mplus.lib.Main_ff8bc34a",
+            "com.mplus.lib.Main_ff880e4f",
+            "com.mplus.lib.Main_ff64b5f6",
+            "com.mplus.lib.Main_ffffb300",
+            "com.mplus.lib.Main_ffd81b60",
+            "com.mplus.lib.Main_ffffca28",
+            "com.mplus.lib.Main_ffff6f00",
+            "com.mplus.lib.Main_ffffa726",
+            "com.mplus.lib.Main_ff039be5",
+            "com.mplus.lib.Main_ff26c6da",
+            "com.mplus.lib.Main_ff7b1fa2",
+            "com.mplus.lib.Main_ff424242",
+            "com.mplus.lib.Main_ff9c27b0",
+            "com.mplus.lib.Main_ffff8f00",
+            "com.mplus.lib.Main_ff66bb6a",
+            "com.mplus.lib.Main_ff00e5ff",
+            "com.mplus.lib.Main_ffffab40",
+            "com.mplus.lib.Main_ff9575cd",
+            "com.mplus.lib.Main_ffd50000",
+            "com.mplus.lib.Main_ffffd740",
+            "com.mplus.lib.Main_ff26a69a",
+            "com.mplus.lib.Main_ff1a237e",
+            "com.mplus.lib.Main_ff558b2f",
+            "com.mplus.lib.Main_ff4dd0e1",
+            "com.mplus.lib.Main_ff4a148c",
+            "com.mplus.lib.Main_ff33691e",
+            "com.mplus.lib.Main_ffff9800",
+            "com.mplus.lib.Maicomponent",
+            "com.mplus.lib.Main_ff9ccc65",
+            "com.mplus.lib.Main_ffffd54f",
+            "com.mplus.lib.Main_ff455a64",
+            "com.mplus.lib.Main_ff00695c",
+            "com.mplus.lib.Main_ffc2185b",
+            "com.mplus.lib.Main_ff757575",
+            "com.mplus.lib.Main_ff673ab7",
+            "com.mplus.lib.Main_ff512da8",
+            "com.mplus.lib.Main_ffe64a19",
+            "com.mplus.lib.Main_ffe53935",
+            "com.mplus.lib.Main_ff8d6e63",
+            "com.mplus.lib.Main_ff311b92",
+            "com.mplus.lib.Main_ff546e7a",
+            "com.mplus.lib.Main_ff37474f",
+            "com.mplus.lib.Main_ff616161",
+            "com.mplus.lib.Main_ffbdbdbd",
+            "com.mplus.lib.Main_ff00838f",
+            "com.mplus.lib.Main_ffffc107",
+            "com.mplus.lib.Main_ff81c784",
+            "com.mplus.lib.Main_ff4db6ac",
+            "com.mplus.lib.Main_ffba68c8",
+            "com.mplus.lib.Main_ff78909c",
+            "com.mplus.lib.Main_ff689f38",
+            "com.mplus.lib.Main_ff5e35b1",
+            "com.mplus.lib.Main_ff9e9e9e",
+            "com.mplus.lib.Main_ffffea00",
+            "com.mplus.lib.Main_ffffff00",
+            "com.mplus.lib.Main_ff5d4037",
+            "com.mplus.lib.Main_ffffeb3b",
+            "com.mplus.lib.Main_ff1de9b6",
+            "com.mplus.lib.Main_ffaa00ff",
+            "com.mplus.lib.Main_ffe57373",
+            "com.mplus.lib.Main_fffdd835",
+            "com.mplus.lib.Main_fff57c00",
+            "com.mplus.lib.Main_ff212121",
+            "com.mplus.lib.Main_ffe91e63",
+            "com.mplus.lib.Main_ff00b0ff"
         ]
     },
     {
@@ -1279,7 +1404,8 @@
         "id": "com.pinguo.edit.sdk",
         "name": "MIX",
         "activity": [
-            "us.pinguo.mix.modules.splash.SplashActivity"
+            "us.pinguo.mix.modules.splash.SplashActivity",
+            "com.pinguocom.miui.control.panel.Main"
         ]
     },
     {
@@ -1331,7 +1457,9 @@
             "com.google.android.gms.common.settings.GoogleSettingsActivity",
             "com.google.android.gms.mdm.RingMyPhoneActivity",
             "org.microg.gms.ui.SettingsActivity",
-            ""
+            "",
+            "com.google.android.gms.org.microg.nlp.ui.SettingsLauncherActivity",
+            "org.microg.nlp.ui.SettingsLauncherActivity"
         ]
     },
     {
@@ -1348,7 +1476,8 @@
             "com.commsource.beautyplus.LoadDexsActivity",
             "com.commsource.beautyplus.HomeActivity",
             "com.commsource.beautyplus.advert.StartUpAdvertActivity",
-            "com.commsource.beautyplus.start.StartUpAdvertActivity"
+            "com.commsource.beautyplus.start.StartUpAdvertActivity",
+            "com.commsource.beautyBassBooster"
         ]
     },
     {
@@ -1493,7 +1622,8 @@
             "com.google.android.videos.GoogleTvEntryPoint",
             "com.google.android.youtube.videos.honeycomb.VideosActivity",
             "com.google.android.youtube.videos.froyo.VideosActivity",
-            "com.google.android.videos.activity.LauncherActivity"
+            "com.google.android.videos.activity.LauncherActivity",
+            "com.google.android.videos.activity.HomeActivity"
         ]
     },
     {
@@ -1509,7 +1639,9 @@
         "name": "YouTube Music",
         "activity": [
             "com.android.music.activitymanagement.TopLevelActivity",
-            "com.google.android.music.tombstone.LauncherActivity"
+            "com.google.android.music.tombstone.LauncherActivity",
+            "com.android.music.activitymanagment.TopLevelActivity",
+            "com_android_chrome_music_activitymanagement_toplevelactivity"
         ]
     },
     {
@@ -1520,7 +1652,9 @@
             "com.google.android.googlequicksearchbox.SearchActivity",
             "com.google.android.apps.gsa.staticplugins.opa.EnterOpaActivityFromLauncher",
             "com.google.android.handsfree.HandsFreeLauncherActivity",
-            "com.google.android.googlequicksearchbox.SearchActivitylaunchParamMultiScreenLaunchParamsmDisplayId0mBaseDisplayId0mFlags0"
+            "com.google.android.googlequicksearchbox.SearchActivitylaunchParamMultiScreenLaunchParamsmDisplayId0mBaseDisplayId0mFlags0",
+            "com.google.android.googlequicksearchbox.SearchActivityVirtualScreenParamParamsmDisplayId1nullmFlags0x00000000",
+            "com.google.android.apps.gsa.velour.DynamicActivityTrampoline"
         ]
     },
     {
@@ -1545,7 +1679,12 @@
             "com.dianping.v1.NovaMainActivity",
             "com.dianping.main.guide.LaunchActivity",
             "com.dianping.main.guide.SplashScreenActivity",
-            "com.dianping.userpermission.PermissionActivity"
+            "com.dianping.userpermission.PermissionActivity",
+            "com.dianping.v1.SplashScreenActivity",
+            "com.dianping.v1.MainActivity",
+            "com.dianping.v1.DisclaimerActivity",
+            "com.dianping.v1.HintActivity",
+            "com.dianping.ui.activity.SplashScreenActivity"
         ]
     },
     {
@@ -1559,7 +1698,8 @@
         "id": "com.duokan.phone.remotecontroller",
         "name": "万能遥控",
         "activity": [
-            "com.xiaomi.mitv.phone.remotecontroller.HoriWidgetMainActivityV2"
+            "com.xiaomi.mitv.phone.remotecontroller.HoriWidgetMainActivityV2",
+            "com.xiaomi.mitv.phone.remdrawable"
         ]
     },
     {
@@ -1634,7 +1774,8 @@
         "id": "com.tencent.qqlite",
         "name": "QQ极速版",
         "activity": [
-            "com.tencent.mobileqq.activity.SplashActivity"
+            "com.tencent.mobileqq.activity.SplashActivity",
+            "com.tencent.qqlite.activity.SplashActivity"
         ]
     },
     {
@@ -1651,7 +1792,8 @@
             "com.shazam.android.Home",
             "com.shazam.android.activities.SplashActivity",
             "com.shazam.android.Splash",
-            "com.shazam.android.activities.Splash"
+            "com.shazam.android.activities.Splash",
+            "cark.hotm.email.appru.mail.mailapp.SplashScreenActivity"
         ]
     },
     {
@@ -1666,7 +1808,10 @@
         "id": "com.nike.ntc",
         "name": "Nike Training Club",
         "activity": [
-            "com.nike.ntc.onboarding.OnboardingSplashActivity"
+            "com.nike.ntc.onboarding.OnboardingSplashActivity",
+            "com.nike.ntc.ui.UpFrontRegistrationActivity",
+            "com.nike.ntc.ui.SplashActivity",
+            "com.nike.ntc.ui.TourAndLoginActivity"
         ]
     },
     {
@@ -2044,7 +2189,8 @@
             "com.meizu.flyme.filemanager.activity.HomeActivity",
             "com.meizu.filemanager.activity.HomeActivity",
             "com.meizu.filemanager.managefile.FileManagerActivity",
-            "com.meizu.flyme.filemanager.activity.HomeActivityForPad"
+            "com.meizu.flyme.filemanager.activity.HomeActivityForPad",
+            "com.meizu.flyme.filemanager.activity.Fileocom.sec.android.gallery3dcom.samsung.android.gallery.app.activity.GalleryActivity"
         ]
     },
     {
@@ -2059,7 +2205,9 @@
         "name": "我的小米",
         "activity": [
             "com.xiaomi.account.ui.AccountSettingsActivity",
-            "com.xiaomi.account.ui.MainAccountActivity"
+            "com.xiaomi.account.ui.MainAccountActivity",
+            "com.avea.oim.SplashActivity",
+            "com.xiaomi.aclemitemcomponent"
         ]
     },
     {
@@ -2118,7 +2266,9 @@
         "id": "com.miui.bugreport",
         "name": "服务与反馈",
         "activity": [
-            "com.miui.bugreport.ui.MainTabActivity"
+            "com.miui.bugreport.ui.MainTabActivity",
+            "com.miui.bugreport.ui.TypeSelectionActivity",
+            "com.miui.bugreport.ui.MainActivity"
         ]
     },
     {
@@ -2135,7 +2285,8 @@
         "id": "com.sony.store.china",
         "name": "索尼中国",
         "activity": [
-            "com.sony.store.china.ui.activity.init.FirstActivity"
+            "com.sony.store.china.ui.activity.init.FirstActivity",
+            "com.sony.store.china.ui.activity.nity3d.player.UnityPlayerNativeActivity"
         ]
     },
     {
@@ -2190,7 +2341,8 @@
         "activity": [
             "com.sonyericsson.android.socialphonebook.LaunchActivity",
             "com.sonyericsson.android.socialphonebook.DialerEntryActivity",
-            "com.sonyericsson.android.socialphonebook.SocialPhonebookActivity"
+            "com.sonyericsson.android.socialphonebook.SocialPhonebookActivity",
+            "com.sonyericowser_activity"
         ]
     },
     {
@@ -2204,7 +2356,8 @@
         "id": "com.sonyericsson.album",
         "name": "Gallery",
         "activity": [
-            "com.sonyericsson.album.MainActivity"
+            "com.sonyericsson.album.MainActivity",
+            "com.sonyericsson.album.FullAlbumKarouselEntry"
         ]
     },
     {
@@ -2263,7 +2416,8 @@
             "com.sec.android.app.samsungapps.SKSamsungMainActivity",
             "com.sec.android.app.samsungapps.Main",
             "com.sec.android.app.samsungapps.SamsungAppsMainActivitylaunchParamMultiScreenLaunchParamsmDisplayId0mFlags0",
-            "com.sec.android.app.samsungapps.SamsungAppsMainActivitylaunchParamMultiScreenLaunchParamsmDisplayId0mBaseDisplayId0mFlags0"
+            "com.sec.android.app.samsungapps.SamsungAppsMainActivitylaunchParamMultiScreenLaunchParamsmDisplayId0mBaseDisplayId0mFlags0",
+            "com.sec.android.apdeo.editorandroid.SplashScreenActivity"
         ]
     },
     {
@@ -2297,7 +2451,8 @@
             "com.sec.android.app.music.list.activity.MpMainTabActivity",
             "com.sec.android.app.music.MusicActionTabActivity",
             "com.sec.android.app.music.MusicBrowserTabActivity",
-            "com.samsung.android.app.music.common.activity.MusicMainActivity"
+            "com.samsung.android.app.music.common.activity.MusicMainActivity",
+            "com.sec.android.app.music.ActivityLauncher"
         ]
     },
     {
@@ -2348,7 +2503,8 @@
         "name": "便签",
         "activity": [
             "com.meizu.flyme.notepaper.NotePaperActivity",
-            "com.meizu.flyme.notepaper.app.NotePaperActivity"
+            "com.meizu.flyme.notepaper.app.NotePaperActivity",
+            "com.meizu.flyme.notepaapogames.solitairecom.hapogames.solitaire.SolitaireActivity"
         ]
     },
     {
@@ -2379,7 +2535,8 @@
         "name": "系统更新",
         "activity": [
             "com.meizu.flyme.update.SystemUpgradeListActivity",
-            "com.meizu.flyme.update.activities.SystemUpgradeListActivity"
+            "com.meizu.flyme.update.activities.SystemUpgradeListActivity",
+            "com.meizu.flyme.update.SystemUpdateListActivity"
         ]
     },
     {
@@ -2445,7 +2602,8 @@
         "id": "com.google.android.apps.docs.editors.slides",
         "name": "Google slides",
         "activity": [
-            "com.google.android.apps.docs.app.NewMainProxyActivity"
+            "com.google.android.apps.docs.app.NewMainProxyActivity",
+            "com.google.android.apps.docs.editors.punch.PunchActivity"
         ]
     },
     {
@@ -2504,7 +2662,8 @@
         "id": "com.htc.android.worldclock",
         "name": "时钟",
         "activity": [
-            "com.htc.android.worldclock.WorldClockTabControl"
+            "com.htc.android.worldclock.WorldClockTabControl",
+            "com.htc.android.worldclock.NightClock"
         ]
     },
     {
@@ -2660,7 +2819,8 @@
         "name": "网易有道词典",
         "activity": [
             "com.youdao.dict.activity.DictSplashActivity",
-            "com.youdao.dict.activity.LaunchActivity"
+            "com.youdao.dict.activity.LaunchActivity",
+            "com.youdao.dict.DictDemo"
         ]
     },
     {
@@ -2743,7 +2903,8 @@
             "com.tratao.home_page.feature.HomePageActivity",
             "com.tratao.xcurrency.plus.MainActivity",
             "com.tratao.xcurrency.plus.SplashActivity",
-            "com.tratao.xcurrency.plus.XCurrencySplashActivity"
+            "com.tratao.xcurrency.plus.XCurrencySplashActivity",
+            "com.tratao.xcurrency.MainActivity"
         ]
     },
     {
@@ -3139,7 +3300,9 @@
             "com.yahoo.mobile.client.android.mail.activity.MainActivity",
             "com.yahoo.mobile.client.android.mail.activity.YahooMail",
             "com.yahoo.mobile.client.android.mail.activity.MessageList",
-            "com.yahoo.mobile.client.android.mail.activity.MainActivitylaunchParamMultiScreenLaunchParamsmDisplayId0mFlags0"
+            "com.yahoo.mobile.client.android.mail.activity.MainActivitylaunchParamMultiScreenLaunchParamsmDisplayId0mFlags0",
+            "com.yahoo.mobile.client.share.accountmanager.activity.AccountSetupActivity",
+            "com.yahoo.mobile.client.share.accountmanager.activity.AccountServiceSelevtActivity"
         ]
     },
     {
@@ -3154,14 +3317,18 @@
         "name": "字体管家",
         "activity": [
             "com.xinmei365.font.ui.activity.SplashActivity",
-            "com.xinmei365.font.activities.LauncherActivity"
+            "com.xinmei365.font.activities.LauncherActivity",
+            "com.xinmei365.font.LauncherActivity",
+            "com.xinmei365.font.StartActivity",
+            "com.xinmei365.font.activity.StartActivity"
         ]
     },
     {
         "id": "com.xiaomi.shop",
         "name": "小米商城",
         "activity": [
-            "com.xiaomi.shop.activity.MainTabActivity"
+            "com.xiaomi.shop.activity.MainTabActivity",
+            "com.MijnKPNitemcomponent"
         ]
     },
     {
@@ -3177,7 +3344,8 @@
         "name": "小米运动",
         "activity": [
             "com.xiaomi.hm.health.activity.StartUpActivity",
-            "cn.com.smartdevices.bracelet.activity.StartUpActivity"
+            "cn.com.smartdevices.bracelet.activity.StartUpActivity",
+            "cn.com.smartdevices.bracelet.activity.MainActivity"
         ]
     },
     {
@@ -3268,7 +3436,64 @@
             "com.whatsapp.65",
             "com.whatsapp.63",
             "com.whatsapp.2",
-            "com.whatsapp.Main2"
+            "com.whatsapp.Main2",
+            "com.whatsapp.MainPlus",
+            "com.whatsapp.Main01",
+            "com.whatsapp.Main14",
+            "com.whatsapp.MainReborn",
+            "com.whatsapp.HomeActivity",
+            "com.whatsapp.Main06",
+            "com.whatsapp.Main04",
+            "com.whatsapp.Main02",
+            "com.whatsapp.Main03",
+            "com.whatsapp.Main05",
+            "com.whatsapp.Main07",
+            "com.whatsapp.Main08",
+            "com.whatsapp.Main24",
+            "com.whatsapp.Main26",
+            "com.whatsapp.Main31",
+            "com.whatsapp.Main37",
+            "com.whatsapp.Main38",
+            "com.whatsapp.Main1",
+            "com.whatsapp.22",
+            "com.whatsapp.24",
+            "com.whatsapp.25",
+            "com.whatsapp.26",
+            "com.whatsapp.31",
+            "com.whatsapp.32",
+            "com.whatsapp.33",
+            "com.whatsapp.34",
+            "com.whatsapp.Main15",
+            "com.whatsapp.Main16",
+            "com.whatsentInfocom.orange.meditel.mediteletmoicom.orange.meditel.mediteletmoi.activity.SplashScreen",
+            "com.whatsapp.9",
+            "com.whatsapp.17",
+            "com.whatsapp.18",
+            "com.whatsapp.19",
+            "com.whatsapp.Main4",
+            "com.whatsapp.Main5",
+            "com.whatsapp.Main7",
+            "com.whatsapp.icontwo",
+            "com.whatsapp.iconone",
+            "com.whatsapp.iconthree",
+            "com.whatsapp.iconfour",
+            "com.whatnt",
+            "com.whatsapp.69",
+            "com.whatsapp.71",
+            "com.whatsapp.73",
+            "com.whatsapp.75",
+            "com.whatsapp.47",
+            "com.whatsapp.49",
+            "com.whatsapp.50",
+            "com.whatsapp.55",
+            "com.whatsapp.58",
+            "com.whatsapp.59",
+            "com.whatsapp.60",
+            "com.whatsapp.62",
+            "cppplus.mobi.gallerycom.appmobileplus.gallery.ActivityMainLauncher1",
+            "com.whatsapp.Main09",
+            "com.whatsapp.Main17",
+            "com.whatsapp.Main18"
         ]
     },
     {
@@ -3304,7 +3529,10 @@
         "name": "豌豆荚",
         "activity": [
             "com.pp.assistant.activity.PPMainActivity",
-            "com.wandoujia.jupiter.activity.HomeActivity"
+            "com.wandoujia.jupiter.activity.HomeActivity",
+            "com.wandoujia.phoenix2.NewWelcomActivity",
+            "com.wandoujia.phoenix2.NewWelcomeActivity",
+            "com.wandoujia.p4.activity.ExploreActivity"
         ]
     },
     {
@@ -3600,7 +3828,8 @@
         "name": "手机淘宝",
         "activity": [
             "com.taobao.tao.welcome.Welcome",
-            "com.androlua.Welcome"
+            "com.androlua.Welcome",
+            "com.taobao.tao.Welcome"
         ]
     },
     {
@@ -3642,7 +3871,8 @@
         "activity": [
             "com.supercell.titan.GameApp",
             "com.supercell.clashofclans.GameApp",
-            "com.supercell.titan.kunlun.GameAppKunlun"
+            "com.supercell.titan.kunlun.GameAppKunlun",
+            "com.superity"
         ]
     },
     {
@@ -3659,7 +3889,8 @@
         "name": "Spotify",
         "activity": [
             "com.spotify.music.MainActivity",
-            "com.duapps.ad.DuAd"
+            "com.duapps.ad.DuAd",
+            ".MainActivity"
         ]
     },
     {
@@ -3685,7 +3916,8 @@
             "com.soundcloud.android.launcher.LauncherActivity",
             "com.soundcloud.android.activity.Launch",
             "com.soundcloud.android.activity.Main",
-            "com.soundcloud.android.activity.Dashboard"
+            "com.soundcloud.android.activity.Dashboard",
+            "com.soundcloud.android.activity.ent"
         ]
     },
     {
@@ -3700,7 +3932,8 @@
         "id": "com.sony.playmemories.mobile",
         "name": "Imaging Edge",
         "activity": [
-            "com.sony.playmemories.mobile.splash.SplashActivity"
+            "com.sony.playmemories.mobile.splash.SplashActivity",
+            "com.sony.playmemories.mobile.common.SplashActivity"
         ]
     },
     {
@@ -3830,7 +4063,8 @@
             "com.sand.airdroid.ui.splash.SplashActivity_",
             "com.sand.airdroid.ui.splash.SplashActivity",
             "com.sand.airdroid.Splash",
-            "com.sand.airdroid.SplashActivity_"
+            "com.sand.airdroid.SplashActivity_",
+            "com.sand.airdroid.mobi.vserv.android.appwrapper.VservAdManager"
         ]
     },
     {
@@ -4009,7 +4243,8 @@
         "id": "com.picsart.studio",
         "name": "PicsArt",
         "activity": [
-            "com.socialin.android.photo.picsinphoto.MainPagerActivity"
+            "com.socialin.android.photo.picsinphoto.MainPagerActivity",
+            "com.d.a"
         ]
     },
     {
@@ -4052,7 +4287,9 @@
         "name": "绿色守护",
         "activity": [
             "com.oasisfeng.greenify.GreenifyActivity",
-            "xcom.oasisfeng.greenifycom.oasisfeng.greenify.GreenifyActivity"
+            "xcom.oasisfeng.greenifycom.oasisfeng.greenify.GreenifyActivity",
+            "com.oasisfeng.greenify.GreenifyShortcut",
+            "com.oasisfeng.greenify.HibernateAndLockScreen"
         ]
     },
     {
@@ -4069,7 +4306,8 @@
         "activity": [
             "com.netflix.mediaclient.ui.launch.UIWebViewActivity",
             "com.netflix.mediaclient.UIWebViewActivity",
-            "com.netflix.mediaclient.UIWebViewTabletActivity"
+            "com.netflix.mediaclient.UIWebViewTabletActivity",
+            "com.netflix.mediaclient.ui.launch.UIWebVitivity.SplashScreenActivity"
         ]
     },
     {
@@ -4502,7 +4740,9 @@
         "id": "com.intsig.BizCardReader",
         "name": "名片全能王",
         "activity": [
-            "com.intsig.camcard.BcrFirstLaunchGuide"
+            "com.intsig.camcard.BcrFirstLaunchGuide",
+            "com.intsig.camcard.BcrMainActivity",
+            "com.intsig.BizCardReader.Su"
         ]
     },
     {
@@ -4682,7 +4922,8 @@
             "com.google.firebase.MessagingUnityPlayerActivity",
             "com.halfbrick.fruitninja.FruitNinjaActivity",
             "com.halfbrick.mortar.MortarGameActivity",
-            "com.halfbrick.fruitninjafree.MainActivity"
+            "com.halfbrick.fruitninjafree.MainActivity",
+            "com.halfities.SettingActivity"
         ]
     },
     {
@@ -4772,21 +5013,27 @@
             "com.google.android.gm.MailboxSelectionActivityGoogleMail",
             "com.google.android.gm.ComposeActivityGmail",
             "com.google.android.gm.ConversationListActivityGmaillaunchParamMultiScreenLaunchParamsmDisplayId0mBaseDisplayId0mFlags0",
-            "com.google.android.gm.ui.MailActivityGmailSafeMode"
+            "com.google.android.gm.ui.MailActivityGmailSafeMode",
+            "com.google.android.gm.ConversationListActivityGooglemail",
+            "com.google.android.gm.CompinActivity4"
         ]
     },
     {
         "id": "com.google.android.apps.docs",
         "name": "Google 云端硬盘",
         "activity": [
-            "com.google.android.apps.docs.app.NewMainProxyActivity"
+            "com.google.android.apps.docs.app.NewMainProxyActivity",
+            "com.google.android.apps.docs.app.NewMainActivity"
         ]
     },
     {
         "id": "com.google.android.apps.docs.editors.sheets",
         "name": "Google sheets",
         "activity": [
-            "com.google.android.apps.docs.app.NewMainProxyActivity"
+            "com.google.android.apps.docs.app.NewMainProxyActivity",
+            "com.google.android.apps.docs.editors.kix.KixDocumentCreatorActivity",
+            "com.google.android.apps.docs.editors.kix.KixEditorActivity",
+            "com.google.android.apps.docs.app.DocumentOpenerActivityProxy"
         ]
     },
     {
@@ -4871,7 +5118,8 @@
         "id": "com.facebook.orca",
         "name": "Messenger",
         "activity": [
-            "com.facebook.orca.auth.StartScreenActivity"
+            "com.facebook.orca.auth.StartScreenActivity",
+            "com.facebook.orca.MainActivity"
         ]
     },
     {
@@ -4941,7 +5189,8 @@
             "com.estrongs.android.pop.view.FileExplorerActivity",
             "com.estrongs.android.pop.resmanager.view.FileExplorerActivity",
             "com.estrongs.android.pop.app.openscreenad.NewSplashActivity",
-            "com.estrongs.android.pop.app.openscreenad.SplashActivity"
+            "com.estrongs.android.pop.app.openscreenad.SplashActivity",
+            "com.estrongs.android.pop.app.adgad.GdtSplashActivity"
         ]
     },
     {
@@ -5100,7 +5349,8 @@
         "name": "快牙",
         "activity": [
             "com.dewmobile.kuaiya.act.DmStartupActivity",
-            "com.dewmobile.kuaiya.activity.DmStartupActivity"
+            "com.dewmobile.kuaiya.activity.DmStartupActivity",
+            "com.dewmobile.kuaiya.app.DmStartupActivity"
         ]
     },
     {
@@ -5155,7 +5405,8 @@
         "name": "触宝输入法",
         "activity": [
             "com.cootek.smartinput5.Guide",
-            "com.cootek.smartinput5.GateActivity"
+            "com.cootek.smartinput5.GateActivity",
+            "com.cootek.smartinputv5.Guide"
         ]
     },
     {
@@ -5200,7 +5451,9 @@
         "id": "com.clov4r.android.nil",
         "name": "MoboPlayer",
         "activity": [
-            "com.clov4r.android.nil.ui.activity.SplashActivity"
+            "com.clov4r.android.nil.ui.activity.SplashActivity",
+            "com.clov4r.android.nil.MainActivity",
+            "com.clov4r.android.nil.entrance.WelcomeActivity"
         ]
     },
     {
@@ -5297,7 +5550,9 @@
         "name": "Booking",
         "activity": [
             "com.booking.startup.HomeActivity",
-            "com.booking.activity.StartActivity"
+            "com.booking.activity.StartActivity",
+            "com.booking.activity.SplashActivity",
+            "com.booking.activity.StartActivitydefaultname"
         ]
     },
     {
@@ -5416,7 +5671,8 @@
         "name": "百度浏览器",
         "activity": [
             "com.baidu.browser.framework.BdBrowserActivity",
-            "com.baidu.searchbox.SplashActivity"
+            "com.baidu.searchbox.SplashActivity",
+            "com.baidu.browser.apps.BrowserActivity"
         ]
     },
     {
@@ -5591,7 +5847,8 @@
         "id": "com.adobe.reader",
         "name": "Adobe Acrobat Reader",
         "activity": [
-            "com.adobe.reader.AdobeReader"
+            "com.adobe.reader.AdobeReader",
+            "com.adobe.reader.AadingActivity"
         ]
     },
     {
@@ -5833,14 +6090,16 @@
         "id": "cn.andouya",
         "name": "Xender",
         "activity": [
-            "cn.xender.ui.activity.SplashActivity"
+            "cn.xender.ui.activity.SplashActivity",
+            "cn.andoumiao2.messenger.MainActivity"
         ]
     },
     {
         "id": "cn.amazon.mShop.android",
         "name": "亚马逊购物",
         "activity": [
-            "com.amazon.mShop.home.HomeActivity"
+            "com.amazon.mShop.home.HomeActivity",
+            "component"
         ]
     },
     {
@@ -5889,7 +6148,8 @@
             "au.com.shiftyjelly.pocketcasts.view.MainActivity",
             "au.com.shiftyjelly.pocketcasts.ui.TabWidget",
             "au.com.shiftyjelly.pocketcasts.ui.MainActivity_2",
-            "au.com.shiftyjelly.pocketcasts.ui.MainActivity_4"
+            "au.com.shiftyjelly.pocketcasts.ui.MainActivity_4",
+            "au.com.shiftyjelly.pocketcasts.ui.MainActivity_3"
         ]
     },
     {
@@ -6039,7 +6299,9 @@
         "name": "Candy Camera",
         "activity": [
             "com.joeware.android.gpulumera.camera.ActivityCamera",
-            "com.joeware.android.gpulumera.activity.ActivityCamera"
+            "com.joeware.android.gpulumera.activity.ActivityCamera",
+            "com.joeware.android.gpulumera.activity.ActivityCameraLaunch",
+            "com.joeware.anemcomponent"
         ]
     },
     {
@@ -6204,7 +6466,8 @@
         "id": "com.fdgentertainment.bananakong",
         "name": "Banana Kong",
         "activity": [
-            "com.prime31.UnityPlayerNativeActivity"
+            "com.prime31.UnityPlayerNativeActivity",
+            "com.fdgentertainment.bananakong.BananaKong"
         ]
     },
     {
@@ -6315,7 +6578,8 @@
         "activity": [
             "com.alibaba.intl.android.apps.poseidon.app.activity.ActivityMainMaterial",
             "com.alibaba.intl.android.apps.poseidon.app.activity.ActivitySplash",
-            "com.alibaba.intl.android.apps.poseidon.app.activity.ActivityWelcome"
+            "com.alibaba.intl.android.apps.poseidon.app.activity.ActivityWelcome",
+            "com.alibaba.intl.android.apps.poseidon.ui.ActSplash"
         ]
     },
     {
@@ -6324,7 +6588,8 @@
         "activity": [
             "bbc.mobile.news.v3.ui.splash.SplashActivity",
             "bbc.mobile.news.v3.app.TopLevelActivity",
-            "bbc.mobile.news.ww.HomeWwActivity"
+            "bbc.mobile.news.ww.HomeWwActivity",
+            "bbc.mobber.blockercom.mrn.ui.MrnSplashActivity"
         ]
     },
     {
@@ -6334,7 +6599,8 @@
             "com.quora.android.components.activities.LauncherActivity",
             "com.quora.android.LauncherActivity",
             "com.quora.android.LaunchFromUrlActivity",
-            "com.quora.android.StartupActivity"
+            "com.quora.android.StartupActivity",
+            "com.quora.androiitemcomponent"
         ]
     },
     {
@@ -6360,7 +6626,9 @@
         "name": "The Weather Channel",
         "activity": [
             "com.weather.Weather.app.SplashScreenActivity",
-            "com.weather.Weather.activity.WeatherController"
+            "com.weather.Weather.activity.WeatherController",
+            "free.vpn.unblock.proxy.freenetvpn.activity.SplashActivity",
+            "com.weather.WeatherNnfree.vpn.unblock.proxy.freenetvpn.activity.SplashActivity"
         ]
     },
     {
@@ -6401,7 +6669,8 @@
             "com.unity3d.player.UnityPlayerActivity",
             "com.ovelin.guitartuna.GuitarTunaActivity",
             "com.qq.a.demo.AdLauncherActivity",
-            "com.ovelin.guitartuna.activity.GuideActivity"
+            "com.ovelin.guitartuna.activity.GuideActivity",
+            "com.unity3d.player.Unityummerlab.screenfiltercom.summerlab.screenfilter.MainActivity"
         ]
     },
     {
@@ -6410,7 +6679,8 @@
         "activity": [
             "com.apportable.activity.VerdeActivity",
             "com.ironhidegames.android.kr.KRActivity",
-            "com.ironhidegames.android.kr.act_downloader.KRDownloaderActivity"
+            "com.ironhidegames.android.kr.act_downloader.KRDownloaderActivity",
+            "com.apportable.activity.nupcom.sec.penup.ui.SplashActivity"
         ]
     },
     {
@@ -6434,14 +6704,16 @@
         "id": "com.foursquare.robin",
         "name": "Swarm",
         "activity": [
-            "com.foursquare.robin.activities.MainActivity"
+            "com.foursquare.robin.activities.MainActivity",
+            "com.foursquare.robin.MainActivity"
         ]
     },
     {
         "id": "com.dropbox.android",
         "name": "Dropbox",
         "activity": [
-            "com.dropbox.android.activity.DropboxBrowser"
+            "com.dropbox.android.activity.DropboxBrowser",
+            "com.dropbox.android.FileBrowser"
         ]
     },
     {
@@ -6451,7 +6723,8 @@
             "com.avast.android.mobilesecurity.app.main.MainActivity",
             "com.avast.android.mobilesecurity.app.home.StartActivity",
             "com.avast.android.one.base.ui.main.MainActivity",
-            "com.avast.android.mobilesecurity.app.home.HomeActivity"
+            "com.avast.android.mobilesecurity.app.home.HomeActivity",
+            "com.avast.android.mobilesecurity.app.home.HomeActit"
         ]
     },
     {
@@ -6470,7 +6743,8 @@
             "com.amazon.venezia.Venezia",
             "com.amazon.mas.client.UriMatchActivity",
             "com.amazon.venezia.iap,KickStartActivity",
-            "com.amazon.venezia.activities.ContainerActivity"
+            "com.amazon.venezia.activities.ContainerActivity",
+            "com.amazon.venezia.iapKickStartActivity"
         ]
     },
     {
@@ -6481,7 +6755,8 @@
             "com.amazon.mShop.android.home.HomeActivity",
             "com.amazon.mShop.recommendations.RecommendationsActivity",
             "com.amazon.mShop.search.SearchActivity",
-            "com.amazon.mShop.details.ProductDetailsActivity"
+            "com.amazon.mShop.details.ProductDetailsActivity",
+            "com.amazon.mShop.android.MainActivity"
         ]
     },
     {
@@ -6572,7 +6847,8 @@
         "id": "com.popcap.pvz",
         "name": "植物大战僵尸",
         "activity": [
-            "com.popcap.pvz.Main"
+            "com.popcap.pvz.Main",
+            "ver.git.activities.RunActivity"
         ]
     },
     {
@@ -7316,7 +7592,8 @@
         "id": "com.cibn.tv",
         "name": "CIBN酷喵影视",
         "activity": [
-            "com.yunos.tv.yingshi.WelcomeActivity"
+            "com.yunos.tv.yingshi.WelcomeActivity",
+            "com.cibn.tv.WelcomeActivity"
         ]
     },
     {
@@ -7345,7 +7622,8 @@
         "name": "Chrome Beta",
         "activity": [
             "com.google.android.apps.chrome.Main",
-            "com.android.apps.chrome.Main"
+            "com.android.apps.chrome.Main",
+            "com.chrome.beta.Main"
         ]
     },
     {
@@ -7389,7 +7667,8 @@
         "id": "com.zuimeia.suite.magiclocker",
         "name": "空气锁屏",
         "activity": [
-            "com.qihoo.util.StartActivity"
+            "com.qihoo.util.StartActivity",
+            "com.zuimeia.suite.magiclocker.SplashActivity"
         ]
     },
     {
@@ -7482,14 +7761,18 @@
         "id": "jp.naver.linecamera.android",
         "name": "LINE camera",
         "activity": [
-            "jp.naver.linecamera.android.activity.ProxyActivity"
+            "jp.naver.linecamera.android.activity.ProxyActivity",
+            "jp.naver.pick.android.camera.activity.CameraActivity",
+            "jp.naver.pick.android.camera.activity.ProxyActivity",
+            "jp.naver.pick.android.camera.CameraActivity"
         ]
     },
     {
         "id": "dji.pilot",
         "name": "DJIGO",
         "activity": [
-            "dji.pilot.main.activity.DJILauncherActivity"
+            "dji.pilot.main.activity.DJILauncherActivity",
+            "dji.pilot.main.activity.DJIAoaActivitlliphsu.clock2.MainActivity"
         ]
     },
     {
@@ -7519,7 +7802,10 @@
         "name": "InstaSize",
         "activity": [
             "com.jsdev.instasize.activity.EditorActivity",
-            "com.jsdev.instasize.activities.MainActivity"
+            "com.jsdev.instasize.activities.MainActivity",
+            "com.jsdev.instasize.activity.HomeActivity",
+            "com.jsdev.instasize.activity.MainActivity",
+            "com.jsdev.instasize.activity.GalleryActivity"
         ]
     },
     {
@@ -7535,7 +7821,8 @@
         "activity": [
             "com.google.android.apps.genie.geniewidget.activities.NewsActivity",
             "com.google.android.apps.genie.geniewidget.activities.NewWidgetConfigurationActivity",
-            "com.google.android.apps.genie.geniewidget.activities.NewsWidgetConfigurationActivity"
+            "com.google.android.apps.genie.geniewidget.activities.NewsWidgetConfigurationActivity",
+            ".activities.NewsActivity"
         ]
     },
     {
@@ -7634,7 +7921,9 @@
             "com.google.android.apps.plus.phone.ViewCircleActivity",
             "com.google.android.apps.plus.widget.EsWidgetConfigurationActivity",
             "com.google.android.apps.plus.settings.SettingsActivity",
-            "com.google.android.apps.plus.phone.InviteContactActivity"
+            "com.google.android.apps.plus.phone.InviteContactActivity",
+            "com.google.android.apps.plus.pho",
+            "com.goitemdrawable"
         ]
     },
     {
@@ -7712,7 +8001,8 @@
         "name": "NearMe云笔记",
         "activity": [
             "com.nearme.note.ui.MainActivity",
-            "com.nearme.note.view.AllNoteActivity"
+            "com.nearme.note.view.AllNoteActivity",
+            "com.nearme.note.view.SetAndCheckPasswordActivity"
         ]
     },
     {
@@ -7762,7 +8052,8 @@
         "id": "us.pinguo.selfie",
         "name": "最美自拍",
         "activity": [
-            "us.pinguo.selfie.module.newhome.MainActivity"
+            "us.pinguo.selfie.module.newhome.MainActivity",
+            "us.pinguo.selfie.module.home.MainActivity"
         ]
     },
     {
@@ -7840,7 +8131,8 @@
         "id": "com.lbe.parallel",
         "name": "平行空间",
         "activity": [
-            "com.lbe.parallel.ui.tour.SplashActivity"
+            "com.lbe.parallel.ui.tour.SplashActivity",
+            "com.lbe.parallel.ckhd.freecom.alarmclockhd.activity.ClockActivity"
         ]
     },
     {
@@ -8068,7 +8360,8 @@
         "id": "com.linkbubble.playstore",
         "name": "Link Bubble",
         "activity": [
-            "com.linkbubble.ui.EntryActivity"
+            "com.linkbubble.ui.EntryActivity",
+            "com.linkbubble.ui.HomeActivity"
         ]
     },
     {
@@ -8205,7 +8498,9 @@
         "id": "org.dayup.gtask",
         "name": "GTasks",
         "activity": [
-            "org.dayup.gtask.activity.TaskActivity"
+            "org.dayup.gtask.activity.TaskActivity",
+            "org.dayup.gtask.GoogleTaskFragmentActivity",
+            "org.dayup.gtask.GoogleTaskActivity"
         ]
     },
     {
@@ -8269,7 +8564,8 @@
         "id": "net.greenmon.flava",
         "name": "me.time",
         "activity": [
-            "com.malangstudio.metime.intro.IntroActivity"
+            "com.malangstudio.metime.intro.IntroActivity",
+            "net.greenmon.flava.app.activity.FlavaLauncher"
         ]
     },
     {
@@ -8299,14 +8595,17 @@
         "activity": [
             "mobi.jackd.android.activity.LaunchActivity",
             "mobi.jackd.android.ui.activity.SplashActivity",
-            "com.appspot.scruffapp.features.splash.views.SplashActivity"
+            "com.appspot.scruffapp.features.splash.views.SplashActivity",
+            "mobi.jackd.android.Main"
         ]
     },
     {
         "id": "mobi.infolife.ezweather",
         "name": "轻松天气",
         "activity": [
-            "mobi.infolife.ezweather.WeatherDetailActivity"
+            "mobi.infolife.ezweather.WeatherDetailActivity",
+            "mobi.infolife.ezweather.StartPageActivity",
+            "mobi.infolife.ezweather.StartActivity"
         ]
     },
     {
@@ -8341,7 +8640,9 @@
         "id": "me.abitno.vplayer.t",
         "name": "Vplayer",
         "activity": [
-            "me.abitno.media.explorer.FileExplorerContainer"
+            "me.abitno.media.explorer.FileExplorerContainer",
+            "me.abitno.media.explorer.FileExplorer",
+            "me.abitno.media.explorer.SplashActivity"
         ]
     },
     {
@@ -8514,7 +8815,8 @@
             "com.yelp.android.ui.activities.RootActivity",
             "com.yelp.android.nearby.ui.ActivityNearby",
             "com.yelp.android.ui.ActivityNearby",
-            "com.yelp.android.home.ui.ActivityHomeScreen"
+            "com.yelp.android.home.ui.ActivityHomeScreen",
+            "com.yelp.android.nent"
         ]
     },
     {
@@ -8599,7 +8901,10 @@
         "name": "McAfee安全软件",
         "activity": [
             "com.mcafee.app.LauncherDelegateActivity",
-            "com.android.mcafee.ui.framework.BaseActivity"
+            "com.android.mcafee.ui.framework.BaseActivity",
+            "com.wsandroid.suite.activities.SplashActivity",
+            "com.wavesecure.activities.SplashActivity",
+            "com.mcafee.app.Launcheitemcomponent"
         ]
     },
     {
@@ -8648,7 +8953,8 @@
         "id": "com.visionobjects.calculator",
         "name": "手写计算器",
         "activity": [
-            "com.visionobjects.calculator.activity.MainActivity"
+            "com.visionobjects.calculator.activity.MainActivity",
+            "com.visionobjects.calculator.NotesMobileActivity"
         ]
     },
     {
@@ -8659,7 +8965,8 @@
             "com.vimeo.android.videoapp.VimeoActivity",
             "com.vimeo.android.videoapp.activities.authentication.LaunchActivity",
             "com.vimeo.android.videoapp.activities.LaunchActivity",
-            "com.vimeo.android.lib.model.VimeoActivity"
+            "com.vimeo.android.lib.model.VimeoActivity",
+            "com.vimeo.android.vidcom.vintedcom.vinted.activities.MDActivity"
         ]
     },
     {
@@ -8680,7 +8987,9 @@
         "name": "Vevo",
         "activity": [
             "com.vevo.MainActivity",
-            "com.vevo.activity.MainActivity"
+            "com.vevo.activity.MainActivity",
+            "com.vevo.Startup",
+            "com.vevo.tutorial.ActivityTutorial"
         ]
     },
     {
@@ -8725,7 +9034,8 @@
         "id": "com.twodboy.worldofgoofull",
         "name": "粘粘世界",
         "activity": [
-            "com.twodboy.worldofgoofull.WorldOfGooFull"
+            "com.twodboy.worldofgoofull.WorldOfGooFull",
+            "mobi.vserv.android.adengine.VservAdManager"
         ]
     },
     {
@@ -8880,7 +9190,8 @@
         "id": "com.socialnmobile.dictapps.notepad.color.note",
         "name": "彩色笔记",
         "activity": [
-            "com.socialnmobile.colornote.activity.Main"
+            "com.socialnmobile.colornote.activity.Main",
+            "com.socialnmobile.colornote.activity.NoteList"
         ]
     },
     {
@@ -8973,7 +9284,8 @@
         "id": "com.runtastic.android.heartrate.pro",
         "name": "Runtastic Heart Rate PRO",
         "activity": [
-            "com.runtastic.android.heartrate.activities.HrLoginActivity"
+            "com.runtastic.android.heartrate.activities.HrLoginActivity",
+            "com.runtastic.android.heartrate.activities.HrLoginActivitycomponent"
         ]
     },
     {
@@ -8993,7 +9305,8 @@
             "com.roidapp.photogrid.common.AdMobActivity",
             "com.roidapp.photogrid.AdMobActivity",
             "com.roidapp.photogrid.ModeSelect",
-            "com.roidapp.photogrid.release.AdMobActivity"
+            "com.roidapp.photogrid.release.AdMobActivity",
+            "com.roidapp.photHounditemcomponent"
         ]
     },
     {
@@ -9128,7 +9441,9 @@
         "id": "com.northpark.pushups",
         "name": "俯卧撑教练",
         "activity": [
-            "com.northpark.pushups.SplashActivity"
+            "com.northpark.pushups.SplashActivity",
+            "com.northpark.pushups.AdMobActivity",
+            "com.northpark.pushups.MainActivity"
         ]
     },
     {
@@ -9138,7 +9453,8 @@
             "com.nianticproject.ingress.IngressActivity",
             "com.nianticproject.ingress.NemesisActivity",
             "com.niantic.nemesis.NemesisActivity",
-            "com.google.firebase.MessagingUnityPlayerActivity"
+            "com.google.firebase.MessagingUnityPlayerActivity",
+            "com.nianticproject.ingress.Nemng"
         ]
     },
     {
@@ -9417,7 +9733,8 @@
         "name": "Candy Crush Saga Game Guide",
         "activity": [
             "com.king.candycrushsaga.CandyCrushSagaActivity",
-            "com.aiwu.Splash"
+            "com.aiwu.Splash",
+            "com.king.candycruainActivity"
         ]
     },
     {
@@ -9431,7 +9748,8 @@
         "id": "com.kapp.ifont",
         "name": "爱字体",
         "activity": [
-            "com.kapp.ifont.ui.SplashScreenActivity"
+            "com.kapp.ifont.ui.SplashScreenActivity",
+            "com.kapp.ifont.ui.HomeActivity"
         ]
     },
     {
@@ -9476,7 +9794,8 @@
             "com.jiubang.goscreenlock.activity.navigation.StartUpFirstActivity",
             "com.jiubang.goscreenlock.theme.mythemes.GOLauncherGuider",
             "com.jiubang.goscreenlock.theme.mythemes.MyThemes",
-            "com.jiubang.goscreenlock.activity.LockScreenSettingActivity"
+            "com.jiubang.goscreenlock.activity.LockScreenSettingActivity",
+            "com.jiubang.goscre.google.android.apps.plus.phone.PhotoOneUpActivity"
         ]
     },
     {
@@ -9519,7 +9838,9 @@
         "name": "GO输入法精简版",
         "activity": [
             "com.jb.gokeyboard.MainActivity",
-            "com.keyboard.gdpr.ui.GdprCheckActivity"
+            "com.keyboard.gdpr.ui.GdprCheckActivity",
+            "com.jb.gokeyboard.GoKeyboardSetting",
+            "com.jb.gokeyboard.MaponentInfocom.horoscope.mydailyhoroscope.mydailyhoroscopecom.horoscope.mydailyhoroscope.mydailyhoroscope.MainActivity"
         ]
     },
     {
@@ -9580,7 +9901,8 @@
         "name": "宜家家居指南",
         "activity": [
             "com.ikea.catalogue.android.Splash",
-            "com.ec.demo.Splash"
+            "com.ec.demo.Splash",
+            "com.ikea.catalogue.android.splash"
         ]
     },
     {
@@ -9803,7 +10125,8 @@
         "activity": [
             "com.gau.go.launcherex.gowidget.framework.GoWidgetActivity",
             "com.jiubang.goweather.GOWeatherActivity",
-            "com.jiubang.goweather.WelcomeActivity"
+            "com.jiubang.goweather.WelcomeActivity",
+            "com.gau.go.launcherex.gowidgeent.app.activities.SplashActivity"
         ]
     },
     {
@@ -9833,7 +10156,8 @@
         "activity": [
             "com.fitbit.FirstActivity",
             "com.fitbit.profile.ui.StartupScreen",
-            "com.fitbit.onboarding.landing.LandingActivity_"
+            "com.fitbit.onboarding.landing.LandingActivity_",
+            "com.fitbit.onboarding.landing.LandingActivity"
         ]
     },
     {
@@ -9991,7 +10315,9 @@
         "id": "com.cnn.mobile.android.phone",
         "name": "CNN在线新闻",
         "activity": [
-            "com.cnn.mobile.android.phone.features.splash.SplashActivity"
+            "com.cnn.mobile.android.phone.features.splash.SplashActivity",
+            "com.cnn.mobile.android.phone.ui.SplashActivity",
+            "com.cnn.mobile.android.phone.HeadlineActivity"
         ]
     },
     {
@@ -10064,7 +10390,8 @@
         "id": "com.buak.Link2SD",
         "name": "Link2SD",
         "activity": [
-            "com.buak.Link2SD.Link2SD"
+            "com.buak.Link2SD.Link2SD",
+            "com.buak.link2sd.LauncherMainActivity"
         ]
     },
     {
@@ -10164,7 +10491,8 @@
         "id": "com.antutu.powersaver",
         "name": "省电王",
         "activity": [
-            "com.antutu.powersaver.PowerSaverActivity"
+            "com.antutu.powersaver.PowerSaverActivity",
+            "com.antutur.activity.StartActivity"
         ]
     },
     {
@@ -10523,7 +10851,8 @@
         "id": "se.perigee.android.seven",
         "name": "Seven",
         "activity": [
-            "com.perigee.seven.ui.activity.SplashActivity"
+            "com.perigee.seven.ui.activity.SplashActivity",
+            "com.perigee.seven.ui.activity.MainActivity"
         ]
     },
     {
@@ -10543,7 +10872,8 @@
         "activity": [
             "com.medium.android.donkey.start.SplashActivity",
             "com.medium.android.donkey.start.SignInActivity",
-            "android.support.main.a"
+            "android.support.main.a",
+            "com.medium.androeanmaster.security.heartbleedcom.cleanmaster.security.heartbleed.main.MainActivity"
         ]
     },
     {
@@ -10700,7 +11030,9 @@
         "name": "Onefootball",
         "activity": [
             "com.onefootball.android.activity.FastLaunchSplashScreenActivity",
-            "de.motain.iliga.activity.FastLaunchSplashScreenActivity"
+            "de.motain.iliga.activity.FastLaunchSplashScreenActivity",
+            "de.motain.iliga.activity.SplashScreenActivity",
+            "de.motain.iliga.activity.MainActivity"
         ]
     },
     {
@@ -10752,7 +11084,10 @@
     },
     {
         "id": "com.youba.flashlight",
-        "name": "终极手电筒"
+        "name": "终极手电筒",
+        "activity": [
+            "com.youba.flashlight.YFlashLightActivity"
+        ]
     },
     {
         "id": "com.yidian.health",
@@ -10840,7 +11175,10 @@
             "com.trivago.activities.SplashActivity",
             "com.trivago.main.MainActivity",
             "com.trivago.ui.main.MainActivity",
-            "com.trivago.ft.main.frontend.MainActivity"
+            "com.trivago.ft.main.frontend.MainActivity",
+            "com.trivago.activities.MainActivity",
+            "com.trivago.activities.StartupActivity",
+            "c.android.mdm.client.common.activity.LauncherActivity"
         ]
     },
     {
@@ -10930,7 +11268,10 @@
     },
     {
         "id": "com.noom.walk",
-        "name": "Noom计步器"
+        "name": "Noom计步器",
+        "activity": [
+            "com.noom.walk.Homeobi.infolife.appshare.AppShareActivity"
+        ]
     },
     {
         "id": "com.noodlecake.rsb",
@@ -10946,7 +11287,10 @@
     },
     {
         "id": "com.netigen.metronomedemo",
-        "name": "最好的节拍器"
+        "name": "最好的节拍器",
+        "activity": [
+            "com.netigen.metronomedemo.loader.SplashActivity"
+        ]
     },
     {
         "id": "com.nerdyoctopus.gamedots",
@@ -10985,7 +11329,8 @@
         "activity": [
             "com.mobisystems.office.splashScreen.SplashScreenActivity",
             "com.mobisystems.office.FileBrowser",
-            "com.mobisystems.office.OfficeLauncher"
+            "com.mobisystems.office.OfficeLauncher",
+            "com.mobisystems.eula.EulaActivity"
         ]
     },
     {
@@ -11001,7 +11346,8 @@
         "name": "SoundHound",
         "activity": [
             "com.soundhound.android.appcommon.activity.SplashScreenActivity",
-            "com.soundhound.android.appcommon.activity.SoundHound"
+            "com.soundhound.android.appcommon.activity.SoundHound",
+            "com.soundhound.android.appcommon.activity.SplashScreenActivitmakelifesimple.duplicatedetectorcom.makelifesimple.duplicatedetector.LandingPage"
         ]
     },
     {
@@ -11089,7 +11435,11 @@
         "name": "小黄鸡",
         "activity": [
             "com.ismaker.android.simsimi.activity.LaunchActivity",
-            "com.ismaker.android.simsimi.ui.launch.LaunchActivity"
+            "com.ismaker.android.simsimi.ui.launch.LaunchActivity",
+            "com.ismaker.android.simsimi.MainActivity",
+            "com.ismaker.android.simsimi.Main",
+            "com.ismaker.android.simsimi.ChatActivity",
+            "com.ismaker.android.simsimi.SimsimiForAndroid"
         ]
     },
     {
@@ -11143,7 +11493,10 @@
     },
     {
         "id": "com.forthblue.pool",
-        "name": "Pool Master Pro"
+        "name": "Pool Master Pro",
+        "activity": [
+            "com.forthblue.pool.Main"
+        ]
     },
     {
         "id": "com.fn.android",
@@ -11184,7 +11537,8 @@
         "name": "星图",
         "activity": [
             "com.escapistgames.starchartgoogleplay.StarChart",
-            "causallink.assets.DeepLinkBridge"
+            "causallink.assets.DeepLinkBridge",
+            "com.escapistgames.starchart.StarChart"
         ]
     },
     {
@@ -11193,15 +11547,24 @@
     },
     {
         "id": "com.ecapycsw.onetouchdrawing",
-        "name": "一笔画"
+        "name": "一笔画",
+        "activity": [
+            "com.ecapycsw.onetouchdrawing.OtD"
+        ]
     },
     {
         "id": "com.digiplex.game",
-        "name": "2048"
+        "name": "2048",
+        "activity": [
+            "com.digiplex.game.MainActivity"
+        ]
     },
     {
         "id": "com.dianping.t",
-        "name": "团购"
+        "name": "团购",
+        "activity": [
+            "com.dianping.t.ui.activity.SplashScreenActiTelfortiTVitemcomponent"
+        ]
     },
     {
         "id": "com.cronlygames.hanzi",
@@ -11236,7 +11599,8 @@
         "activity": [
             "com.cheerfulinc.flipagram.FirstLaunchActivity",
             "com.ss.android.ugc.live.splash.LiveSplashActivity",
-            "com.ss.android.ugc.live.main.MainActivity"
+            "com.ss.android.ugc.live.main.MainActivity",
+            "com.cheerfulinc.flipagram.MainActivity"
         ]
     },
     {
@@ -11416,7 +11780,8 @@
         "activity": [
             "com.grab.pax.newface.presentation.newface.NewFace",
             "com.myteksi.passenger.splash.SplashActivity",
-            "com.grab.pax.Home"
+            "com.grab.pax.Home",
+            "com.myteksi.passenger.v3.splash.SplashActivity"
         ]
     },
     {
@@ -11486,7 +11851,8 @@
         "name": "Vine",
         "activity": [
             "co.vine.android.StartActivity",
-            "co.vine.android.MainActivity"
+            "co.vine.android.MainActivity",
+            "co.vine.android.VineLauncherMainActivity"
         ]
     },
     {
@@ -11494,7 +11860,8 @@
         "name": "ZINIO",
         "activity": [
             "com.zinio.mobile.android.reader.view.SplashScreenActivity",
-            "com.zinio.baseapplication.presentation.splash.view.activity.SplashActivity"
+            "com.zinio.baseapplication.presentation.splash.view.activity.SplashActivity",
+            "com.zinio.mobile.android.reader.ui.activity.SplashScreenActivity"
         ]
     },
     {
@@ -11522,7 +11889,9 @@
         "id": "com.usatoday.android.news",
         "name": "USA TODAY",
         "activity": [
-            "com.gannett.android.news.ActivityLoading"
+            "com.gannett.android.news.ActivityLoading",
+            "com.usatoday.android.news.ui.activity.ActivityLoading",
+            "com.usatoday.android.news.MainActivity"
         ]
     },
     {
@@ -11537,7 +11906,8 @@
         "name": "购物目标",
         "activity": [
             "com.target.ui.activity.NavigationActivity",
-            "com.target.apptheming.icon.DefaultIcon"
+            "com.target.apptheming.icon.DefaultIcon",
+            "com.target.android.activity.TopLevelNavigationActivity"
         ]
     },
     {
@@ -11552,7 +11922,9 @@
         "name": "圣经",
         "activity": [
             "com.youversion.ui.MainActivity",
-            "youversion.bible.app.MainActivity"
+            "youversion.bible.app.MainActivity",
+            "com.youversion.mobile.android.screens.LoadingActivity",
+            "com.youversion.mobile.android.screens.activities.LoadingActivity"
         ]
     },
     {
@@ -11560,7 +11932,8 @@
         "name": "潘多拉音乐电台",
         "activity": [
             "com.pandora.android.Main",
-            "com.pandora.android.LauncherActivity"
+            "com.pandora.android.LauncherActivity",
+            "com.pandora.android.Toggleritemcomponent"
         ]
     },
     {
@@ -11569,7 +11942,8 @@
         "activity": [
             "com.overlook.android.fing.SplashActivity",
             "com.overlook.android.fing.ui.main.SplashActivity",
-            "com.overlook.android.fing.MainActivity"
+            "com.overlook.android.fing.MainActivity",
+            "com.overlook.android.fing.FingActivity"
         ]
     },
     {
@@ -11610,7 +11984,8 @@
         "name": "Issuu杂志世界",
         "activity": [
             "com.issuu.app.launch.LaunchActivity",
-            "com.issuu.app.activity.MainActivity"
+            "com.issuu.app.activity.MainActivity",
+            "com.issuu.app.activity.SplashActivity"
         ]
     },
     {
@@ -11625,7 +12000,9 @@
         "id": "com.intsig.BCRLite",
         "name": "名片全能王",
         "activity": [
-            "com.intsig.camcard.BcrFirstLaunchGuide"
+            "com.intsig.camcard.BcrFirstLaunchGuide",
+            "com.intsig.BCRLite.MainActivity",
+            "com.intsig.BCRLite.BcrMainActivity"
         ]
     },
     {
@@ -11640,7 +12017,9 @@
         "id": "com.groupon",
         "name": "Groupon",
         "activity": [
-            "com.groupon.activity.TodaysDeal"
+            "com.groupon.activity.TodaysDeal",
+            "com.groupon.activity.Splash",
+            "com.groupon.aponentInfoflar2.exkernelmanagera.a"
         ]
     },
     {
@@ -11683,7 +12062,9 @@
         "name": "Best Buy",
         "activity": [
             "com.bestbuy.android.activity.HomeScreen",
-            "com.bestbuy.android.activity.SplashActivity"
+            "com.bestbuy.android.activity.SplashActivity",
+            "com.bestbuy.android.module.home.activity.Home",
+            "com.bestbuy.android.activities.home.SplashActivity"
         ]
     },
     {
@@ -11697,7 +12078,8 @@
         "id": "com.baseapp.eyeem",
         "name": "EyeEm",
         "activity": [
-            "com.baseapp.eyeem.Start"
+            "com.baseapp.eyeem.Start",
+            "com.baseapp.eyeem.Eyeem"
         ]
     },
     {
@@ -11705,7 +12087,8 @@
         "name": "天气预报WeatherBug",
         "activity": [
             "com.aws.android.app.ui.HomeActivity",
-            "com.aws.android.Typhoon"
+            "com.aws.android.Typhoon",
+            "com.aws.android.app.ui.HomeActivityn"
         ]
     },
     {
@@ -11720,7 +12103,9 @@
         "name": "ASKfm: Ask & Chat Anonymously",
         "activity": [
             "com.askfm.welcome.SplashScreenActivity",
-            "com.askfm.activity.SplashActivity"
+            "com.askfm.activity.SplashActivity",
+            "com.askfm.AskfmActivity",
+            "com.askfm.activity.SplashScreenActivity"
         ]
     },
     {
@@ -11806,7 +12191,8 @@
         "activity": [
             "com.htc.music.browserlayer.MusicBrowserTabActivity",
             "com.htc.music.HtcMusic",
-            "com.htc.music.MediaPlaybackService"
+            "com.htc.music.MediaPlaybackService",
+            "com.htc.music.HtcMufocom.htc.calendarcom.htc.calendar.LaunchActivity"
         ]
     },
     {
@@ -11869,7 +12255,8 @@
         "id": "wenhr.Mcdonalds",
         "name": "麦当劳优惠券",
         "activity": [
-            "wenhr.Mcdonalds.Splash"
+            "wenhr.Mcdonalds.Splash",
+            "wenhr.Mcdonalds.Main"
         ]
     },
     {
@@ -12111,7 +12498,9 @@
         "id": "com.qo.android.am3",
         "name": "Quickoffice",
         "activity": [
-            "com.qo.android.quickoffice.QuickofficeDispatcher"
+            "com.qo.android.quickoffice.QuickofficeDispatcher",
+            "com.qo.android.am3.DefaultActivity",
+            "com.qo.android.quickcommon.SplashActivity"
         ]
     },
     {
@@ -12182,7 +12571,8 @@
         "id": "com.mtvn.mtvPrimeAndroid",
         "name": "音乐电视网MTV",
         "activity": [
-            "com.vmn.android.me.MainActivity"
+            "com.vmn.android.me.MainActivity",
+            "com.mtvn.mtvPrimeAndroid.activities.SplashActivity"
         ]
     },
     {
@@ -12337,7 +12727,8 @@
         "id": "com.e8tracks",
         "name": "手工网络电台",
         "activity": [
-            "com.e8tracks.ui.activities.LauncherActivity"
+            "com.e8tracks.ui.activities.LauncherActivity",
+            "com.e8tracks.activity.LauncherActivity"
         ]
     },
     {
@@ -12380,7 +12771,8 @@
         "name": "Buzz桌面",
         "activity": [
             "com.buzzpia.aqua.launcher.app.service.web.HomepackbuzzActivity",
-            "com.buzzpia.aqua.launcher.app.EntryPointActivity"
+            "com.buzzpia.aqua.launcher.app.EntryPointActivity",
+            "com.buzzpia.aqua.launcher.LauncherActivity"
         ]
     },
     {
@@ -12408,7 +12800,8 @@
         "id": "com.autodesk.autocadws",
         "name": "AutoCAD 360",
         "activity": [
-            "com.autodesk.autocadws.view.activities.StartupActivity"
+            "com.autodesk.autocadws.view.activities.StartupActivity",
+            "com.autodesk.autocadws.platform.app.startup.LaunchActivity"
         ]
     },
     {
@@ -12471,7 +12864,8 @@
         "id": "com.pastagames.ro1mobile",
         "name": "雷曼：丛林探险",
         "activity": [
-            "com.pastagames.ro1mobile.LaunchActivity"
+            "com.pastagames.ro1mobile.LaunchActivity",
+            "com.pastagames.android.LaunchActivity"
         ]
     },
     {
@@ -12540,7 +12934,10 @@
     },
     {
         "id": "com.firsttouchgames.score",
-        "name": "世界杯进球！"
+        "name": "世界杯进球！",
+        "activity": [
+            "com.firsttouchgames.score.MainActivity"
+        ]
     },
     {
         "id": "net.ticktocklab.stairs",
@@ -12556,7 +12953,10 @@
     },
     {
         "id": "com.dotgears.swing",
-        "name": "摇摆直升机"
+        "name": "摇摆直升机",
+        "activity": [
+            "com.dotgears.swing.SplashScreen"
+        ]
     },
     {
         "id": "wlm.com.mm.ui",
@@ -12837,7 +13237,10 @@
     },
     {
         "id": "com.feelingtouch.gnz",
-        "name": "暴击僵尸"
+        "name": "暴击僵尸",
+        "activity": [
+            "com.feelingtouch.gnz.FirstPage"
+        ]
     },
     {
         "id": "com.goodreads",
@@ -12845,7 +13248,8 @@
         "activity": [
             "com.goodreads.kindle.ui.activity.SplashActivity",
             "com.goodreads.android.activity.MainActivity",
-            "com.goodreads.kindle.ui.activity.RoutingActivity"
+            "com.goodreads.kindle.ui.activity.RoutingActivity",
+            "com.goodreads.android.activity.MainMenuActivity"
         ]
     },
     {
@@ -12954,7 +13358,10 @@
     },
     {
         "id": "com.evernote.food",
-        "name": "印象笔记·食记"
+        "name": "印象笔记·食记",
+        "activity": [
+            "com.evernote.food.FoodActivity"
+        ]
     },
     {
         "id": "com.ninegag.android.app",
@@ -12971,7 +13378,8 @@
         "name": "Twitch",
         "activity": [
             "tv.twitch.android.apps.TwitchLandingActivity",
-            "tv.twitch.android.apps.SplashScreenActivity"
+            "tv.twitch.android.apps.SplashScreenActivity",
+            "tv.twitch.android.apps.TwitchSearchActivity"
         ]
     },
     {
@@ -13029,7 +13437,8 @@
         "id": "com.underwood.calendar",
         "name": "Today Calendar",
         "activity": [
-            "com.android.calendar.AllInOneActivity"
+            "com.android.calendar.AllInOneActivity",
+            "com.underwood.calendar.MainActivity"
         ]
     },
     {
@@ -13059,7 +13468,8 @@
         "id": "com.omgpop.dstpaid",
         "name": "你画我猜",
         "activity": [
-            "org.cocos2dx.cpp.AppActivity"
+            "org.cocos2dx.cpp.AppActivity",
+            "com.omgpop.dstpaid.Main"
         ]
     },
     {
@@ -13185,7 +13595,8 @@
         "id": "com.northpark.situps",
         "name": "仰卧起坐教练",
         "activity": [
-            "com.northpark.situps.SplashActivity"
+            "com.northpark.situps.SplashActivity",
+            "com.northpark.situps.AdMobActivity"
         ]
     },
     {
@@ -13262,7 +13673,9 @@
         "name": "Tango",
         "activity": [
             "com.sgiggle.production.AppInitActivity",
-            "com.sgiggle.production.SplashScreen"
+            "com.sgiggle.production.SplashScreen",
+            "com.sgiggle.production.Startup",
+            "com.sgiggle.productioine_magic_love_girl.MainActivity"
         ]
     },
     {
@@ -13344,7 +13757,8 @@
         "id": "com.miui.fmradio",
         "name": "收音机",
         "activity": [
-            "com.miui.fmradio.FmRadioActivity"
+            "com.miui.fmradio.FmRadioActivity",
+            "com.miui.fmradio.FMRadioMain"
         ]
     },
     {
@@ -13581,7 +13995,8 @@
         "id": "com.gameloft.android.ANMP.GloftA6HP",
         "name": "狂野飙车6",
         "activity": [
-            "com.idreamsky.gamecenter.ui.SkynetSplashActivity"
+            "com.idreamsky.gamecenter.ui.SkynetSplashActivity",
+            "com.gameloft.android.ANMP.GloftA6HP.GLGame"
         ]
     },
     {
@@ -13685,7 +14100,10 @@
     },
     {
         "id": "com.mediocre.sprinkle",
-        "name": "超级救火队"
+        "name": "超级救火队",
+        "activity": [
+            "com.mediocre.sprinkle.Main"
+        ]
     },
     {
         "id": "com.changker.changker",
@@ -13695,7 +14113,8 @@
         "id": "uk.co.nickfines.RealCalc",
         "name": "科学计算器",
         "activity": [
-            "uk.co.nickfines.RealCalc.Calculator"
+            "uk.co.nickfines.RealCalc.Calculator",
+            "uk.co.nickfines.RealCalc.Calculoid.activity.DuckDuckGo"
         ]
     },
     {
@@ -13749,7 +14168,10 @@
         "name": "Lookout",
         "activity": [
             "com.lookout.ui.LoadDispatch",
-            "com.lookout.ui.LoadDispatch-SecurityLabel"
+            "com.lookout.ui.LoadDispatch-SecurityLabel",
+            "com.lookout.ui.LoadDispatchSecurityLabel",
+            "com.lookout.LookoutActivity",
+            "com.lookout.ui.LoadDispatchDefault"
         ]
     },
     {
@@ -13776,7 +14198,8 @@
         "activity": [
             "com.htc.fm.ap.activity.FMRadioMain",
             "com.htc.fm.FMRadioMain",
-            "com.htc.fm.FMRadio"
+            "com.htc.fm.FMRadio",
+            "com.htc.fm.activity.FMRadioMain"
         ]
     },
     {
@@ -13833,7 +14256,8 @@
         "id": "com.nextmedia",
         "name": "蘋果日報",
         "activity": [
-            "com.nextmedia.activity.SplashScreenActivity"
+            "com.nextmedia.activity.SplashScreenActivity",
+            "com.nextmedia.apple.hk.Loading"
         ]
     },
     {
@@ -13978,7 +14402,8 @@
         "name": "Kik",
         "activity": [
             "kik.android.chat.activity.IntroActivity",
-            "kik.android.chat.fragment.KikFragmentActivity"
+            "kik.android.chat.fragment.KikFragmentActivity",
+            "kik.ne.metronome.MetronomeBeatsActivity"
         ]
     },
     {
@@ -13999,14 +14424,16 @@
         "id": "jp.nicovideo.android",
         "name": "niconico",
         "activity": [
-            "jp.nicovideo.android.StartupActivity"
+            "jp.nicovideo.android.StartupActivity",
+            "jp.nicovideo.android.MainActivity"
         ]
     },
     {
         "id": "com.samsung.android.sm",
         "name": "智能管理器",
         "activity": [
-            "com.samsung.android.sm.app.dashboard.SmartManagerDashBoardActivity"
+            "com.samsung.android.sm.app.dashboard.SmartManagerDashBoardActivity",
+            "com.samsung.android.sm.ui.dashboard.SmartManagerDashBoardActivity"
         ]
     },
     {
@@ -14020,7 +14447,12 @@
         "id": "com.htc.android.htcsetupwizard",
         "name": "安装向导",
         "activity": [
-            "com.htc.android.htcsetupwizard.SetupWizardActivity"
+            "com.htc.android.htcsetupwizard.SetupWizardActivity",
+            "com.htc.android.htcsetupwizard.MainActivity",
+            "com.htc.android.htcsetupwizard.activity.TutorialActivity",
+            "com.htc.android.htcsetupwizard.tmo.TmoHomeScreenReadyRelaunch",
+            "com.htc.android.htcsetupwizard.activity.SetupScreenActivity",
+            "com.htc.android.htcsetupwizard.tmo.TmoHomeScreenReadyActivity"
         ]
     },
     {
@@ -14061,7 +14493,11 @@
         "id": "com.cooliris.media",
         "name": "Cooliris",
         "activity": [
-            "com.cooliris.media.Gallery"
+            "com.cooliris.media.Gallery",
+            "com.cooliris.media.GalleryForVideo",
+            "com.cooliris.media.VideoStubActivity",
+            "com.tapntap.photos.PhotosActivity",
+            "com.tapntap.videos.VideosActivity"
         ]
     },
     {
@@ -14157,7 +14593,10 @@
     },
     {
         "id": "com.jiubang.goscreenlock.plugin.lockscreen",
-        "name": "一键锁屏"
+        "name": "一键锁屏",
+        "activity": [
+            "com.jiubang.goscreenlock.plugin.lockscreen.SettingActivity"
+        ]
     },
     {
         "id": "com.duodian.zilihj",
@@ -14264,12 +14703,17 @@
         "id": "com.washingtonpost.android",
         "name": "华盛顿邮报",
         "activity": [
-            "com.wapo.flagship.SplashActivity"
+            "com.wapo.flagship.SplashActivity",
+            "com.washingtonpost.android.view.SplashScreenActivity",
+            "com.wapo.fWorldofGooitemcomponent"
         ]
     },
     {
         "id": "zsj.android.uninstall",
-        "name": "系统清道夫"
+        "name": "系统清道夫",
+        "activity": [
+            "qingdaofu.toolbox.ToolBoxActivity"
+        ]
     },
     {
         "id": "tw.chaozhuyin",
@@ -14284,7 +14728,10 @@
     },
     {
         "id": "pl.idreams.jellydefense",
-        "name": "果冻防御"
+        "name": "果冻防御",
+        "activity": [
+            "com.unity3d.player.UnityPlayerProom.l.launcher.prokeycom.l.launcher.prokey.MainActivity"
+        ]
     },
     {
         "id": "pj.romshop",
@@ -14337,7 +14784,10 @@
     },
     {
         "id": "jp.r246.twicca",
-        "name": "Twicca"
+        "name": "Twicca",
+        "activity": [
+            "jp.r246.twicca.timelines.Home"
+        ]
     },
     {
         "id": "jp.naver.SJLGWR",
@@ -14426,11 +14876,17 @@
     },
     {
         "id": "com.yahoo.mobile.client.android.screen",
-        "name": "雅虎Screen"
+        "name": "雅虎Screen",
+        "activity": [
+            "com.yahoo.mobile.client.android.screen.YGridActivity"
+        ]
     },
     {
         "id": "com.yahoo.mobile.client.android.atom",
-        "name": "雅虎新闻摘要News Digest"
+        "name": "雅虎新闻摘要News Digest",
+        "activity": [
+            "com.yahoo.mobile.client.android.atom.ui.activity.NewsDigestActivity"
+        ]
     },
     {
         "id": "com.wpd.game.popstar",
@@ -14469,7 +14925,10 @@
     },
     {
         "id": "com.verge.android",
-        "name": "The Verge"
+        "name": "The Verge",
+        "activity": [
+            "com.verge.android.VergeMain"
+        ]
     },
     {
         "id": "com.vee.beauty",
@@ -14492,7 +14951,10 @@
     },
     {
         "id": "com.tinymission.dailyabworkoutfree1",
-        "name": "日常形体训练之腰腹"
+        "name": "日常形体训练之腰腹",
+        "activity": [
+            "com.tinymission.dailyabworkoutfree1.Home_Activity"
+        ]
     },
     {
         "id": "com.tf.thinkdroid.samsung",
@@ -14520,7 +14982,10 @@
     },
     {
         "id": "com.StudioOnMars.CSPortable",
-        "name": "正义枪战"
+        "name": "正义枪战",
+        "activity": [
+            "com.unity3d.player.unityplayerproxyactivity"
+        ]
     },
     {
         "id": "com.stubhub",
@@ -14535,11 +15000,17 @@
     },
     {
         "id": "com.splashtop.remote",
-        "name": "Splashtop"
+        "name": "Splashtop",
+        "activity": [
+            "com.splashtop.remote.EulaActivity"
+        ]
     },
     {
         "id": "com.sothree.umano",
-        "name": "Umano听新闻"
+        "name": "Umano听新闻",
+        "activity": [
+            "com.sothree.umano.activities.HomeActivity"
+        ]
     },
     {
         "id": "com.snda.tts.service",
@@ -14557,7 +15028,8 @@
         "id": "com.skvalex.callrecorder",
         "name": "通话录音 CallRecorder",
         "activity": [
-            "com.skvalex.callrecorder.LauncherActivity"
+            "com.skvalex.callrecorder.LauncherActivity",
+            "com.skvalex.callrecorder.CallRecorderActivity"
         ]
     },
     {
@@ -14580,7 +15052,11 @@
     },
     {
         "id": "com.samsung.mdl.radio",
-        "name": "牛奶音乐"
+        "name": "牛奶音乐",
+        "activity": [
+            "com.samsung.mdl.radio.MainActivity",
+            "com.samsung.mdl.radio.radiostub.RadioStubActivity"
+        ]
     },
     {
         "id": "com.rytong.bankgdb",
@@ -14617,7 +15093,10 @@
     },
     {
         "id": "com.readability",
-        "name": "Readability"
+        "name": "Readability",
+        "activity": [
+            "com.readability.activities.splash.SplashActivity"
+        ]
     },
     {
         "id": "com.quip.quip",
@@ -14681,7 +15160,10 @@
     },
     {
         "id": "com.outfit7.jigtyfree",
-        "name": "Jigty拼图游戏"
+        "name": "Jigty拼图游戏",
+        "activity": [
+            "com.outfit7.jigtyfree.Main"
+        ]
     },
     {
         "id": "com.openrice.android",
@@ -14704,11 +15186,17 @@
     },
     {
         "id": "com.nike.pass.root",
-        "name": "Nike足球"
+        "name": "Nike足球",
+        "activity": [
+            "com.nike.pass.activity.MainControllerActivity"
+        ]
     },
     {
         "id": "com.nike.fb",
-        "name": "Nike+运动腕带"
+        "name": "Nike+运动腕带",
+        "activity": [
+            "com.nike.fb.MainActivity"
+        ]
     },
     {
         "id": "com.netease.ldxy",
@@ -14739,7 +15227,10 @@
     },
     {
         "id": "com.mx.browser.tablet",
-        "name": "傲游浏览器for Pad"
+        "name": "傲游浏览器for Pad",
+        "activity": [
+            "com.mx.browser.SplashActivity"
+        ]
     },
     {
         "id": "com.Moco",
@@ -14760,7 +15251,8 @@
         "id": "com.mobeam.beepngo",
         "name": "Beep",
         "activity": [
-            "com.mobeam.beepngo.main.MainActivity"
+            "com.mobeam.beepngo.main.MainActivity",
+            "com.mobeam.beepngo.activities.SplashActivity"
         ]
     },
     {
@@ -14839,7 +15331,10 @@
     },
     {
         "id": "com.jawbone.up",
-        "name": "UP"
+        "name": "UP",
+        "activity": [
+            "com.jawbone.up.oobe.OOBEFragmentActivity"
+        ]
     },
     {
         "id": "com.jadenine.email",
@@ -14947,7 +15442,8 @@
         "id": "com.gameloft.android.ANMP.GloftM4HM",
         "name": "现代战争4",
         "activity": [
-            "com.gameloft.android.ANMP.GloftM4HM.MC4"
+            "com.gameloft.android.ANMP.GloftM4HM.MC4",
+            "com.gameloft.android.ANMP.GloftM4HM.SplashScreenActivity"
         ]
     },
     {
@@ -14986,11 +15482,17 @@
     },
     {
         "id": "com.facebook.slingshot",
-        "name": "Slingshot照片分享"
+        "name": "Slingshot照片分享",
+        "activity": [
+            "com.facebook.slingshot.ShotsActivity"
+        ]
     },
     {
         "id": "com.ezone.Snowboard",
-        "name": "疯狂滑雪3D"
+        "name": "疯狂滑雪3D",
+        "activity": [
+            "com.ezone.Snowboard.AdMobTestActivity"
+        ]
     },
     {
         "id": "com.eyesthegame.eyes",
@@ -15002,7 +15504,10 @@
     },
     {
         "id": "com.diggreader",
-        "name": "Digg新闻阅读"
+        "name": "Digg新闻阅读",
+        "activity": [
+            "com.digg.activities.MainActivity"
+        ]
     },
     {
         "id": "com.dfpzmasters.wdj",
@@ -15030,7 +15535,10 @@
     },
     {
         "id": "com.clapfootgames.tankhero",
-        "name": "坦克英雄"
+        "name": "坦克英雄",
+        "activity": [
+            "com.clapfootgames.tankhero.Application"
+        ]
     },
     {
         "id": "com.cjwifi",
@@ -15054,7 +15562,8 @@
         "id": "com.bittorrent.sync",
         "name": "P2P点对点同步",
         "activity": [
-            "com.bittorrent.sync.ui.activity.StartActivity"
+            "com.bittorrent.sync.ui.activity.StartActivity",
+            "com.bittorrent.sync.ui.activity.MainActivity"
         ]
     },
     {
@@ -15120,7 +15629,11 @@
     },
     {
         "id": "com.abercrombie.hollister",
-        "name": "Hollister"
+        "name": "Hollister",
+        "activity": [
+            "com.abercrombie.abercrombie.ui.splash.AFSplashScreenActivity",
+            "com.abercrombie.abercrombie.ui.splash.SplashScreenActivity"
+        ]
     },
     {
         "id": "cn.tagux.myshare",
@@ -15165,7 +15678,10 @@
     },
     {
         "id": "air.byss.mobi.instaweatherfree",
-        "name": "InstaWeather"
+        "name": "InstaWeather",
+        "activity": [
+            "mobi.byss.instaweather.activity.SplashScreen"
+        ]
     },
     {
         "id": "com.hsj.ccae37",
@@ -15173,7 +15689,10 @@
     },
     {
         "id": "com.google.android.tts",
-        "name": "Google 文字转语音"
+        "name": "Google 文字转语音",
+        "activity": [
+            "com.google.android.tts.service.GoogleTTSService"
+        ]
     },
     {
         "id": "com.feelingtouch.NinjaRunDeluxe",
@@ -15196,7 +15715,10 @@
     },
     {
         "id": "com.zite",
-        "name": "Zite"
+        "name": "Zite",
+        "activity": [
+            "com.zite.activity.VisitorActivity"
+        ]
     },
     {
         "id": "com.soundcloud.androids",
@@ -15270,7 +15792,10 @@
     },
     {
         "id": "uk.co.neilandtheresa.VignetteNewDemo",
-        "name": "Vignette"
+        "name": "Vignette",
+        "activity": [
+            "uk.co.neilandtheresa.Vignette.Vignette"
+        ]
     },
     {
         "id": "org.idaxiang.app",
@@ -15466,7 +15991,10 @@
     },
     {
         "id": "com.echofon",
-        "name": "Echofon"
+        "name": "Echofon",
+        "activity": [
+            "com.echofon.EchofonMain"
+        ]
     },
     {
         "id": "com.ea.games.simsfreeplay.na",
@@ -15611,7 +16139,10 @@
     },
     {
         "id": "jp.radiko.Player",
-        "name": "radiko.jp for Android"
+        "name": "radiko.jp for Android",
+        "activity": [
+            "jp.radiko.Player.ActCustomSchema"
+        ]
     },
     {
         "id": "com.ss.android.lark",
@@ -15694,7 +16225,9 @@
         "id": "com.google.android.GoogleCamera",
         "name": "谷歌相机",
         "activity": [
-            "com.android.camera.CameraLauncher"
+            "com.android.camera.CameraLauncher",
+            "com.android.camera.CameraAcvtivity",
+            "com.android.camera.SecureCameraActivity"
         ]
     },
     {
@@ -15776,7 +16309,10 @@
     },
     {
         "id": "com.htc.videohub.ui",
-        "name": "HTC Sense TV"
+        "name": "HTC Sense TV",
+        "activity": [
+            "com.htc.videohub.ui.MainForwardingActivity"
+        ]
     },
     {
         "id": "com.pptv.tvsports",
