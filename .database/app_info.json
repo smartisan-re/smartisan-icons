@@ -2567,7 +2567,21 @@
         "name": "拨号",
         "activity": [
             "com.google.android.dialer.extensions.GoogleDialtactsActivity",
-            "com.android.dialer.main.impl.MainActivity"
+            "com.android.dialer.main.impl.MainActivity",
+            "com.google.android.dialer.DialtactsActivity",
+            "com.google.android.dialer.activities.CallLogActivity",
+            "com.android.dialer.DialtactsActivity",
+            "com.android.dialer.CallDetailActivity",
+            "com.google.android.apps.dialer.calllog.GoogleCallDetailActivity",
+            "com.android.dialer.activities.CallLogActivity",
+            "com.google.android.dialer.calllog.GoogleCallDetailActiviy",
+            "com.google.android.libraries.social.licenses.LicenseMenuActivity",
+            "com.android.dialer.app.CallDetailActivity",
+            "com.android.dialer.app.DialtactsActivity",
+            "com.google.android.apps.dialer.extensions.GoogleDialtactsActivity",
+            "com.google.android.dialer.RecentCallsListActivity",
+            "com.android.dialer.RecentCallsListActivity",
+            "com.android.contacts.common.dialog.CallSubjectDialog"
         ]
     },
     {
@@ -3966,7 +3980,8 @@
             "com.snapchat.android.LandingPageActivity",
             "com.snap.mushroom.MushroomMainActivity",
             "com.snapchat.android.Plus2Alias",
-            "com.snapchat.android.HomeActivity"
+            "com.snapchat.android.HomeActivity",
+            "com.snapchat.android.deeplink.DeepLinkActivity"
         ]
     },
     {
@@ -4481,7 +4496,8 @@
             "com.microsoft.bing.views.Splash",
             "com.microsoft.bing.AriaActivity.AriaActivity",
             "com.microsoft.clients.bing.app.SplashActivity",
-            "com.microsoft.sapphire.app.main.SplashActivity"
+            "com.microsoft.sapphire.app.main.SplashActivity",
+            "com.microsoft.clients.bing.app.SplashScreenActivity"
         ]
     },
     {
@@ -5206,7 +5222,8 @@
         "activity": [
             "com.ebay.mobile.activities.eBay",
             "com.ebay.mobile.activities.MainActivity",
-            "com.ebay.mobile.home.impl.main.MainActivity"
+            "com.ebay.mobile.home.impl.main.MainActivity",
+            "com.ebay.mobile.activities.eBay$"
         ]
     },
     {
@@ -5833,7 +5850,8 @@
         "name": "快图浏览",
         "activity": [
             "com.alensw.PicFolder.GalleryActivity",
-            "com.alensw.PicFolder.MainActivity"
+            "com.alensw.PicFolder.MainActivity",
+            "com.alensw.PicFolder.GalleyActivity"
         ]
     },
     {
@@ -6494,7 +6512,9 @@
         "activity": [
             "cn.cmgame.billing.api.GameOpenActivity",
             "com.yodo1.android.sdk.view.Yodo1SplashActivity",
-            "com.aiwu.Splash"
+            "com.aiwu.Splash",
+            "com.prime31.UnityPlayerProxyActivity",
+            "com.unity3d.player.UnityPlayerProxyActivity"
         ]
     },
     {
@@ -6670,7 +6690,8 @@
             "com.ovelin.guitartuna.GuitarTunaActivity",
             "com.qq.a.demo.AdLauncherActivity",
             "com.ovelin.guitartuna.activity.GuideActivity",
-            "com.unity3d.player.Unityummerlab.screenfiltercom.summerlab.screenfilter.MainActivity"
+            "com.unity3d.player.Unityummerlab.screenfiltercom.summerlab.screenfilter.MainActivity",
+            "com.facebook.unity.FBUnityPlayerActivity"
         ]
     },
     {
@@ -7623,7 +7644,11 @@
         "activity": [
             "com.google.android.apps.chrome.Main",
             "com.android.apps.chrome.Main",
-            "com.chrome.beta.Main"
+            "com.chrome.beta.Main",
+            "com.chrome.beta.com.android.chrome.Main",
+            "com.chrome.beta.com.google.android.apps.chrome.Main",
+            "com.chrome.beta.com.google.android.apps.chrome.ManageBookmarkActivity",
+            "com.chrome.beta.com.google.android.apps.chrome.tests.TestLauncher"
         ]
     },
     {
@@ -9749,7 +9774,8 @@
         "name": "爱字体",
         "activity": [
             "com.kapp.ifont.ui.SplashScreenActivity",
-            "com.kapp.ifont.ui.HomeActivity"
+            "com.kapp.ifont.ui.HomeActivity",
+            "com.kapp.ifont.FontTabActivity"
         ]
     },
     {
@@ -10094,7 +10120,8 @@
         "activity": [
             "com.google.android.apps.dragonfly.activities.main.MainActivity",
             "com.google.android.libraries.streetview.main.StreetViewActivity",
-            "com.google.android.apps.dragonfly.activities.main.LauncherActivity"
+            "com.google.android.apps.dragonfly.activities.main.LauncherActivity",
+            "com.google.android.street.street"
         ]
     },
     {
@@ -10576,7 +10603,8 @@
         "id": "cn.jingling.motu.photowonder",
         "name": "魔图精灵",
         "activity": [
-            "cn.jingling.motu.photowonder.SplashActivity"
+            "cn.jingling.motu.photowonder.SplashActivity",
+            "cn.jingling.motu.photowonder.WelcomeActivity"
         ]
     },
     {
@@ -11297,7 +11325,8 @@
         "name": "Dots",
         "activity": [
             "com.prime31.UnityPlayerNativeActivity",
-            "com.weplaydots.dotsclassic.DotsClassicActivity"
+            "com.weplaydots.dotsclassic.DotsClassicActivity",
+            "com.apportable.activity.VerdeActivity"
         ]
     },
     {
@@ -12010,7 +12039,8 @@
         "name": "寻找最强wifi位置",
         "activity": [
             "com.hulu.features.splash.SplashActivity",
-            "com.hulu.plusx.activity.Root"
+            "com.hulu.plusx.activity.Root",
+            "com.hulu.plus.activity.Root"
         ]
     },
     {
@@ -12019,7 +12049,8 @@
         "activity": [
             "com.groupon.activity.TodaysDeal",
             "com.groupon.activity.Splash",
-            "com.groupon.aponentInfoflar2.exkernelmanagera.a"
+            "com.groupon.aponentInfoflar2.exkernelmanagera.a",
+            "com.groupon.activity.TodaysGroupon"
         ]
     },
     {
@@ -12028,7 +12059,8 @@
         "activity": [
             "com.geico.mobile.android.ace.geicoAppPresentation.splash.AceSplashActivity",
             "com.geico.mobile.android.ace.geicoapppresentation.splash.mvvm.view.AceSplashActivity",
-            "com.geico.mobile.android.ace.geicoapppresentation.splash.AceSplashActivity"
+            "com.geico.mobile.android.ace.geicoapppresentation.splash.AceSplashActivity",
+            "com.geico.mobile.android.ace.ui.splash.AceSplashActivity"
         ]
     },
     {
@@ -12313,7 +12345,8 @@
         "name": "海豚浏览器",
         "activity": [
             "mobi.mgeek.TunnyBrowser.BrowserActivity",
-            "mobi.mgeek.TunnyBrowser.SplashActivity"
+            "mobi.mgeek.TunnyBrowser.SplashActivity",
+            "mobi.mgeek.TunnyBrowser.BrowserLaunchActivity"
         ]
     },
     {
@@ -12500,7 +12533,8 @@
         "activity": [
             "com.qo.android.quickoffice.QuickofficeDispatcher",
             "com.qo.android.am3.DefaultActivity",
-            "com.qo.android.quickcommon.SplashActivity"
+            "com.qo.android.quickcommon.SplashActivity",
+            "com.qo.android.am3.ApplanetActivity"
         ]
     },
     {
@@ -12801,7 +12835,8 @@
         "name": "AutoCAD 360",
         "activity": [
             "com.autodesk.autocadws.view.activities.StartupActivity",
-            "com.autodesk.autocadws.platform.app.startup.LaunchActivity"
+            "com.autodesk.autocadws.platform.app.startup.LaunchActivity",
+            "com.autodesk.autocadws.platform.app.startup.StartupActivity"
         ]
     },
     {
@@ -13476,7 +13511,8 @@
         "id": "com.plexapp.plex",
         "name": "Plex for PlexPass",
         "activity": [
-            "com.plexapp.plex.activities.MyPlexActivity"
+            "com.plexapp.plex.activities.MyPlexActivity",
+            "com.plexapp.plex.activities.HomeActivity"
         ]
     },
     {
@@ -14913,11 +14949,17 @@
     },
     {
         "id": "com.vyclone.angles",
-        "name": "Vyclone - 电影一起"
+        "name": "Vyclone - 电影一起",
+        "activity": [
+            "com.vyclone.angles.StartupActivity"
+        ]
     },
     {
         "id": "com.vlambeer.RidiculousFishing.humble",
-        "name": "奇葩钓鱼"
+        "name": "奇葩钓鱼",
+        "activity": [
+            "com.apportable.activity.VerdeActivity"
+        ]
     },
     {
         "id": "com.virsir.android.atrain",
@@ -15009,7 +15051,8 @@
         "id": "com.sothree.umano",
         "name": "Umano听新闻",
         "activity": [
-            "com.sothree.umano.activities.HomeActivity"
+            "com.sothree.umano.activities.HomeActivity",
+            "com.sothree.umano.activities.SplashActivity"
         ]
     },
     {
