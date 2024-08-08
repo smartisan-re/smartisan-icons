@@ -7837,7 +7837,10 @@
     },
     {
         "id": "com.cyou.cx.mtlbb.uc",
-        "name": "天龙八部3D"
+        "name": "天龙八部3D",
+        "activity": [
+            "com.changyou.mgp.sdk.platform.channel.LaunchActivity"
+        ]
     },
     {
         "id": "com.cleanmaster.security_cn",
@@ -11276,7 +11279,10 @@
     },
     {
         "id": "com.customer.taoshijie.com",
-        "name": "淘世界"
+        "name": "淘世界",
+        "activity": [
+            "com.taoshijie.init.guide.InitAct"
+        ]
     },
     {
         "id": "com.appfactory.apps.tootoo",
@@ -11817,7 +11823,10 @@
     },
     {
         "id": "com.qunar.dangdi",
-        "name": "去哪儿当地"
+        "name": "去哪儿当地",
+        "activity": [
+            "com.qunar.dangdi.SloganActivity"
+        ]
     },
     {
         "id": "com.qingchifan",
@@ -11929,7 +11938,10 @@
     },
     {
         "id": "com.mmgame.stickman",
-        "name": "史上最虐心的火柴人游戏合集 "
+        "name": "史上最虐心的火柴人游戏合集 ",
+        "activity": [
+            "org.cocos2dx.cpp.AppActivity"
+        ]
     },
     {
         "id": "com.mhealth37.BloodPressure",
