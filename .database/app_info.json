@@ -17474,5 +17474,37 @@
     {
         "id": "com.douyu.xl.douyutv",
         "name": "斗鱼TV"
+    },
+    {
+        "id": "com.com2us.inotia4.normal.freefull.google.global.android.common",
+        "name": "Inotia 4"
+    },
+    {
+        "id": "com.ea.games.r3_row",
+        "name": "Real Racing 3"
+    },
+    {
+        "id": "com.esun.ui",
+        "name": "500彩票"
+    },
+    {
+        "id": "com.ijinshan.browser_fast",
+        "name": "猎豹浏览器"
+    },
+    {
+        "id": "com.locojoy.immt_a_chs.uc",
+        "name": "我叫MT"
+    },
+    {
+        "id": "com.locojoy.immt_a_chs.uc.standard",
+        "name": "我叫MT"
+    },
+    {
+        "id": "com.locojoy.punchbox.immt_a_chs.wdj",
+        "name": "我叫MT"
+    },
+    {
+        "id": "com.zplay.popstarclassic",
+        "name": "消灭星星"
     }
 ]
