@@ -40,7 +40,7 @@
         ]
     },
     "com.scienvo.app.troadon": {
-        "name": "淘在路上旅游",
+        "name": "淘在路上",
         "icons": [
             {
                 "md5": "052b7475576840e62dfb85cabb2b1cae",
@@ -157,7 +157,7 @@
         ]
     },
     "com.lagou.lagouee": {
-        "name": "拉勾",
+        "name": "拉勾企业版",
         "icons": [
             {
                 "md5": "04b5067f24bcb705e2554667c4bc05dc",
@@ -920,7 +920,7 @@
         ]
     },
     "com.miqu.jufun": {
-        "name": "多聚",
+        "name": "聚好玩",
         "icons": [
             {
                 "md5": "5385744f1fa6e416ee1305d711988333",
@@ -1273,7 +1273,7 @@
         ]
     },
     "cn.com.modernmedia.lohas": {
-        "name": "LOHAS 乐活",
+        "name": "LOHAS乐活",
         "icons": [
             {
                 "md5": "85076a2e079542b214a636137631356b",
@@ -1375,7 +1375,7 @@
         ]
     },
     "net.mountainsheep.minigore2": {
-        "name": "迷你血战2僵尸",
+        "name": "迷你血战2:僵尸",
         "icons": [
             {
                 "md5": "d59b08b32c3a56a8954cc3faede4c81a",
@@ -1420,7 +1420,7 @@
         ]
     },
     "tv.acfun.animation": {
-        "name": "Ac动画",
+        "name": "爱稀饭动画",
         "icons": [
             {
                 "md5": "563b9690f774bc75c1ec570031253f31",
@@ -2058,7 +2058,7 @@
         ]
     },
     "rnarang.android.games.jacknjill": {
-        "name": "Jack N' Jill",
+        "name": "Jack N",
         "icons": [
             {
                 "md5": "c56c507754d82d0ce7578ca5d44a143e",
@@ -2345,7 +2345,7 @@
         ]
     },
     "com.gli.cn.me": {
-        "name": "精灵ME",
+        "name": "ME",
         "icons": [
             {
                 "md5": "a484e8f464b38e9132c7e9d9b5c61c62",
@@ -2620,7 +2620,7 @@
         ]
     },
     "com.cyou.cx.mtlbb.uc": {
-        "name": "天龙八部3D",
+        "name": "天龙3D",
         "icons": [
             {
                 "md5": "667162ec92e7d019af7be7cd90a92cc8",
@@ -4234,7 +4234,7 @@
         ]
     },
     "com.google.android.launcher": {
-        "name": "Google即时桌面",
+        "name": "Google 即时桌面",
         "icons": [
             {
                 "md5": "dc5a307b62c1f674dd4e75f47fcd4b00",
@@ -4799,7 +4799,7 @@
         ]
     },
     "net.ticktocklab.stairs": {
-        "name": "No Jumping",
+        "name": "奔跑吧叽卡",
         "icons": [
             {
                 "md5": "ea1945a0635db8db259abbffa90d968c",
@@ -4953,7 +4953,7 @@
         ]
     },
     "com.mindoop.apps.brainpk": {
-        "name": "Brain PK",
+        "name": "BrainPK",
         "icons": [
             {
                 "md5": "3b3719cb38adab437557e8d8cbcb9e7c",
@@ -5544,7 +5544,7 @@
         ]
     },
     "com.dena.west.TransformersBattleTactics": {
-        "name": "变形金刚：战争艺术",
+        "name": "TF Tactics",
         "icons": [
             {
                 "md5": "251ade0b0fbfa9b248d879d56ae4fcc2",
@@ -6153,7 +6153,7 @@
         ]
     },
     "youcan.reader": {
-        "name": "凤凰读书",
+        "name": "凤凰小说",
         "icons": [
             {
                 "md5": "9598630146a87f5a2a96cf057c6ae363",
@@ -6273,7 +6273,7 @@
         ]
     },
     "wenhr.Mcdonalds": {
-        "name": "麦当劳优惠券",
+        "name": "掌上惠M专版",
         "icons": [
             {
                 "md5": "31c3db4c0390833bb5909bec5a430053",
@@ -6352,7 +6352,7 @@
         ]
     },
     "vivame.reader": {
-        "name": "VIVA畅读",
+        "name": "手机杂志",
         "icons": [
             {
                 "md5": "e8cd07a102e6bdb595f9511dfb04bdfb",
@@ -6538,7 +6538,7 @@
         ]
     },
     "tiger.unfamous": {
-        "name": "善听听书",
+        "name": "善听",
         "icons": [
             {
                 "md5": "7a4ba7409a9fec7ac44013ec59a5ff64",
@@ -6640,7 +6640,7 @@
         ]
     },
     "sh.lilith.dgame.uc": {
-        "name": "刀塔传奇",
+        "name": "小冰冰传奇",
         "icons": [
             {
                 "md5": "20ba8aff424c13d30afa74ffbfda5e73",
@@ -6651,7 +6651,7 @@
         ]
     },
     "sh.lilith.dgame.lemon": {
-        "name": "刀塔传奇",
+        "name": "小冰冰传奇",
         "icons": [
             {
                 "md5": "20ba8aff424c13d30afa74ffbfda5e73",
@@ -6741,7 +6741,7 @@
         ]
     },
     "qmax.game.ponpon1": {
-        "name": "微生物跳跳研究所",
+        "name": "不思議微生物タマタマ研究所",
         "icons": [
             {
                 "md5": "408c805e423bb2dbd6c8d0e8142f407e",
@@ -7003,7 +7003,7 @@
         ]
     },
     "org.moncter.runner": {
-        "name": "三国群殴传",
+        "name": "Fighting of Sango",
         "icons": [
             {
                 "md5": "78cbcbc842bddf4ad173e56c06f03624",
@@ -7150,7 +7150,7 @@
         ]
     },
     "org.cocos2dx.KickBug": {
-        "name": "滚吧，水果",
+        "name": "滚吧水果",
         "icons": [
             {
                 "md5": "5d7ed666493945b0d6bb370ae188f2a9",
@@ -8227,7 +8227,7 @@
         ]
     },
     "io.hoverstud.readysteadyplay": {
-        "name": "牛仔大决斗2",
+        "name": "Play",
         "icons": [
             {
                 "md5": "177a6ebd83bf52aaf91c3502726e0186",
@@ -8266,7 +8266,7 @@
         ]
     },
     "info.zzcs.game.mslug2": {
-        "name": "合金弹头2 Metal Slug II",
+        "name": "Metal Slug II",
         "icons": [
             {
                 "md5": "5878d04542f504f22644d15d365a6483",
@@ -8724,7 +8724,7 @@
         ]
     },
     "com.zynga.fatpebble.clayjam": {
-        "name": "粘土世界",
+        "name": "Clay Jam",
         "icons": [
             {
                 "md5": "0fbbe6c6b4c917f524f3e28bf9991380",
@@ -9070,7 +9070,7 @@
         ]
     },
     "com.zhan_dui.evermemo": {
-        "name": "印象便签",
+        "name": "EverMemo",
         "icons": [
             {
                 "md5": "2992afc34a181b2fc05712a8c69a42ae",
@@ -9126,7 +9126,7 @@
         ]
     },
     "com.zeptolab.monsters.free.china.gamebase": {
-        "name": "布丁怪兽",
+        "name": "布丁怪兽-城市之旅",
         "icons": [
             {
                 "md5": "d6599016641d73e5cafce5fa7ce7b749",
@@ -9261,7 +9261,7 @@
         ]
     },
     "com.yybackup": {
-        "name": "yy备份",
+        "name": "YY备份",
         "icons": [
             {
                 "md5": "0b17ed7e18b2f4583371fb282e119108",
@@ -9329,7 +9329,7 @@
         ]
     },
     "com.yunyou.youxihezi": {
-        "name": "游戏盒子",
+        "name": "安卓游戏盒子",
         "icons": [
             {
                 "md5": "43055bfcef33659e1433cca09f696b66",
@@ -9448,7 +9448,7 @@
         ]
     },
     "com.youyuan.yhb": {
-        "name": "约会吧",
+        "name": "来约会吧",
         "icons": [
             {
                 "md5": "a1394ba34ad25a1e2c52b0789d4bb1fc",
@@ -10069,7 +10069,7 @@
         ]
     },
     "com.yaloe8135": {
-        "name": "优优电话",
+        "name": "优优免费电话",
         "icons": [
             {
                 "md5": "d2ae92faa4b1ac819b21da73e35abfc4",
@@ -10325,7 +10325,7 @@
         ]
     },
     "com.xmedia.chickenrun": {
-        "name": "小鸡快跑",
+        "name": "RRC",
         "icons": [
             {
                 "md5": "a962b97ad5db762f5b228db194bbb3f8",
@@ -10680,7 +10680,7 @@
         ]
     },
     "com.wpd.game.popstar": {
-        "name": "流行之星",
+        "name": "PopStar",
         "icons": [
             {
                 "md5": "44f6b717175d0826ff38d839d57b25ea",
@@ -10877,7 +10877,7 @@
         ]
     },
     "com.westriversw.RWS": {
-        "name": "退休巫师的故事",
+        "name": "退休的巫师的故事",
         "icons": [
             {
                 "md5": "ced763b85637bff71e171e9c21392f88",
@@ -11082,7 +11082,7 @@
         ]
     },
     "com.weathernews.sunnycomb": {
-        "name": "Sunnycomb天气",
+        "name": "Sunnycomb",
         "icons": [
             {
                 "md5": "b0282babe5414ae491b806ff70ddb0fb",
@@ -12157,7 +12157,7 @@
         ]
     },
     "com.trinitigame.android.kungfuwarrior": {
-        "name": "KungFu Warrior",
+        "name": "KungFu",
         "icons": [
             {
                 "md5": "9e13c5647a7f896982684a8c278d7676",
@@ -12276,7 +12276,7 @@
         ]
     },
     "com.tokyo.totheend": {
-        "name": "终结齿轮",
+        "name": "To The End",
         "icons": [
             {
                 "md5": "e6769fcadfc0a4c464476eb53965ec6e",
@@ -12304,7 +12304,7 @@
         ]
     },
     "com.tocaboca.hairsalon2": {
-        "name": "小小发型师2",
+        "name": "Hair Salon 2",
         "icons": [
             {
                 "md5": "493e99cbc8b15fbff154bf4ae0816264",
@@ -12786,7 +12786,7 @@
         ]
     },
     "com.tencent.tmgp.mt2": {
-        "name": "我叫MT2",
+        "name": "我叫MT 2",
         "icons": [
             {
                 "md5": "7c202363b18d6c444bde1606c8e79a0f",
@@ -12938,7 +12938,7 @@
         ]
     },
     "com.tencent.powermanager": {
-        "name": "腾讯电池管家",
+        "name": "电池管家",
         "icons": [
             {
                 "md5": "9a9509ecbee89020ce2209ab0cf0f26e",
@@ -13726,7 +13726,7 @@
         ]
     },
     "com.suzsoft.watsons.android": {
-        "name": "屈臣氏",
+        "name": "屈臣氏中国",
         "icons": [
             {
                 "md5": "c24d9f95bc147f922485268415b2dc70",
@@ -13810,7 +13810,7 @@
         ]
     },
     "com.suning.market": {
-        "name": "苏宁易购",
+        "name": "苏宁应用商店",
         "icons": [
             {
                 "md5": "7d534064716c3051a12cbb79cd590356",
@@ -14477,7 +14477,7 @@
         ]
     },
     "com.snda.tt": {
-        "name": "通通免费电话",
+        "name": "通通电话",
         "icons": [
             {
                 "md5": "20ba1304cb8751f50bd09868a4ba9951",
@@ -14517,7 +14517,7 @@
         ]
     },
     "com.snda.mail.mobile": {
-        "name": " 邮趣 ",
+        "name": "邮趣",
         "icons": [
             {
                 "md5": "ec8313b2e4958cc08822fed87f34269e",
@@ -14849,7 +14849,7 @@
         ]
     },
     "com.showself.ui": {
-        "name": "秀色美女秀场",
+        "name": "秀色直播",
         "icons": [
             {
                 "md5": "759624c0ae97b4c510dab295bcdc50ef",
@@ -14883,7 +14883,7 @@
         ]
     },
     "com.shiwan.android.lol": {
-        "name": "英雄联盟视频",
+        "name": "1006视频for英雄联盟",
         "icons": [
             {
                 "md5": "15054d124222b7cccb5ec3104d576ab0",
@@ -15385,7 +15385,7 @@
         ]
     },
     "com.RutonyStd.CubeTrickFull": {
-        "name": "方块特技",
+        "name": "Cube Trick",
         "icons": [
             {
                 "md5": "06e22ae75c5aad573c442d69a68d36fd",
@@ -15481,7 +15481,7 @@
         ]
     },
     "com.rovio.BadPiggies.wdj": {
-        "name": "Bad Piggies",
+        "name": "捣蛋猪",
         "icons": [
             {
                 "md5": "41147d79a92bfd948c50e7f2f3bb65a8",
@@ -15740,7 +15740,7 @@
         ]
     },
     "com.reliancegames.hgpanemrun": {
-        "name": "饥饿游戏2:星火燎原",
+        "name": "Catching Fire",
         "icons": [
             {
                 "md5": "dae7dfaaeaf732020e198b5f6d867e30",
@@ -16138,7 +16138,7 @@
         ]
     },
     "com.qq.wifi_transfer": {
-        "name": "我传 wyFire",
+        "name": "我传",
         "icons": [
             {
                 "md5": "6e33a81a292c6669de3337dc7af53f46",
@@ -16475,7 +16475,7 @@
         ]
     },
     "com.pxlartificer.minu": {
-        "name": "Minu计时器",
+        "name": "Minu",
         "icons": [
             {
                 "md5": "ac64ab0d6569e3fc88e1ca3cfa2239fb",
@@ -16745,7 +16745,7 @@
         ]
     },
     "com.pinger.pa": {
-        "name": "Pinger Messenger",
+        "name": "Pinger",
         "icons": [
             {
                 "md5": "d5af496899cb10d4a5edc947c01e3fac",
@@ -16785,7 +16785,7 @@
         ]
     },
     "com.pindou.snacks": {
-        "name": "拼豆夜宵外卖",
+        "name": "拼豆夜宵",
         "icons": [
             {
                 "md5": "d0fb81f0a6fd9de8e3fdd055d1ff95db",
@@ -16944,7 +16944,7 @@
         ]
     },
     "com.paramount.interstellar": {
-        "name": "星际穿越",
+        "name": "Interstellar",
         "icons": [
             {
                 "md5": "d407bef1c0311b2aefc7ba7fe0382e8f",
@@ -17068,7 +17068,7 @@
         ]
     },
     "com.outfit7.tomslovelettersfree": {
-        "name": "汤姆的情书",
+        "name": "情书",
         "icons": [
             {
                 "md5": "a613961b0b59c50f2a7d72ea5dfb68f6",
@@ -17085,7 +17085,7 @@
         ]
     },
     "com.outfit7.talkingtompro": {
-        "name": "会说话的汤姆猫",
+        "name": "会说话的汤姆",
         "icons": [
             {
                 "md5": "a4e7950ada736e4729300c20375a5f25",
@@ -17277,7 +17277,7 @@
         ]
     },
     "com.olivephone.edit": {
-        "name": "Olive Office橄榄办公套件",
+        "name": "OliveOffice Premium",
         "icons": [
             {
                 "md5": "c9567db8ee5af22cbc96192307ca92ac",
@@ -17362,7 +17362,7 @@
         ]
     },
     "com.occipital.panorama": {
-        "name": "360全景拍摄",
+        "name": "360 Panorama",
         "icons": [
             {
                 "md5": "ad9f7de79e986187fc21f51472c488e9",
@@ -17446,7 +17446,7 @@
         ]
     },
     "com.nqmobile.antivirus20.multilang": {
-        "name": "NQ Mobile Security & Antivirus",
+        "name": "NQ Mobile Security",
         "icons": [
             {
                 "md5": "aecf7b37663ff50a5c18d07354427a20",
@@ -17497,7 +17497,7 @@
         ]
     },
     "com.noshufou.android.su.fixer": {
-        "name": "授权管理更新修理器",
+        "name": "SU Update Fixer",
         "icons": [
             {
                 "md5": "e40f862b10c843fb47f83f1eaadf2e21",
@@ -17757,7 +17757,7 @@
         ]
     },
     "com.nexon.kartriderrush.android.tstore": {
-        "name": "跑跑卡丁车",
+        "name": "슈퍼러쉬2.7.0",
         "icons": [
             {
                 "md5": "162c247b02304fac8001f86a985e904c",
@@ -18228,7 +18228,7 @@
         ]
     },
     "com.nate.android.portalmini": {
-        "name": "NATE",
+        "name": "Nate",
         "icons": [
             {
                 "md5": "9feea1542a11757acecc698327a88c26",
@@ -18702,7 +18702,7 @@
         ]
     },
     "com.moregg.vida": {
-        "name": "Vida微图记",
+        "name": "微图记",
         "icons": [
             {
                 "md5": "e4067656979cc1f12de9c8e2898d9283",
@@ -18968,7 +18968,7 @@
         ]
     },
     "com.mmgame.stickman": {
-        "name": "史上最虐心的火柴人游戏合集 ",
+        "name": "火柴人合集",
         "icons": [
             {
                 "md5": "245c1280694f50d7e2b12f883a4617d8",
@@ -19720,7 +19720,7 @@
         ]
     },
     "com.ltz.dict.charactersdict": {
-        "name": "新华字典",
+        "name": "新华字典（专业版)",
         "icons": [
             {
                 "md5": "89f8fed65f79ade420da1d98f0f76b27",
@@ -19799,7 +19799,7 @@
         ]
     },
     "com.lonelyfew.blendoku": {
-        "name": "渐变挑战",
+        "name": "Blendoku",
         "icons": [
             {
                 "md5": "03fdbf79d6d11f937e21867ee6629dcf",
@@ -19872,7 +19872,7 @@
         ]
     },
     "com.liquable.nemo": {
-        "name": "Cubie信息",
+        "name": "Pal+",
         "icons": [
             {
                 "md5": "65ab89fef03659119a65517c6412451f",
@@ -19962,7 +19962,7 @@
         ]
     },
     "com.linecorp.toss": {
-        "name": "LINE Toss",
+        "name": "Toss",
         "icons": [
             {
                 "md5": "1011c3cf9baf531cbfc9d894e278d0f4",
@@ -20350,7 +20350,7 @@
         ]
     },
     "com.kunpo.baba91": {
-        "name": "爸爸去哪儿",
+        "name": "爸爸去哪儿官方游戏",
         "icons": [
             {
                 "md5": "43cebec76a153d2ce3f34caa4fec3a93",
@@ -20513,7 +20513,7 @@
         ]
     },
     "com.klicktock.littlethings2": {
-        "name": "小东西长久远",
+        "name": "Little Things Forever",
         "icons": [
             {
                 "md5": "494c64cf756a689c82400a97f2c56cfe",
@@ -20756,7 +20756,7 @@
         ]
     },
     "com.KelliNoda.Battleheart": {
-        "name": "战争之心",
+        "name": "Battleheart",
         "icons": [
             {
                 "md5": "1edb61e3289d1db985c52662aca9b967",
@@ -21485,7 +21485,7 @@
         ]
     },
     "com.iuumobile.activity": {
-        "name": "iUU多媒体短信",
+        "name": "iUU",
         "icons": [
             {
                 "md5": "53f39a82863c2b31f892ab613915cfa6",
@@ -21547,7 +21547,7 @@
         ]
     },
     "com.itaimi.colorrun": {
-        "name": "颜色赛跑",
+        "name": "颜色运行",
         "icons": [
             {
                 "md5": "40ca5620e8ecde780579f315f7b38196",
@@ -22010,7 +22010,7 @@
         ]
     },
     "com.ikan.ui": {
-        "name": "慢慢看o原蜗牛o",
+        "name": "慢慢看",
         "icons": [
             {
                 "md5": "da262aeae222936c549ec95f8391ec3f",
@@ -22483,7 +22483,7 @@
         ]
     },
     "com.iasolution.games.kysp.zhtw": {
-        "name": "阅读空气",
+        "name": "閱讀空氣",
         "icons": [
             {
                 "md5": "76edc693e8806da858614dc820ff9c75",
@@ -23066,7 +23066,7 @@
         ]
     },
     "com.hj.meiwen": {
-        "name": "晨读美文",
+        "name": "百词晨读美文",
         "icons": [
             {
                 "md5": "5f8150b39f9fa1f2d58e0b31b62b71ee",
@@ -23553,7 +23553,7 @@
         ]
     },
     "com.gtsoft.KidMath": {
-        "name": "宝宝学数字加法",
+        "name": "儿童学数学数字",
         "icons": [
             {
                 "md5": "0b5f105fc30c73b86792a1e9f0d81cdd",
@@ -23909,7 +23909,7 @@
         ]
     },
     "com.GOGN.EFAndroid": {
-        "name": "极限方程式",
+        "name": "X-Formula",
         "icons": [
             {
                 "md5": "16a9bb027b9b1b8540942c07f04d6801",
@@ -23937,7 +23937,7 @@
         ]
     },
     "com.gewarasport": {
-        "name": "格瓦拉运动",
+        "name": "格瓦拉@运动",
         "icons": [
             {
                 "md5": "2625c09ea7d476baadec888482240178",
@@ -23959,7 +23959,7 @@
         ]
     },
     "com.getsetgames.megarun": {
-        "name": "非常跑酷",
+        "name": "Mega Run",
         "icons": [
             {
                 "md5": "47b9852f4efa4f45ce55108a3fbea956",
@@ -24050,7 +24050,7 @@
         ]
     },
     "com.gau.go.launcherex.gowidget.taskmanager": {
-        "name": "GO任务管理",
+        "name": "GO任务管理器",
         "icons": [
             {
                 "md5": "aef3d7498ee4502b9fec774fc509315c",
@@ -24305,7 +24305,7 @@
         ]
     },
     "com.gamelion.MonsterShooter": {
-        "name": "怪兽射击",
+        "name": "Monster Shooter",
         "icons": [
             {
                 "md5": "e96a089441efba80ca92f7358a339f90",
@@ -24498,7 +24498,7 @@
         ]
     },
     "com.frego.flashlight": {
-        "name": "手电筒",
+        "name": "精品手电筒",
         "icons": [
             {
                 "md5": "a2b8e2d81590524d0228b4622c4adb95",
@@ -24729,7 +24729,7 @@
         ]
     },
     "com.firemaplegames.thelostcity": {
-        "name": "失落之城",
+        "name": "Lost City",
         "icons": [
             {
                 "md5": "7f9cc48d084f0a672257e93c93d3fcb6",
@@ -24746,7 +24746,7 @@
         ]
     },
     "com.fingersoft.cartooncamera": {
-        "name": "卡通相机",
+        "name": "Cartoon Camera",
         "icons": [
             {
                 "md5": "6d77c341324a3c35016825cc26bd08e8",
@@ -25013,7 +25013,7 @@
         ]
     },
     "com.feelingtouch.NinjaRunDeluxe": {
-        "name": "忍者突袭豪华版",
+        "name": "忍者突袭奢华版",
         "icons": [
             {
                 "md5": "524bbec3b30ebc53d1fdb37ca10c8fab",
@@ -25268,7 +25268,7 @@
         ]
     },
     "com.eyesthegame.eyes": {
-        "name": "恐怖之眼",
+        "name": "Eyes",
         "icons": [
             {
                 "md5": "a418176ab75da71f0a2fa717b1a1507f",
@@ -25616,7 +25616,7 @@
         ]
     },
     "com.elextech.alert": {
-        "name": "红警4:大国崛起",
+        "name": "战警:大国崛起",
         "icons": [
             {
                 "md5": "d606eb7ddd2c825936cb791d6ed1e5c8",
@@ -25678,7 +25678,7 @@
         ]
     },
     "com.edgework.mobile": {
-        "name": "小福记账",
+        "name": "小福",
         "icons": [
             {
                 "md5": "9a77f241ef93845c2c29be74984fc55e",
@@ -25819,7 +25819,7 @@
         ]
     },
     "com.easou.sdx": {
-        "name": "我要上大学",
+        "name": "我要上大学-高考志愿填报",
         "icons": [
             {
                 "md5": "e1265ce6476d77af65f2c82fca230791",
@@ -26018,7 +26018,7 @@
         ]
     },
     "com.duoku.coolreader": {
-        "name": "多酷书城",
+        "name": "百度多酷书城",
         "icons": [
             {
                 "md5": "c54da9400c37689481ac1ac4a3136670",
@@ -26165,7 +26165,7 @@
         ]
     },
     "com.dragon.android.pandaspace": {
-        "name": "91助手",
+        "name": "百度手机助手（原91助手）",
         "icons": [
             {
                 "md5": "cc74b70e84333583e32d69e4e5ac50d9",
@@ -26687,7 +26687,7 @@
         ]
     },
     "com.dft.hb.app": {
-        "name": "掌上宝",
+        "name": "掌上宝电话",
         "icons": [
             {
                 "md5": "cb6d9aaafec246dddd3b77c25ccaf1db",
@@ -26806,7 +26806,7 @@
         ]
     },
     "com.dedalord.runningfred": {
-        "name": "狂奔的弗雷德",
+        "name": "Running Fred",
         "icons": [
             {
                 "md5": "f59478129b805aad3ec957e4b16ceb52",
@@ -27021,7 +27021,7 @@
         ]
     },
     "com.cwsj.android": {
-        "name": "华尔街日报",
+        "name": "华尔街日报中文版",
         "icons": [
             {
                 "md5": "06618e9e06ec620230472817fcabb9e0",
@@ -27134,7 +27134,7 @@
         ]
     },
     "com.crossfield.namsterlife": {
-        "name": "仓鼠的日常",
+        "name": "Hamster Life",
         "icons": [
             {
                 "md5": "c54861a661fcc47b9731de55d534158e",
@@ -27683,7 +27683,7 @@
         ]
     },
     "com.cis.nk": {
-        "name": "决战喵星",
+        "name": "Naughty Kitties",
         "icons": [
             {
                 "md5": "69cc711f9aa2f2acf92e812f94654a2e",
@@ -27930,7 +27930,7 @@
         ]
     },
     "com.cgj.llkbaoshi": {
-        "name": "宝石迷情",
+        "name": "连连看 宝石情迷版",
         "icons": [
             {
                 "md5": "b75be89aeb103b5d2d03ba7cc57a6065",
@@ -27970,7 +27970,7 @@
         ]
     },
     "com.cc": {
-        "name": "CC炫图",
+        "name": "CC来电炫图",
         "icons": [
             {
                 "md5": "dc40d5d543280a46c3e8c322e70205ae",
@@ -28708,7 +28708,7 @@
         ]
     },
     "com.besttone.travelsky": {
-        "name": "号百商旅",
+        "name": "114商旅",
         "icons": [
             {
                 "md5": "7e51ec7c993435da51956d0fc4c25fbd",
@@ -29682,7 +29682,7 @@
         ]
     },
     "com.auer.rbsummer.zhtw": {
-        "name": "燃烧吧！右脑的运动会",
+        "name": "燃燒吧!!右腦的運動會",
         "icons": [
             {
                 "md5": "adb7f1f6ec4b738387dc9c23b427c847",
@@ -30368,7 +30368,7 @@
         ]
     },
     "com.AndPhone.game.Sperminator": {
-        "name": "避孕大作战",
+        "name": "SpermSlayer",
         "icons": [
             {
                 "md5": "7251654be3216cbe7fc731a9d529def9",
@@ -30385,7 +30385,7 @@
         ]
     },
     "com.ancientec.himacau": {
-        "name": "Hi澳門",
+        "name": "Hi澳门",
         "icons": [
             {
                 "md5": "aa16024488c8b431ef447c8d861a5ef3",
@@ -30894,7 +30894,7 @@
         ]
     },
     "cn.trackview.shentan": {
-        "name": "踪视通手机神探",
+        "name": "手机神探",
         "icons": [
             {
                 "filename": "icons_t1-1.3.2-2014123015/cn_trackview_shentan_icon.png",
@@ -30928,7 +30928,7 @@
         ]
     },
     "cn.trackview.findphone": {
-        "name": "踪视通手机卫士",
+        "name": "手机卫士",
         "icons": [
             {
                 "md5": "71f510983179ab8ad55b46a021886c2c",
@@ -31101,7 +31101,7 @@
         ]
     },
     "cn.ninegame.gameqq": {
-        "name": "九游",
+        "name": "爱玩",
         "icons": [
             {
                 "md5": "f6ac97b48331079d5f24ef38c39f9655",
@@ -31288,7 +31288,7 @@
         ]
     },
     "cn.koogame.Fighter": {
-        "name": "雷电2012HD",
+        "name": "雷电：金属咆哮",
         "icons": [
             {
                 "md5": "df5564ddf00cacbd78ee3370b0c6dcf9",
@@ -32374,7 +32374,7 @@
         ]
     },
     "air.e2applets.ironpants": {
-        "name": "铁裤衩",
+        "name": "Ironpants",
         "icons": [
             {
                 "md5": "cb333f2f4531fe3787344e99f2318c33",
@@ -32442,7 +32442,7 @@
         ]
     },
     "air.com.pinpinteam.pyrojump": {
-        "name": "小火苗大冒险",
+        "name": "Pyro Jump",
         "icons": [
             {
                 "md5": "947076ad2d2c5faaa9b215ef06acf319",
@@ -35916,7 +35916,7 @@
         ]
     },
     "com.jzt.app": {
-        "name": "九州通",
+        "name": "九宙通",
         "icons": [
             {
                 "md5": "ac543ae6024b89bfaaf1f5b8c85c4c62",
@@ -36944,7 +36944,7 @@
         ]
     },
     "com.sohuott.tv.vod": {
-        "name": "搜狐视频TV版",
+        "name": "云视听悦厅TV",
         "icons": [
             {
                 "md5": "8ae909599388fdd2581c69ea1be80484",
@@ -36955,7 +36955,7 @@
         ]
     },
     "com.pptv.tvsports": {
-        "name": "PP体育",
+        "name": "CIBN聚体育",
         "icons": [
             {
                 "md5": "2fc91aa4ef1b68d4f562aed2f7d0be8b",
@@ -36977,7 +36977,7 @@
         ]
     },
     "com.douyu.xl.douyutv": {
-        "name": "斗鱼TV",
+        "name": "斗鱼",
         "icons": [
             {
                 "md5": "9612ceb9a47c44944f956d69fe8e2f55",
@@ -36988,7 +36988,7 @@
         ]
     },
     "com.changba.sd": {
-        "name": "唱吧HD",
+        "name": "BesTV唱吧",
         "icons": [
             {
                 "md5": "08f5a89dfa041857f30f6fe4dfbc5a5f",
@@ -36999,7 +36999,7 @@
         ]
     },
     "com.ktcp.video": {
-        "name": "腾讯视频·云视听",
+        "name": "云视听极光",
         "icons": [
             {
                 "md5": "8ac3c1b02460357b3186ae10ee822227",
@@ -37043,7 +37043,7 @@
         ]
     },
     "com.sonyericsson.updatecenter": {
-        "name": "布丁怪兽",
+        "name": "",
         "icons": [
             {
                 "md5": "2c2d7c9f3025148b27d0b5c841525289",
@@ -37054,7 +37054,7 @@
         ]
     },
     "com.com2us.inotia4.normal.freefull.google.global.android.common": {
-        "name": "Inotia 4",
+        "name": "Inotia4",
         "icons": [
             {
                 "md5": "08304de67307291606515bbd3c1b4505",
@@ -37131,7 +37131,7 @@
         ]
     },
     "com.zplay.popstarclassic": {
-        "name": "消灭星星",
+        "name": "PopStar消灭星星",
         "icons": [
             {
                 "md5": "44f6b717175d0826ff38d839d57b25ea",

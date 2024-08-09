@@ -882,7 +882,8 @@
         "id": "com.kkeji.news.client",
         "name": "快科技",
         "activity": [
-            "com.kkeji.news.client.ui.ActivityStartLogo"
+            "com.kkeji.news.client.ui.ActivityStartLogo",
+            "com.kkeji.news.client.start.ActivityStartLogo"
         ]
     },
     {
@@ -3910,7 +3911,14 @@
             "com.tencent.qqlive.ona.activity.SplashHomeActivity",
             "com.tencent.qqlive.ona.activity.WelcomeActivity",
             "com.tencent.qqlive.activity.WelcomeActivity",
-            "com.tencent.qqlive.ona.activity.StartActivity"
+            "com.tencent.qqlive.ona.activity.StartActivity",
+            "com.tencent.qqlive.ona.activity.dynamicicon.SkpIconHomeActivity",
+            "com.tencent.qqlive.ona.activity.dynamicicon.TestIconSplashHomeActivity",
+            "com.tencent.qqlive.ona.activity.dynamicicon.TuShanJingHomeActivity",
+            "com.tencent.qqlive.ona.activity.dynamicicon.XiaoYaoHomeActivity",
+            "com.tencent.qqlive.ona.activity.dynamicicon.CangXuanHomeActivity",
+            "com.tencent.qqlive.ona.activity.dynamicicon.XiangLiuHomeActivity",
+            "com.tencent.qqlive.ona.activity.dynamicicon.FengLongHomeActivity"
         ]
     },
     {
@@ -5578,7 +5586,8 @@
         "id": "com.docin.zlibrary.ui.android",
         "name": "豆丁书房",
         "activity": [
-            "com.docin.shelf.DocinOpenInActivity"
+            "com.docin.shelf.DocinOpenInActivity",
+            "com.docin.splash.DocinOpenInActivity"
         ]
     },
     {
@@ -7158,7 +7167,10 @@
     },
     {
         "id": "com.tencent.qqmusictv",
-        "name": "QQ音乐"
+        "name": "QQ音乐",
+        "activity": [
+            "com.tencent.qqmusictv.app.activity.AppStarterActivity"
+        ]
     },
     {
         "id": "bf.sgs.hdexp",
@@ -7837,7 +7849,7 @@
     },
     {
         "id": "com.cyou.cx.mtlbb.uc",
-        "name": "天龙八部3D",
+        "name": "天龙3D",
         "activity": [
             "com.changyou.mgp.sdk.platform.channel.LaunchActivity"
         ]
@@ -7859,7 +7871,7 @@
     },
     {
         "id": "sh.lilith.dgame.uc",
-        "name": "刀塔传奇",
+        "name": "小冰冰传奇",
         "activity": [
             "com.longtu.sdk.base.logo.LTBaseLogoScreenActivity"
         ]
@@ -9101,7 +9113,7 @@
     },
     {
         "id": "com.zhan_dui.evermemo",
-        "name": "印象便签",
+        "name": "EverMemo",
         "activity": [
             "com.zhan_dui.evermemo.StartActivity"
         ]
@@ -11137,7 +11149,7 @@
     },
     {
         "id": "com.scienvo.app.troadon",
-        "name": "淘在路上旅游",
+        "name": "淘在路上",
         "activity": [
             "com.scienvo.app.module.SplashActivity"
         ]
@@ -11186,7 +11198,7 @@
     },
     {
         "id": "cn.com.modernmedia.lohas",
-        "name": "LOHAS 乐活",
+        "name": "LOHAS乐活",
         "activity": [
             "cn.com.modernmedia.lohas.ui.activity.SplashActivity"
         ]
@@ -11200,7 +11212,10 @@
     },
     {
         "id": "com.game.FarmGame2.uc",
-        "name": "阿狸农场"
+        "name": "阿狸农场",
+        "activity": [
+            "org.cocos2dx.cpp.GCActivity"
+        ]
     },
     {
         "id": "com.meitu.boxxcam",
@@ -11211,14 +11226,14 @@
     },
     {
         "id": "rnarang.android.games.jacknjill",
-        "name": "Jack N' Jill",
+        "name": "Jack N",
         "activity": [
             "rnarang.android.games.jacknjill.GameActivity"
         ]
     },
     {
         "id": "com.gli.cn.me",
-        "name": "精灵ME",
+        "name": "ME",
         "activity": [
             "com.excelliance.open.KXQP"
         ]
@@ -11462,7 +11477,7 @@
     },
     {
         "id": "qmax.game.ponpon1",
-        "name": "微生物跳跳研究所",
+        "name": "不思議微生物タマタマ研究所",
         "activity": [
             "com.ansca.corona.CoronaActivity"
         ]
@@ -11583,7 +11598,7 @@
     },
     {
         "id": "com.yybackup",
-        "name": "yy备份",
+        "name": "YY备份",
         "activity": [
             "com.yybackup.android.view.ActivitySplash"
         ]
@@ -11597,7 +11612,7 @@
     },
     {
         "id": "com.youyuan.yhb",
-        "name": "约会吧",
+        "name": "来约会吧",
         "activity": [
             "com.yy.leopard.business.user.activity.SplashActivity"
         ]
@@ -11734,7 +11749,7 @@
     },
     {
         "id": "com.trinitigame.android.kungfuwarrior",
-        "name": "KungFu Warrior",
+        "name": "KungFu",
         "activity": [
             "com.trinitigame.android.kungfuwarrior.KungfuWarriorActivity"
         ]
@@ -11791,7 +11806,10 @@
     },
     {
         "id": "com.teayelp.whereareyou",
-        "name": "找你妹2015"
+        "name": "找你妹2015",
+        "activity": [
+            "com.cocos2dx.org.ZNM2"
+        ]
     },
     {
         "id": "com.taobao.caipiao",
@@ -11837,7 +11855,7 @@
     },
     {
         "id": "com.pindou.snacks",
-        "name": "拼豆夜宵外卖",
+        "name": "拼豆夜宵",
         "activity": [
             "com.pindou.snacks.activity.WelcomeActivity_"
         ]
@@ -11938,7 +11956,7 @@
     },
     {
         "id": "com.mmgame.stickman",
-        "name": "史上最虐心的火柴人游戏合集 ",
+        "name": "火柴人合集",
         "activity": [
             "org.cocos2dx.cpp.AppActivity"
         ]
@@ -12010,11 +12028,14 @@
     },
     {
         "id": "com.kuaihuoyun.freight",
-        "name": "快货运"
+        "name": "快货运",
+        "activity": [
+            "com.kuaihuoyun.freight.KDLaunch"
+        ]
     },
     {
         "id": "com.klicktock.littlethings2",
-        "name": "小东西长久远",
+        "name": "Little Things Forever",
         "activity": [
             "com.unity3d.player.UnityPlayerProxyActivity"
         ]
@@ -12028,7 +12049,10 @@
     },
     {
         "id": "com.keyloftllc.chinataxi.jnb.cn.sd",
-        "name": "疯狂轿夫"
+        "name": "疯狂轿夫",
+        "activity": [
+            "com.ansca.corona.CoronaActivity"
+        ]
     },
     {
         "id": "com.kanbox.wp",
@@ -12149,7 +12173,10 @@
     },
     {
         "id": "com.frego.flashlight",
-        "name": "手电筒"
+        "name": "精品手电筒",
+        "activity": [
+            "com.frego.flashlight.MainActivity"
+        ]
     },
     {
         "id": "com.forthblue.pool",
@@ -12407,7 +12434,10 @@
     },
     {
         "id": "com.baidu.blabla",
-        "name": "BlaBla"
+        "name": "BlaBla",
+        "activity": [
+            "com.baidu.blabla.IndexActivity"
+        ]
     },
     {
         "id": "com.autonavi.cmccmap",
@@ -12425,15 +12455,24 @@
     },
     {
         "id": "com.apricotforest.dossier",
-        "name": "病历夹经典版"
+        "name": "病历夹经典版",
+        "activity": [
+            "com.apricotforest.dossier.medicalrecord.activity.main.MainLoadingActivity"
+        ]
     },
     {
         "id": "com.android.mobile.diandao",
-        "name": "点到"
+        "name": "点到",
+        "activity": [
+            "com.android.mobile.diandao.MainActivity"
+        ]
     },
     {
         "id": "com.android.dazhihui.classic",
-        "name": "大智慧经典版"
+        "name": "大智慧经典版",
+        "activity": [
+            "com.android.dazhihui.classic.dzh.dzh"
+        ]
     },
     {
         "id": "com.android.cheyooh",
@@ -12451,15 +12490,24 @@
     },
     {
         "id": "cn.whonow.whonow",
-        "name": "呼啦"
+        "name": "呼啦",
+        "activity": [
+            "cn.whonow.whonow.SplashScreenActivity"
+        ]
     },
     {
         "id": "cn.trackview.shentan",
-        "name": "踪视通手机神探"
+        "name": "手机神探",
+        "activity": [
+            "com.trackview.activity.TrackView"
+        ]
     },
     {
         "id": "cn.trackview.findphone",
-        "name": "踪视通手机卫士"
+        "name": "手机卫士",
+        "activity": [
+            "com.trackview.activity.TrackView"
+        ]
     },
     {
         "id": "cn.mama.activity",
@@ -12492,7 +12540,10 @@
     },
     {
         "id": "cn.bluecrane.calendar",
-        "name": "万年历黄历"
+        "name": "万年历黄历",
+        "activity": [
+            "cn.bluecrane.calendar.activity.SplashActivity"
+        ]
     },
     {
         "id": "cn.banshenggua.aichang",
@@ -12503,7 +12554,10 @@
     },
     {
         "id": "cc.mingyihui.activity",
-        "name": "名医汇"
+        "name": "名医汇",
+        "activity": [
+            "cc.mingyihui.activity.mactivity.SplashActivity"
+        ]
     },
     {
         "id": "air.GSMobile",
@@ -12931,7 +12985,7 @@
     },
     {
         "id": "com.google.android.launcher",
-        "name": "Google即时桌面",
+        "name": "Google 即时桌面",
         "activity": [
             "com.google.android.launcher.StubApp"
         ]
@@ -13004,7 +13058,7 @@
     },
     {
         "id": "wenhr.Mcdonalds",
-        "name": "麦当劳优惠券",
+        "name": "掌上惠M专版",
         "activity": [
             "wenhr.Mcdonalds.Splash",
             "wenhr.Mcdonalds.Main"
@@ -13630,11 +13684,17 @@
     },
     {
         "id": "com.kkeji.client",
-        "name": "快科技"
+        "name": "快科技",
+        "activity": [
+            "com.kkeji.client.ui.ActivityStartLogo"
+        ]
     },
     {
         "id": "com.vbuge",
-        "name": "不格"
+        "name": "不格",
+        "activity": [
+            "com.vbuge.main.view.PrefaceActivity"
+        ]
     },
     {
         "id": "com.youba.youbacompass",
@@ -13659,18 +13719,24 @@
     },
     {
         "id": "net.mountainsheep.minigore2",
-        "name": "迷你血战2僵尸",
+        "name": "迷你血战2:僵尸",
         "activity": [
             "com.example.assetexam.Welcome"
         ]
     },
     {
         "id": "tv.acfun.animation",
-        "name": "Ac动画"
+        "name": "爱稀饭动画",
+        "activity": [
+            "tv.acfun.app.view.activity.SplashActivity"
+        ]
     },
     {
         "id": "com.thankcreate.EasyAdventure",
-        "name": "比较简单的大冒险"
+        "name": "比较简单的大冒险",
+        "activity": [
+            "com.thankcreate.EasyAdventure.EasyAdventure"
+        ]
     },
     {
         "id": "com.mljr.app",
@@ -13681,7 +13747,10 @@
     },
     {
         "id": "com.tencent.wequiz",
-        "name": "脑力达人"
+        "name": "脑力达人",
+        "activity": [
+            "com.tencent.wequiz.AppEntry"
+        ]
     },
     {
         "id": "com.mrocker.pogo",
@@ -13692,11 +13761,17 @@
     },
     {
         "id": "com.magmamobile.game.UltimateTicTacToe",
-        "name": "终极井字棋"
+        "name": "终极井字棋",
+        "activity": [
+            "up.PluginActivity"
+        ]
     },
     {
         "id": "com.ilongyuan.deemo.uc",
-        "name": "古树旋律"
+        "name": "古树旋律",
+        "activity": [
+            "com.ilongyuan.deemo.jiuyou.ui.MainActivity"
+        ]
     },
     {
         "id": "com.dotoyou.android.koi",
@@ -13704,7 +13779,10 @@
     },
     {
         "id": "com.cmge.xianjian.UC",
-        "name": "新仙剑奇侠传"
+        "name": "新仙剑奇侠传",
+        "activity": [
+            "com.youkia.gamecenter.YoukiaPermissionActivity"
+        ]
     },
     {
         "id": "com.yx.sunnykitty",
@@ -13719,7 +13797,10 @@
     },
     {
         "id": "net.ticktocklab.stairs",
-        "name": "No Jumping"
+        "name": "奔跑吧叽卡",
+        "activity": [
+            "net.ticktocklab.stairs.stairs"
+        ]
     },
     {
         "id": "com.yetang",
@@ -13730,7 +13811,7 @@
     },
     {
         "id": "com.mindoop.apps.brainpk",
-        "name": "Brain PK",
+        "name": "BrainPK",
         "activity": [
             "com.mindoop.apps.brainpk.MainActivity"
         ]
@@ -13751,18 +13832,21 @@
     },
     {
         "id": "tiger.unfamous",
-        "name": "善听听书",
+        "name": "善听",
         "activity": [
             "tiger.unfamous.ui.Main"
         ]
     },
     {
         "id": "org.moncter.runner",
-        "name": "三国群殴传"
+        "name": "Fighting of Sango",
+        "activity": [
+            "org.moncter.runner.RunnerForAndroid"
+        ]
     },
     {
         "id": "org.cocos2dx.KickBug",
-        "name": "滚吧，水果",
+        "name": "滚吧水果",
         "activity": [
             "org.cocos2dx.KickBug.TestCpp",
             "org.cocos2dx.KickBug.AuthorizeActivity"
@@ -13770,7 +13854,10 @@
     },
     {
         "id": "org.cocos2d.fishingjoy3",
-        "name": "捕鱼达人3"
+        "name": "捕鱼达人3",
+        "activity": [
+            "com.cocospay.CocosPayActivity"
+        ]
     },
     {
         "id": "net.mobileprince.cc",
@@ -13781,7 +13868,10 @@
     },
     {
         "id": "mobi.happyend.movie.android",
-        "name": "幸福影视"
+        "name": "幸福影视",
+        "activity": [
+            "mobi.happyend.movie.android.activity.SplashActivity"
+        ]
     },
     {
         "id": "me.xieba.poems.app",
@@ -13792,11 +13882,17 @@
     },
     {
         "id": "info.rguide.szmtr",
-        "name": "深圳地铁"
+        "name": "深圳地铁",
+        "activity": [
+            "info.rguide.szmtr.activities.RGuideLoading"
+        ]
     },
     {
         "id": "info.rguide.gzmtr",
-        "name": "广州地铁"
+        "name": "广州地铁",
+        "activity": [
+            "info.rguide.gzmtr.activities.RGuideLoading"
+        ]
     },
     {
         "id": "hugh.android.app.zidian",
@@ -13832,7 +13928,10 @@
     },
     {
         "id": "com.zhenqian.camerarulercn",
-        "name": "拍立测"
+        "name": "拍立测",
+        "activity": [
+            "com.zhenqian.camerarulercn.MainActivity"
+        ]
     },
     {
         "id": "com.youku.paike",
@@ -13851,15 +13950,24 @@
     },
     {
         "id": "com.yelong.jiuzhengzhinnan",
-        "name": "健康助手"
+        "name": "健康助手",
+        "activity": [
+            "com.yelong.jiuzhenzhinan.SplashActivity"
+        ]
     },
     {
         "id": "com.xunlei.share",
-        "name": "迅雷离线"
+        "name": "迅雷离线",
+        "activity": [
+            "com.xunlei.share.LoadingActivity"
+        ]
     },
     {
         "id": "com.xmhouse.android.social",
-        "name": "楼吧"
+        "name": "楼吧",
+        "activity": [
+            "com.xmhouse.android.social.ui.LaunchActivity"
+        ]
     },
     {
         "id": "com.xcar.kc",
@@ -13878,18 +13986,24 @@
     },
     {
         "id": "com.weathernews.sunnycomb",
-        "name": "Sunnycomb天气",
+        "name": "Sunnycomb",
         "activity": [
             "com.weathernews.sunnycomb.SplashActivity"
         ]
     },
     {
         "id": "com.wangai.petCrash.wdj",
-        "name": "进击的小怪物"
+        "name": "进击的小怪物",
+        "activity": [
+            "com.wangai.petCrash.wdj.PetMania"
+        ]
     },
     {
         "id": "com.veewo.Get10",
-        "name": "合到10"
+        "name": "合到10",
+        "activity": [
+            "com.veewo.Get10.AppActivity"
+        ]
     },
     {
         "id": "com.twentyfirstcbh.radio",
@@ -13904,15 +14018,24 @@
     },
     {
         "id": "com.tokyo.totheend",
-        "name": "终结齿轮"
+        "name": "To The End",
+        "activity": [
+            "com.unity3d.player.UnityPlayerNativeActivity"
+        ]
     },
     {
         "id": "com.tiantianmini.android.browser",
-        "name": "天天浏览器"
+        "name": "天天浏览器",
+        "activity": [
+            "com.tiantianmini.android.browser.ui.main.MainActivity"
+        ]
     },
     {
         "id": "com.tenpay.android",
-        "name": "财付通"
+        "name": "财付通",
+        "activity": [
+            "com.tenpay.android.StartActivity"
+        ]
     },
     {
         "id": "com.tengchong.juhuiwan",
@@ -13920,11 +14043,17 @@
     },
     {
         "id": "com.tencent.tmgp.mt2",
-        "name": "我叫MT2"
+        "name": "我叫MT 2",
+        "activity": [
+            "com.locojoy.mtd.UnityPlayerNativeActivity"
+        ]
     },
     {
         "id": "com.technode.yiwen",
-        "name": "一问"
+        "name": "一问",
+        "activity": [
+            "com.technode.yiwen.SplashScreen"
+        ]
     },
     {
         "id": "com.tc.tt.activity",
@@ -13942,19 +14071,31 @@
     },
     {
         "id": "com.taobao.taoban",
-        "name": "淘伴"
+        "name": "淘伴",
+        "activity": [
+            "com.taobao.taoban.ui.activity.SplashActivity"
+        ]
     },
     {
         "id": "com.studioirregular.pop",
-        "name": "POP"
+        "name": "POP",
+        "activity": [
+            "com.studioirregular.pop.LauncherActivity"
+        ]
     },
     {
         "id": "com.qq.wifi_transfer",
-        "name": "我传 wyFire"
+        "name": "我传",
+        "activity": [
+            "com.qq.wifi_transfer.SplashActivity"
+        ]
     },
     {
         "id": "com.pinger.pa",
-        "name": "Pinger Messenger"
+        "name": "Pinger",
+        "activity": [
+            "com.pinger.textfree.activities.TFSplash"
+        ]
     },
     {
         "id": "com.paladin.GunStrike",
@@ -13972,7 +14113,10 @@
     },
     {
         "id": "com.nds.activity",
-        "name": "虹盘"
+        "name": "虹盘",
+        "activity": [
+            "com.nds.activity.NdsActivity"
+        ]
     },
     {
         "id": "com.mzread.mzbook",
@@ -13983,11 +14127,17 @@
     },
     {
         "id": "com.myzaker.aplan",
-        "name": "快乐周末"
+        "name": "快乐周末",
+        "activity": [
+            "com.myzaker.aplan.view.LogoActivity"
+        ]
     },
     {
         "id": "com.muer.tv",
-        "name": "百灵FM"
+        "name": "百灵FM",
+        "activity": [
+            "com.muer.tv.activity.SplashActivity"
+        ]
     },
     {
         "id": "com.movier.crazy",
@@ -13995,7 +14145,7 @@
     },
     {
         "id": "com.moregg.vida",
-        "name": "Vida微图记",
+        "name": "微图记",
         "activity": [
             "com.moregg.vida.v2.activities.SplashActivity"
         ]
@@ -14016,11 +14166,18 @@
     },
     {
         "id": "com.mangrove.seedmail",
-        "name": "种子邮件"
+        "name": "种子邮件",
+        "activity": [
+            "com.appaholics.email.activity.Welcome",
+            "com.mangrove.seedmail.activity.WelcomeActivity"
+        ]
     },
     {
         "id": "com.lx.qm",
-        "name": "青梅"
+        "name": "青梅",
+        "activity": [
+            "com.lx.qm.activity.nw.WelcomeActivity"
+        ]
     },
     {
         "id": "com.loonme.ui",
@@ -14031,7 +14188,10 @@
     },
     {
         "id": "com.linecorp.toss",
-        "name": "LINE Toss"
+        "name": "Toss",
+        "activity": [
+            "com.linecorp.toss.ui.activity.SplashActivity"
+        ]
     },
     {
         "id": "com.lengtoo.impression",
@@ -14060,7 +14220,10 @@
     },
     {
         "id": "com.kunpo.baba91",
-        "name": "爸爸去哪儿"
+        "name": "爸爸去哪儿官方游戏",
+        "activity": [
+            "com.kunpo.baba91.MainActivity"
+        ]
     },
     {
         "id": "com.jun.oncolormeasure",
@@ -14068,11 +14231,17 @@
     },
     {
         "id": "com.itaimi.colorrun",
-        "name": "颜色赛跑"
+        "name": "颜色运行",
+        "activity": [
+            "com.unity3d.player.UnityPlayerProxyActivity"
+        ]
     },
     {
         "id": "com.innorz.venus",
-        "name": "脑洞大开"
+        "name": "脑洞大开",
+        "activity": [
+            "org.cocos2dx.cpp.AppActivity"
+        ]
     },
     {
         "id": "com.hjenglish.dailyspeech",
@@ -14087,7 +14256,7 @@
     },
     {
         "id": "com.gewarasport",
-        "name": "格瓦拉运动",
+        "name": "格瓦拉@运动",
         "activity": [
             "com.gewarasport.activity.AdvertisingActivity"
         ]
@@ -14126,11 +14295,17 @@
     },
     {
         "id": "com.fenbi.android.gaokao",
-        "name": "猿题库高考"
+        "name": "猿题库高考",
+        "activity": [
+            "com.fenbi.android.gaokao.activity.portal.WelcomeActivity"
+        ]
     },
     {
         "id": "com.bakumens.ALittleWar",
-        "name": "小小群英传"
+        "name": "小小群英传",
+        "activity": [
+            "com.bakumens.ALittleWar.MainActivity"
+        ]
     },
     {
         "id": "com.doraemon.doraemonRepairShop",
@@ -14148,19 +14323,31 @@
     },
     {
         "id": "com.hortor.songtoword",
-        "name": "疯狂猜歌"
+        "name": "疯狂猜歌",
+        "activity": [
+            "com.hortor.songtoword.SongToWord"
+        ]
     },
     {
         "id": "com.g2us.armedwarriors.uc",
-        "name": "英雄战魂online"
+        "name": "英雄战魂online",
+        "activity": [
+            "com.g2us.armedwarriors.uc.MainActivity"
+        ]
     },
     {
         "id": "air.e2applets.ironpants",
-        "name": "铁裤衩"
+        "name": "Ironpants",
+        "activity": [
+            "com.prime31.UnityPlayerNativeActivity"
+        ]
     },
     {
         "id": "air.com.pinpinteam.pyrojump",
-        "name": "小火苗大冒险"
+        "name": "Pyro Jump",
+        "activity": [
+            "air.com.pinpinteam.pyrojump.AppEntry"
+        ]
     },
     {
         "id": "com.etao.kaka",
@@ -14187,11 +14374,17 @@
     },
     {
         "id": "com.feinno.felio",
-        "name": "飞聊"
+        "name": "飞聊",
+        "activity": [
+            "com.feinno.felio.ui.activity.LauncherActivity"
+        ]
     },
     {
         "id": "com.hotelvp.tonight",
-        "name": "今夜酒店特价"
+        "name": "今夜酒店特价",
+        "activity": [
+            "com.hotelvp.tonight.activities.SplashScreenActivity"
+        ]
     },
     {
         "id": "com.haobao.wardrobe",
@@ -14202,7 +14395,7 @@
     },
     {
         "id": "com.edgework.mobile",
-        "name": "小福记账",
+        "name": "小福",
         "activity": [
             "com.edgework.ifortzone.StartActivity"
         ]
@@ -14213,7 +14406,10 @@
     },
     {
         "id": "cn.buding.moviecoupon",
-        "name": "布丁电影票"
+        "name": "布丁电影票",
+        "activity": [
+            "cn.buding.moviecoupon.activity.Main"
+        ]
     },
     {
         "id": "com.dianxinos.weather",
@@ -14298,15 +14494,21 @@
     },
     {
         "id": "com.fingersoft.cartooncamera",
-        "name": "卡通相机"
+        "name": "Cartoon Camera",
+        "activity": [
+            "com.fingersoft.camera.MainActivity"
+        ]
     },
     {
         "id": "com.dajie.toastcorp",
-        "name": "吐司"
+        "name": "吐司",
+        "activity": [
+            "com.dajie.toastcorp.activity.SplashActivity"
+        ]
     },
     {
         "id": "com.easou.sdx",
-        "name": "我要上大学",
+        "name": "我要上大学-高考志愿填报",
         "activity": [
             "com.easou.sdx.activity.ISplashActivity"
         ]
@@ -14320,11 +14522,17 @@
     },
     {
         "id": "com.bluefir.GrannySeason",
-        "name": "宫爆：老奶奶家族篇"
+        "name": "宫爆：老奶奶家族篇",
+        "activity": [
+            "com.bluefir.GrannySeason.KPGranny1"
+        ]
     },
     {
         "id": "air.com.tencent.qqpasture",
-        "name": "QQ牧场"
+        "name": "QQ牧场",
+        "activity": [
+            "air.com.tencent.qqpasture.AppEntry"
+        ]
     },
     {
         "id": "com.coldworks.coldjoke",
@@ -14335,7 +14543,10 @@
     },
     {
         "id": "cn.anuman.garfieldkart",
-        "name": "加菲猫卡丁车"
+        "name": "加菲猫卡丁车",
+        "activity": [
+            "cn.anuman.garfieldkart.JWrapperActivity"
+        ]
     },
     {
         "id": "com.underwood.calendar",
@@ -14347,7 +14558,10 @@
     },
     {
         "id": "com.game.viewcolor",
-        "name": "柿利眼"
+        "name": "柿利眼",
+        "activity": [
+            "org.cocos2dx.cpp.AppActivity"
+        ]
     },
     {
         "id": "com.glu.dino.cncm",
@@ -14366,7 +14580,10 @@
     },
     {
         "id": "com.besttone.esearch",
-        "name": "114"
+        "name": "114",
+        "activity": [
+            "com.besttone.esearch.activity.MainActivity"
+        ]
     },
     {
         "id": "com.omgpop.dstpaid",
@@ -14386,7 +14603,10 @@
     },
     {
         "id": "com.GOGN.EFAndroid",
-        "name": "极限方程式"
+        "name": "X-Formula",
+        "activity": [
+            "com.GOGN.EFAndroid.AdMobTestActivity"
+        ]
     },
     {
         "id": "com.geili.gou",
@@ -14447,7 +14667,10 @@
     },
     {
         "id": "com.comicubepublishing.android.icomiks",
-        "name": "漫画盒子"
+        "name": "漫画盒子",
+        "activity": [
+            "com.comicubepublishing.android.icomiks.SplashScreenActivity"
+        ]
     },
     {
         "id": "com.colortino.android.chinese",
@@ -14476,7 +14699,10 @@
     },
     {
         "id": "com.ancientec.himacau",
-        "name": "Hi澳門"
+        "name": "Hi澳门",
+        "activity": [
+            "com.ancientec.himacau.MainActivity"
+        ]
     },
     {
         "id": "cn.safetrip.edog",
@@ -14491,7 +14717,10 @@
     },
     {
         "id": "cn.koogame.Fighter",
-        "name": "雷电2012HD"
+        "name": "雷电：金属咆哮",
+        "activity": [
+            "cn.koogame.Fighter.KooFighter"
+        ]
     },
     {
         "id": "cc.lvxingjia.android_app.app",
@@ -14549,7 +14778,10 @@
     },
     {
         "id": "com.sportqsns",
-        "name": "去动"
+        "name": "去动",
+        "activity": [
+            "com.sportqsns.activitys.new_login.SportQSNSClient"
+        ]
     },
     {
         "id": "com.sponia.ycq",
@@ -14567,7 +14799,10 @@
     },
     {
         "id": "com.sohu.auto.helper",
-        "name": "违章查询"
+        "name": "违章查询",
+        "activity": [
+            "com.sohu.auto.helpernew.activity.SplashActivity"
+        ]
     },
     {
         "id": "com.sohu.auto.buyauto",
@@ -14578,18 +14813,24 @@
     },
     {
         "id": "com.snda.tt",
-        "name": "通通免费电话",
+        "name": "通通电话",
         "activity": [
             "com.snda.tt.ui.WelcomeActivity"
         ]
     },
     {
         "id": "com.snda.cloudary",
-        "name": "云中书城"
+        "name": "云中书城",
+        "activity": [
+            "com.snda.cloudary.CloudaryMobile"
+        ]
     },
     {
         "id": "com.shuxin.android",
-        "name": "熟信"
+        "name": "熟信",
+        "activity": [
+            "com.shuxin.android.activity.commons.LanucherActivity"
+        ]
     },
     {
         "id": "com.shsh.shss_android",
@@ -14600,7 +14841,10 @@
     },
     {
         "id": "com.showself.ui",
-        "name": "秀色美女秀场"
+        "name": "秀色直播",
+        "activity": [
+            "com.showself.ui.LoadingActivity"
+        ]
     },
     {
         "id": "com.shijiebang.android.shijiebang",
@@ -14676,11 +14920,17 @@
     },
     {
         "id": "com.renren.mimi.android",
-        "name": "BiBi"
+        "name": "BiBi",
+        "activity": [
+            "com.renren.mimi.android.activity.FirstActivity"
+        ]
     },
     {
         "id": "com.redatoms.games.beatmasterpad",
-        "name": "乐动达人"
+        "name": "乐动达人",
+        "activity": [
+            "com.redatoms.beatmastersns.screen.StandAloneActivity"
+        ]
     },
     {
         "id": "com.rebeltwins.crumblezone",
@@ -15139,7 +15389,10 @@
     },
     {
         "id": "com.cutt.zhiyue.android.app236492",
-        "name": "参考消息"
+        "name": "参考消息",
+        "activity": [
+            "com.cutt.zhiyue.android.view.activity.SplashActivity"
+        ]
     },
     {
         "id": "jp.co.yahoo.android.weather.type1",
@@ -15175,7 +15428,10 @@
     },
     {
         "id": "vivame.reader",
-        "name": "VIVA畅读"
+        "name": "手机杂志",
+        "activity": [
+            "viva.reader.SplashActivity"
+        ]
     },
     {
         "id": "com.htc.fm",
@@ -15193,7 +15449,10 @@
     },
     {
         "id": "com.sankuai.hotel",
-        "name": "美团酒店"
+        "name": "美团酒店",
+        "activity": [
+            "com.sankuai.hotel.Welcome"
+        ]
     },
     {
         "id": "com.yy.yymeet",
@@ -15294,15 +15553,24 @@
     },
     {
         "id": "com.lagou.lagouee",
-        "name": "拉勾"
+        "name": "拉勾企业版",
+        "activity": [
+            "com.lagou.lagouee.ui.SplashActivity"
+        ]
     },
     {
         "id": "com.miqu.jufun",
-        "name": "多聚"
+        "name": "聚好玩",
+        "activity": [
+            "com.miqu.jufun.activity.SplashActivity"
+        ]
     },
     {
         "id": "com.cntv.activity",
-        "name": "央视体育"
+        "name": "央视体育",
+        "activity": [
+            "com.digihail.cntv5_new.SplashActivity"
+        ]
     },
     {
         "id": "com.pingan.caipiao",
@@ -15324,11 +15592,17 @@
     },
     {
         "id": "com.yy.android.sportbrush",
-        "name": "体育刷子"
+        "name": "体育刷子",
+        "activity": [
+            "com.yy.android.gamenews.ui.WelcomeActivity"
+        ]
     },
     {
         "id": "com.wowenwen.yy",
-        "name": "搜狗语音助手"
+        "name": "搜狗语音助手",
+        "activity": [
+            "com.wowenwen.yy.ui.LaunchActivity"
+        ]
     },
     {
         "id": "com.vodone.caibo",
@@ -15360,7 +15634,10 @@
     },
     {
         "id": "com.gamelion.MonsterShooter",
-        "name": "怪兽射击"
+        "name": "Monster Shooter",
+        "activity": [
+            "com.Claw.Android.ClawRootActivity"
+        ]
     },
     {
         "id": "com.ddmap.android.privilege",
@@ -15375,15 +15652,21 @@
     },
     {
         "id": "com.dft.hb.app",
-        "name": "掌上宝"
+        "name": "掌上宝电话",
+        "activity": [
+            "com.dft.hb.app.HBMain"
+        ]
     },
     {
         "id": "com.huizheng.tcrl",
-        "name": "同城热恋"
+        "name": "同城热恋",
+        "activity": [
+            "com.stub.stub01.Stub01"
+        ]
     },
     {
         "id": "com.duoku.coolreader",
-        "name": "多酷书城",
+        "name": "百度多酷书城",
         "activity": [
             "com.duoku.coolreader.SplashActivity"
         ]
@@ -15397,7 +15680,10 @@
     },
     {
         "id": "com.cis.nk",
-        "name": "决战喵星"
+        "name": "Naughty Kitties",
+        "activity": [
+            "com.unity3d.player.UnityPlayerProxyActivity"
+        ]
     },
     {
         "id": "com.anjuke.android.haozu",
@@ -15535,7 +15821,10 @@
     },
     {
         "id": "com.sg.finditfree",
-        "name": "Simply Find It"
+        "name": "Simply Find It",
+        "activity": [
+            "com.sg.finditfree.Menu"
+        ]
     },
     {
         "id": "com.nytimes.android",
@@ -15658,7 +15947,10 @@
     },
     {
         "id": "com.supercell.boombeach.wdj",
-        "name": "海岛奇兵"
+        "name": "海岛奇兵",
+        "activity": [
+            "com.supercell.boombeach.GameAppKunlun"
+        ]
     },
     {
         "id": "com.supercell.clashroyale.wdj",
@@ -15669,7 +15961,10 @@
     },
     {
         "id": "com.jiuxianwang.jiukuaidao",
-        "name": "酒快到"
+        "name": "酒快到",
+        "activity": [
+            "com.jiukuaidao.client.ui.SplashScreen"
+        ]
     },
     {
         "id": "com.ustwo.pause",
@@ -15684,11 +15979,17 @@
     },
     {
         "id": "com.kk.dict.dictsw",
-        "name": "说文解字"
+        "name": "说文解字",
+        "activity": [
+            "com.kk.dict.activity.SplashActivity"
+        ]
     },
     {
         "id": "com.kent.novelapplication",
-        "name": "轻写作"
+        "name": "轻写作",
+        "activity": [
+            "com.kent.novelapplication.Home"
+        ]
     },
     {
         "id": "com.ilongyuan.deemo.wdj",
@@ -15699,7 +16000,10 @@
     },
     {
         "id": "com.dotoyou.android.koi.wdj",
-        "name": "鲤"
+        "name": "鲤",
+        "activity": [
+            "com.apportable.activity.VerdeActivity"
+        ]
     },
     {
         "id": "com.cyou.cx.mtlbb.wdj",
@@ -15707,11 +16011,17 @@
     },
     {
         "id": "com.cmge.xianjian.wdj",
-        "name": "新仙剑奇侠传"
+        "name": "新仙剑奇侠传",
+        "activity": [
+            "com.youkia.gamecenter.GameCenterActivity"
+        ]
     },
     {
         "id": "com.smartisanos.home.downloader",
-        "name": "锤子桌面下载器"
+        "name": "锤子桌面下载器",
+        "activity": [
+            "com.smartisanos.home.downloader.MainActivity"
+        ]
     },
     {
         "id": "com.sonyericsson.androidapp.recorder",
@@ -15729,7 +16039,10 @@
     },
     {
         "id": "com.dena.west.TransformersBattleTactics",
-        "name": "变形金刚：战争艺术"
+        "name": "TF Tactics",
+        "activity": [
+            "com.unity3d.player.UnityPlayerActivity"
+        ]
     },
     {
         "id": "com.washingtonpost.android",
@@ -15756,7 +16069,10 @@
     },
     {
         "id": "sh.lilith.dgame.lemon",
-        "name": "刀塔传奇"
+        "name": "小冰冰传奇",
+        "activity": [
+            "sh.lilith.dgame.SplashScreenActivity"
+        ]
     },
     {
         "id": "pl.idreams.jellydefense",
@@ -15772,7 +16088,10 @@
     },
     {
         "id": "pj.ishuaji",
-        "name": "绿豆刷机神器"
+        "name": "绿豆刷机神器",
+        "activity": [
+            "pj.ishuaji.splash.ActSplash"
+        ]
     },
     {
         "id": "org.wen.taskman",
@@ -15840,11 +16159,17 @@
     },
     {
         "id": "io.hoverstud.readysteadyplay",
-        "name": "牛仔大决斗2"
+        "name": "Play",
+        "activity": [
+            "io.hoverstud.readysteadyplay.ReadySteadyPlay"
+        ]
     },
     {
         "id": "info.zzcs.game.mslug2",
-        "name": "合金弹头2 Metal Slug II"
+        "name": "Metal Slug II",
+        "activity": [
+            "com.zzcs.ads.InsAdvActivity"
+        ]
     },
     {
         "id": "im.doit.pro",
@@ -15852,11 +16177,14 @@
     },
     {
         "id": "hugh.android.app.chengyu",
-        "name": "成语词典"
+        "name": "成语词典",
+        "activity": [
+            "hugh.android.app.common.SplashActivity"
+        ]
     },
     {
         "id": "com.zynga.fatpebble.clayjam",
-        "name": "粘土世界",
+        "name": "Clay Jam",
         "activity": [
             "com.unity3d.player.UnityPlayerProxyActivity"
         ]
@@ -15870,7 +16198,7 @@
     },
     {
         "id": "com.zeptolab.monsters.free.china.gamebase",
-        "name": "布丁怪兽",
+        "name": "布丁怪兽-城市之旅",
         "activity": [
             "com.zeptolab.mvsl.MVSLActivity"
         ]
@@ -15884,7 +16212,10 @@
     },
     {
         "id": "com.yunyou.youxihezi",
-        "name": "游戏盒子"
+        "name": "安卓游戏盒子",
+        "activity": [
+            "com.yunyou.youxihezi.activities.WelcomActivity"
+        ]
     },
     {
         "id": "com.yunlian.wewe",
@@ -15895,11 +16226,17 @@
     },
     {
         "id": "com.yplanapp",
-        "name": "YPlan"
+        "name": "YPlan",
+        "activity": [
+            "com.yplanapp.ui.MainActivity"
+        ]
     },
     {
         "id": "com.youai.dreamonepiece.platform.wandoujia",
-        "name": "梦想海贼王"
+        "name": "梦想海贼王",
+        "activity": [
+            "com.youai.dreamonepiece.platform.wandoujia.WanDouJiaActivity"
+        ]
     },
     {
         "id": "com.yooiistudios.morningkit",
@@ -15914,7 +16251,10 @@
     },
     {
         "id": "com.yinhan.shenmo.wdj",
-        "name": "神魔"
+        "name": "神魔",
+        "activity": [
+            "com.yinhan.shenmo.MainActivity"
+        ]
     },
     {
         "id": "com.yinhan.shenmo",
@@ -15926,7 +16266,10 @@
     },
     {
         "id": "com.yaloe8135",
-        "name": "优优电话"
+        "name": "优优免费电话",
+        "activity": [
+            "com.vkoov8135.login.LauncherActivity01"
+        ]
     },
     {
         "id": "com.yahoo.mobile.client.android.screen",
@@ -15944,7 +16287,10 @@
     },
     {
         "id": "com.wpd.game.popstar",
-        "name": "流行之星"
+        "name": "PopStar",
+        "activity": [
+            "com.wpd.game.popstar.PopStar"
+        ]
     },
     {
         "id": "com.whty.wicity.china",
@@ -15955,7 +16301,10 @@
     },
     {
         "id": "com.westriversw.RWS",
-        "name": "退休巫师的故事"
+        "name": "退休的巫师的故事",
+        "activity": [
+            "com.westriversw.RWS.RWS"
+        ]
     },
     {
         "id": "com.weico.sinaweibo",
@@ -15995,7 +16344,10 @@
     },
     {
         "id": "com.vee.beauty",
-        "name": "小狐工作"
+        "name": "小狐工作",
+        "activity": [
+            "com.yunhu.yhshxc.activity.SplashNewActivity"
+        ]
     },
     {
         "id": "com.unionpay.chsp",
@@ -16010,7 +16362,10 @@
     },
     {
         "id": "com.tocaboca.hairsalon2",
-        "name": "小小发型师2"
+        "name": "Hair Salon 2",
+        "activity": [
+            "com.fiveplay.mod.RMS.Recovery"
+        ]
     },
     {
         "id": "com.tinymission.dailyabworkoutfree1",
@@ -16021,15 +16376,21 @@
     },
     {
         "id": "com.tf.thinkdroid.samsung",
-        "name": "ThinkFree Office"
+        "name": "ThinkFree Office",
+        "activity": [
+            "com.tf.thinkdroid.manager.activity.StartActivity"
+        ]
     },
     {
         "id": "com.tencent.qqphonebook",
-        "name": "QQ通讯录"
+        "name": "QQ通讯录",
+        "activity": [
+            "com.tencent.qqphonebook.ui.PhoneBookActivity"
+        ]
     },
     {
         "id": "com.tencent.powermanager",
-        "name": "腾讯电池管家",
+        "name": "电池管家",
         "activity": [
             "com.tencent.powermanager.ui.GuideActivity"
         ]
@@ -16040,7 +16401,10 @@
     },
     {
         "id": "com.supercell.boombeach.qihoo",
-        "name": "海岛奇兵"
+        "name": "海岛奇兵",
+        "activity": [
+            "com.supercell.boombeach.GameAppKunlun"
+        ]
     },
     {
         "id": "com.subatomicstudios",
@@ -16090,11 +16454,14 @@
     },
     {
         "id": "com.snda.speech.assitant",
-        "name": "短信听听"
+        "name": "短信听听",
+        "activity": [
+            "com.snda.tts.widget.SmsGuide"
+        ]
     },
     {
         "id": "com.snda.mail.mobile",
-        "name": " 邮趣 ",
+        "name": "邮趣",
         "activity": [
             "com.fsck.k9.activity.Accounts"
         ]
@@ -16116,7 +16483,10 @@
     },
     {
         "id": "com.shiwan.android.lol",
-        "name": "英雄联盟视频"
+        "name": "1006视频for英雄联盟",
+        "activity": [
+            "com.shiwan.android.lol.StartActivity"
+        ]
     },
     {
         "id": "com.shere.assistivetouch",
@@ -16139,7 +16509,10 @@
     },
     {
         "id": "com.RutonyStd.CubeTrickFull",
-        "name": "方块特技"
+        "name": "Cube Trick",
+        "activity": [
+            "com.unity3d.player.UnityPlayerProxyActivity"
+        ]
     },
     {
         "id": "com.rovio.angrybirdsstarwarsii.ads",
@@ -16157,7 +16530,10 @@
     },
     {
         "id": "com.reliancegames.hgpanemrun",
-        "name": "饥饿游戏2:星火燎原"
+        "name": "Catching Fire",
+        "activity": [
+            "com.prime31.UnityPlayerProxyActivity"
+        ]
     },
     {
         "id": "com.rebeltwins.daddywasathief",
@@ -16189,7 +16565,7 @@
     },
     {
         "id": "com.pxlartificer.minu",
-        "name": "Minu计时器",
+        "name": "Minu",
         "activity": [
             "com.ansca.corona.CoronaActivity"
         ]
@@ -16200,7 +16576,10 @@
     },
     {
         "id": "com.popcap.pvz2cthdwdj",
-        "name": "植物大战僵尸2"
+        "name": "植物大战僵尸2",
+        "activity": [
+            "com.talkweb.twOfflineSdk.activity.PermisionActivity"
+        ]
     },
     {
         "id": "com.pdswp.su.smartcalendar",
@@ -16218,7 +16597,10 @@
     },
     {
         "id": "com.paramount.interstellar",
-        "name": "星际穿越"
+        "name": "Interstellar",
+        "activity": [
+            "com.paramount.interstellar.InterstellarActivity"
+        ]
     },
     {
         "id": "com.overllc.over",
@@ -16229,11 +16611,17 @@
     },
     {
         "id": "com.outfit7.tomslovelettersfree",
-        "name": "汤姆的情书"
+        "name": "情书",
+        "activity": [
+            "com.outfit7.tomsloveletters.Main"
+        ]
     },
     {
         "id": "com.outfit7.talkingtompro",
-        "name": "会说话的汤姆猫"
+        "name": "会说话的汤姆",
+        "activity": [
+            "com.outfit7.talkingtom.Main"
+        ]
     },
     {
         "id": "com.outfit7.talkingben",
@@ -16258,11 +16646,17 @@
     },
     {
         "id": "com.olivephone.edit",
-        "name": "Olive Office橄榄办公套件"
+        "name": "OliveOffice Premium",
+        "activity": [
+            "com.olivephone.office.explorer.OfficeSplash"
+        ]
     },
     {
         "id": "com.noshufou.android.su.fixer",
-        "name": "授权管理更新修理器"
+        "name": "SU Update Fixer",
+        "activity": [
+            "com.noshufou.android.su.fixer.HomeActivity"
+        ]
     },
     {
         "id": "com.nikolaysoft.flashlight",
@@ -16295,7 +16689,10 @@
     },
     {
         "id": "com.nd.sms",
-        "name": "安卓短信"
+        "name": "安卓短信",
+        "activity": [
+            "com.nd.sms.activity.SplashScreenActivity"
+        ]
     },
     {
         "id": "com.nd.android.pandahome2",
@@ -16310,7 +16707,10 @@
     },
     {
         "id": "com.nate.android.portalmini",
-        "name": "NATE"
+        "name": "Nate",
+        "activity": [
+            "com.nate.android.portalmini.presentation.view.LauncherCheckActivity"
+        ]
     },
     {
         "id": "com.mx.browser.tablet",
@@ -16348,11 +16748,17 @@
     },
     {
         "id": "com.Miniflashlight",
-        "name": "迷你手电筒"
+        "name": "迷你手电筒",
+        "activity": [
+            "com.youba.flashlight.YFlashLightActivity"
+        ]
     },
     {
         "id": "com.mgyun.rootmaster",
-        "name": "ROOT大师"
+        "name": "ROOT大师",
+        "activity": [
+            "com.xly.rootapp.activity.WelcomeActivity"
+        ]
     },
     {
         "id": "com.mfp.frozen.playgame.disney.wdj",
@@ -16360,15 +16766,24 @@
     },
     {
         "id": "com.ltz.dict",
-        "name": "21世纪英汉双解词典"
+        "name": "21世纪英汉双解词典",
+        "activity": [
+            "com.ltz.dict.JFantasyDictMain"
+        ]
     },
     {
         "id": "com.lonelyfew.blendoku",
-        "name": "渐变挑战"
+        "name": "Blendoku",
+        "activity": [
+            "com.unity3d.player.UnityPlayerNativeActivity"
+        ]
     },
     {
         "id": "com.linekong.t3.wdj",
-        "name": "苍穹之剑"
+        "name": "苍穹之剑",
+        "activity": [
+            "com.lk.sdk.MainActivity"
+        ]
     },
     {
         "id": "com.lianyou.wifiplus",
@@ -16379,11 +16794,17 @@
     },
     {
         "id": "com.lenovo.magicplus",
-        "name": "乐助手"
+        "name": "乐助手",
+        "activity": [
+            "com.lenovo.magicplus.ui.Main"
+        ]
     },
     {
         "id": "com.ledong.musicbox",
-        "name": "乐动舞指"
+        "name": "乐动舞指",
+        "activity": [
+            "com.ledong.musicbox.EntryActivity"
+        ]
     },
     {
         "id": "com.laiqian.milestone",
@@ -16394,7 +16815,10 @@
     },
     {
         "id": "com.KelliNoda.Battleheart",
-        "name": "战争之心"
+        "name": "Battleheart",
+        "activity": [
+            "com.unity3d.player.UnityPlayerProxyActivity"
+        ]
     },
     {
         "id": "com.kb.Carrom3DFull",
@@ -16409,7 +16833,10 @@
     },
     {
         "id": "com.liquable.nemo",
-        "name": "Cubie信息"
+        "name": "Pal+",
+        "activity": [
+            "com.liquable.nemo.CoverActivity"
+        ]
     },
     {
         "id": "com.joym.xiongdakuaipao",
@@ -16439,7 +16866,10 @@
     },
     {
         "id": "com.iuumobile.activity",
-        "name": "iUU多媒体短信"
+        "name": "iUU",
+        "activity": [
+            "com.iuumobile.activity.UUMobileActivity"
+        ]
     },
     {
         "id": "com.instapaper.android",
@@ -16465,15 +16895,24 @@
     },
     {
         "id": "com.ikan.ui",
-        "name": "慢慢看o原蜗牛o"
+        "name": "慢慢看",
+        "activity": [
+            "com.ikan.ui.InitActivity"
+        ]
     },
     {
         "id": "com.ijinshan.ShouJiKong.AndroidDaemon",
-        "name": "金山手机助手"
+        "name": "金山手机助手",
+        "activity": [
+            "com.ijinshan.ShouJiKong.AndroidDaemon.ui.MainTabActivity"
+        ]
     },
     {
         "id": "com.iasolution.games.kysp.zhtw",
-        "name": "阅读空气"
+        "name": "閱讀空氣",
+        "activity": [
+            "com.unity3d.player.UnityPlayerProxyActivity"
+        ]
     },
     {
         "id": "com.i428.findthespy",
@@ -16495,14 +16934,17 @@
     },
     {
         "id": "com.hj.meiwen",
-        "name": "晨读美文",
+        "name": "百词晨读美文",
         "activity": [
             "com.hj.meiwen.ui.LoadingActivity"
         ]
     },
     {
         "id": "com.happyelements.happyfishandroidcns",
-        "name": "开心水族箱"
+        "name": "开心水族箱",
+        "activity": [
+            "com.happyelements.happyfish.MainActivity"
+        ]
     },
     {
         "id": "com.happyelements.AndroidAnimal.wdj",
@@ -16517,7 +16959,10 @@
     },
     {
         "id": "com.gtsoft.KidMath",
-        "name": "宝宝学数字加法"
+        "name": "儿童学数学数字",
+        "activity": [
+            "com.gtsoft.KidMath.RunnerActivity"
+        ]
     },
     {
         "id": "com.google.android.marvin.talkback",
@@ -16528,11 +16973,17 @@
     },
     {
         "id": "com.getsetgames.megarun",
-        "name": "非常跑酷"
+        "name": "Mega Run",
+        "activity": [
+            "com.apportable.activity.VerdeActivity"
+        ]
     },
     {
         "id": "com.gau.go.launcherex.gowidget.taskmanager",
-        "name": "GO任务管理"
+        "name": "GO任务管理器",
+        "activity": [
+            "com.gau.go.launcherex.gowidget.taskmanager.activity.MainActivity"
+        ]
     },
     {
         "id": "com.gaopeng",
@@ -16555,7 +17006,10 @@
     },
     {
         "id": "com.game.dragon.wdj",
-        "name": "龙珠Q传"
+        "name": "龙珠Q传",
+        "activity": [
+            "com.game.dragonball.SplashActivity"
+        ]
     },
     {
         "id": "com.g2us.armedwarriors.wandoujia",
@@ -16574,7 +17028,10 @@
     },
     {
         "id": "com.firemaplegames.thelostcity",
-        "name": "失落之城"
+        "name": "Lost City",
+        "activity": [
+            "com.ansca.corona.CoronaActivity"
+        ]
     },
     {
         "id": "com.fhhr.launcherEx1",
@@ -16603,11 +17060,17 @@
     },
     {
         "id": "com.eyesthegame.eyes",
-        "name": "恐怖之眼"
+        "name": "Eyes",
+        "activity": [
+            "com.unity3d.player.UnityPlayerActivity"
+        ]
     },
     {
         "id": "com.dragon.android.pandaspace",
-        "name": "91助手"
+        "name": "百度手机助手（原91助手）",
+        "activity": [
+            "com.baidu.appsearch.LauncherActivity"
+        ]
     },
     {
         "id": "com.diggreader",
@@ -16622,11 +17085,14 @@
     },
     {
         "id": "com.dedalord.runningfred",
-        "name": "狂奔的弗雷德"
+        "name": "Running Fred",
+        "activity": [
+            "com.unity3d.player.UnityPlayerActivity"
+        ]
     },
     {
         "id": "com.crossfield.namsterlife",
-        "name": "仓鼠的日常",
+        "name": "Hamster Life",
         "activity": [
             "com.unity3d.player.UnityPlayerActivity"
         ]
@@ -16640,7 +17106,10 @@
     },
     {
         "id": "com.com2us.inotia4.normal.freefull.google.cn.android.common",
-        "name": "艾诺迪亚4"
+        "name": "艾诺迪亚4",
+        "activity": [
+            "com.putaolab.ptsdk.activity.PTMainActivity"
+        ]
     },
     {
         "id": "com.cnbeta.imkac",
@@ -16662,7 +17131,7 @@
     },
     {
         "id": "com.cgj.llkbaoshi",
-        "name": "宝石迷情",
+        "name": "连连看 宝石情迷版",
         "activity": [
             "com.cgj.llkbaoshi.YhxyActivity"
         ]
@@ -16684,7 +17153,10 @@
     },
     {
         "id": "com.besttone.travelsky",
-        "name": "号百商旅"
+        "name": "114商旅",
+        "activity": [
+            "com.besttone.travelsky.HelpActivity"
+        ]
     },
     {
         "id": "com.bb.game",
@@ -16695,7 +17167,10 @@
     },
     {
         "id": "com.auer.rbsummer.zhtw",
-        "name": "燃烧吧！右脑的运动会"
+        "name": "燃燒吧!!右腦的運動會",
+        "activity": [
+            "com.intowow.sdk.Unity3DStartActivity"
+        ]
     },
     {
         "id": "com.audioaddict.sky",
@@ -16732,7 +17207,10 @@
     },
     {
         "id": "com.anyisheng.doctoran",
-        "name": "安医生"
+        "name": "安医生",
+        "activity": [
+            "com.anyisheng.doctoran.main.MainSplashActivity"
+        ]
     },
     {
         "id": "com.antutu.CpuMasterFree",
@@ -16801,7 +17279,10 @@
     },
     {
         "id": "air.com.forthedream.dreamworks4.wdj",
-        "name": "口袋龙珠"
+        "name": "口袋龙珠",
+        "activity": [
+            "air.com.forthedream.dreamworks4.wdj.AppEntry"
+        ]
     },
     {
         "id": "air.com.demute.TaoMix",
@@ -16833,7 +17314,10 @@
     },
     {
         "id": "com.feelingtouch.NinjaRunDeluxe",
-        "name": "忍者突袭豪华版"
+        "name": "忍者突袭奢华版",
+        "activity": [
+            "cn.cmgame.billing.api.GameOpenActivity"
+        ]
     },
     {
         "id": "com.baidu.easyroot",
@@ -16870,11 +17354,17 @@
     },
     {
         "id": "com.ltz.dict.charactersdict",
-        "name": "新华字典"
+        "name": "新华字典（专业版)",
+        "activity": [
+            "com.ltz.dict.charactersdict.JCharactersDictMain"
+        ]
     },
     {
         "id": "com.jzt.app",
-        "name": "九州通"
+        "name": "九宙通",
+        "activity": [
+            "com.uzmap.pkg.LauncherUI"
+        ]
     },
     {
         "id": "com.immomo.molive",
@@ -16925,7 +17415,10 @@
     },
     {
         "id": "youcan.reader",
-        "name": "凤凰读书"
+        "name": "凤凰小说",
+        "activity": [
+            "com.ifeng.openbook.IfengOpenBookActivity"
+        ]
     },
     {
         "id": "ww.navycsu.mogo.Tianya",
@@ -16951,7 +17444,10 @@
     },
     {
         "id": "net.hidroid.hisurfing",
-        "name": "海卓上网大师"
+        "name": "海卓上网大师",
+        "activity": [
+            "net.hidroid.hisurfing.MainActivity"
+        ]
     },
     {
         "id": "fq.router2",
@@ -16982,7 +17478,10 @@
     },
     {
         "id": "com.xmedia.chickenrun",
-        "name": "小鸡快跑"
+        "name": "RRC",
+        "activity": [
+            "com.xmedia.chickenrun.UnityActivity"
+        ]
     },
     {
         "id": "com.wap3.toolbox.uninstall",
@@ -17001,11 +17500,17 @@
     },
     {
         "id": "com.suzsoft.watsons.android",
-        "name": "屈臣氏"
+        "name": "屈臣氏中国",
+        "activity": [
+            "com.suzsoft.watsons.android.MainActivityGroup"
+        ]
     },
     {
         "id": "com.suning.market",
-        "name": "苏宁易购"
+        "name": "苏宁应用商店",
+        "activity": [
+            "com.suning.market.ui.activity.StartActivity"
+        ]
     },
     {
         "id": "com.soco.veggies2.wdj",
@@ -17021,7 +17526,10 @@
     },
     {
         "id": "com.rovio.BadPiggies.wdj",
-        "name": "Bad Piggies"
+        "name": "捣蛋猪",
+        "activity": [
+            "com.rovio.BadPiggies.PluginManager"
+        ]
     },
     {
         "id": "com.rebeltwins.daddywasathief2",
@@ -17029,7 +17537,10 @@
     },
     {
         "id": "com.qvod.player",
-        "name": "快播"
+        "name": "快播",
+        "activity": [
+            "com.qihoo.util.StartActivity"
+        ]
     },
     {
         "id": "com.qiyi.video.market",
@@ -17048,19 +17559,31 @@
     },
     {
         "id": "com.palmtrends.nfrwzk",
-        "name": "南方人物周刊"
+        "name": "南方人物周刊",
+        "activity": [
+            "com.palmtrends.nfrwzk.ui.InitActivity"
+        ]
     },
     {
         "id": "com.occipital.panorama",
-        "name": "360全景拍摄"
+        "name": "360 Panorama",
+        "activity": [
+            "com.occipital.panorama.activities.CaptureActivity"
+        ]
     },
     {
         "id": "com.nqmobile.antivirus20.multilang",
-        "name": "NQ Mobile Security & Antivirus"
+        "name": "NQ Mobile Security",
+        "activity": [
+            "com.netqin.antivirus.AntiVirusSplash"
+        ]
     },
     {
         "id": "com.nexon.kartriderrush.android.tstore",
-        "name": "跑跑卡丁车"
+        "name": "슈퍼러쉬2.7.0",
+        "activity": [
+            "com.nexon.kartriderrush.android.tstore.SplashActivity"
+        ]
     },
     {
         "id": "com.myzaker.ZAKER.Phone",
@@ -17137,7 +17660,10 @@
     },
     {
         "id": "com.elextech.alert",
-        "name": "红警4:大国崛起"
+        "name": "战警:大国崛起",
+        "activity": [
+            "com.elex.ram.GameMainActivity"
+        ]
     },
     {
         "id": "com.echofon",
@@ -17164,7 +17690,10 @@
     },
     {
         "id": "com.cwsj.android",
-        "name": "华尔街日报"
+        "name": "华尔街日报中文版",
+        "activity": [
+            "com.cwsj.android.WelcomeActivity"
+        ]
     },
     {
         "id": "com.cnvcs.gomoku",
@@ -17179,7 +17708,7 @@
     },
     {
         "id": "com.cc",
-        "name": "CC炫图",
+        "name": "CC来电炫图",
         "activity": [
             "com.cc.ui.activity.Welcome"
         ]
@@ -17224,7 +17753,10 @@
     },
     {
         "id": "com.AndPhone.game.Sperminator",
-        "name": "避孕大作战"
+        "name": "SpermSlayer",
+        "activity": [
+            "com.AndPhone.game.Sperminator.CoverActivity"
+        ]
     },
     {
         "id": "cn.xindongshouyou.wjqipfzsw",
@@ -17240,7 +17772,10 @@
     },
     {
         "id": "cn.ninegame.gameqq",
-        "name": "九游"
+        "name": "爱玩",
+        "activity": [
+            "cn.ninegame.gamemanager.activity.UserGuideActivity"
+        ]
     },
     {
         "id": "com.shutterstock.consumer",
@@ -17258,7 +17793,10 @@
     },
     {
         "id": "com.kakapo.freeslots",
-        "name": "Slots Fever"
+        "name": "Slots Fever",
+        "activity": [
+            "com.papaya.game.external.SplashActivity"
+        ]
     },
     {
         "id": "com.bytedance.ee.feishu.docs",
@@ -17284,7 +17822,10 @@
     },
     {
         "id": "com.tencent.tmgp.yongyong.mrzh",
-        "name": "明日之后"
+        "name": "明日之后",
+        "activity": [
+            "com.netease.ntunisdk.external.protocol.ProtocolLauncher"
+        ]
     },
     {
         "id": "com.yinhan.hunter.tx",
@@ -17335,7 +17876,10 @@
     },
     {
         "id": "hugh.android.app.gushi",
-        "name": "成语故事"
+        "name": "成语故事",
+        "activity": [
+            "hugh.android.app.common.SplashActivity"
+        ]
     },
     {
         "id": "com.volvapps.ef3.x.wdj",
@@ -17354,7 +17898,10 @@
     },
     {
         "id": "com.tencent.tmgp.carrot2",
-        "name": "保卫萝卜2"
+        "name": "保卫萝卜2",
+        "activity": [
+            "com.carrot.iceworld.Agreement"
+        ]
     },
     {
         "id": "com.cungu.callrecorder.ui",
@@ -17420,7 +17967,10 @@
     },
     {
         "id": "com.sohuott.tv.vod",
-        "name": "搜狐视频TV版"
+        "name": "云视听悦厅TV",
+        "activity": [
+            "com.sohuott.tv.vod.activity.launcher.LauncherActivity"
+        ]
     },
     {
         "id": "com.pplive.androidxl",
@@ -17431,11 +17981,17 @@
     },
     {
         "id": "com.changba.sd",
-        "name": "唱吧HD"
+        "name": "BesTV唱吧",
+        "activity": [
+            "com.changba.tv.module.spash.ui.SpashActivity"
+        ]
     },
     {
         "id": "com.ktcp.video",
-        "name": "腾讯视频·云视听"
+        "name": "云视听极光",
+        "activity": [
+            "com.ktcp.video.activity.MainActivity"
+        ]
     },
     {
         "id": "com.xiaodianshi.tv.yst",
@@ -17481,19 +18037,31 @@
     },
     {
         "id": "com.pptv.tvsports",
-        "name": "PP体育"
+        "name": "CIBN聚体育",
+        "activity": [
+            "com.pptv.tvsports.activity.StartActivity"
+        ]
     },
     {
         "id": "com.douyu.xl.douyutv",
-        "name": "斗鱼TV"
+        "name": "斗鱼",
+        "activity": [
+            "com.douyu.xl.douyutv.componet.SplashActivity"
+        ]
     },
     {
         "id": "com.com2us.inotia4.normal.freefull.google.global.android.common",
-        "name": "Inotia 4"
+        "name": "Inotia4",
+        "activity": [
+            "com.com2us.inotia4.normal.freefull.google.global.android.common.MainActivity"
+        ]
     },
     {
         "id": "com.ea.games.r3_row",
-        "name": "Real Racing 3"
+        "name": "Real Racing 3",
+        "activity": [
+            "com.firemint.realracing.UnpackAssetsActivity"
+        ]
     },
     {
         "id": "com.esun.ui",
@@ -17501,22 +18069,37 @@
     },
     {
         "id": "com.ijinshan.browser_fast",
-        "name": "猎豹浏览器"
+        "name": "猎豹浏览器",
+        "activity": [
+            "com.ijinshan.browser.screen.SplashActivity"
+        ]
     },
     {
         "id": "com.locojoy.immt_a_chs.uc",
-        "name": "我叫MT"
+        "name": "我叫MT",
+        "activity": [
+            "com.locojoy.comm.IamMTWelActivity"
+        ]
     },
     {
         "id": "com.locojoy.immt_a_chs.uc.standard",
-        "name": "我叫MT"
+        "name": "我叫MT",
+        "activity": [
+            "com.locojoy.comm.IamMTWelActivity"
+        ]
     },
     {
         "id": "com.locojoy.punchbox.immt_a_chs.wdj",
-        "name": "我叫MT"
+        "name": "我叫MT",
+        "activity": [
+            "com.locojoy.comm.WelActivity"
+        ]
     },
     {
         "id": "com.zplay.popstarclassic",
-        "name": "消灭星星"
+        "name": "PopStar消灭星星",
+        "activity": [
+            "com.zplay.android.sdk.pay.ZplayActivity"
+        ]
     }
 ]
