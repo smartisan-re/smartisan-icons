@@ -14700,5 +14700,101 @@
             "logo": "http://icon.smartisan.com/drawable/com.sonyericsson.updatecenter/icon_provided_by_smartisan.png",
             "md5": "http://icon.smartisan.com/info/com.sonyericsson.updatecenter/icon_provided_by_smartisan.xml"
         }
+    ],
+    "com.obviousengine.seene.android.core": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.obviousengine.seene.android.core/com.obviousengine.seene.android.core.png",
+            "md5": "http://icon.smartisan.com/info/com.obviousengine.seene.android.core/com.obviousengine.seene.android.core.xml"
+        }
+    ],
+    "net.mountainsheep.minigore2zombies": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/net.mountainsheep.minigore2zombies/net.mountainsheep.minigore2zombies.png",
+            "md5": "http://icon.smartisan.com/info/net.mountainsheep.minigore2zombies/net.mountainsheep.minigore2zombies.xml"
+        }
+    ],
+    "com.hundsun.stockwinner.pazqhd": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.hundsun.stockwinner.pazqhd/com.hundsun.stockwinner.pazqhd.png",
+            "md5": "http://icon.smartisan.com/info/com.hundsun.stockwinner.pazqhd/com.hundsun.stockwinner.pazqhd.xml"
+        }
+    ],
+    "net.qihoo.launcher.widget.nettraffic": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/net.qihoo.launcher.widget.nettraffic/icon.png",
+            "md5": "http://icon.smartisan.com/info/net.qihoo.launcher.widget.nettraffic/icon.xml"
+        }
+    ],
+    "com.ubisoft.pop2": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.ubisoft.pop2/app_icon.png",
+            "md5": "http://icon.smartisan.com/info/com.ubisoft.pop2/app_icon.xml"
+        }
+    ],
+    "com.ea.thesims3": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.ea.thesims3/icon.png",
+            "md5": "http://icon.smartisan.com/info/com.ea.thesims3/icon.xml"
+        }
+    ],
+    "com.sinomaps.forbiddencity6": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.sinomaps.forbiddencity6/com.sinomaps.forbiddencity6.png",
+            "md5": "http://icon.smartisan.com/info/com.sinomaps.forbiddencity6/com.sinomaps.forbiddencity6.xml"
+        }
+    ],
+    "sh.lilith.dgame.lemonfat": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/sh.lilith.dgame.lemonfat/icon.png",
+            "md5": "http://icon.smartisan.com/info/sh.lilith.dgame.lemonfat/icon.xml"
+        }
+    ],
+    "org.cocos2d.fishingjoy3.wdj": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/org.cocos2d.fishingjoy3.wdj/icon.png",
+            "md5": "http://icon.smartisan.com/info/org.cocos2d.fishingjoy3.wdj/icon.xml"
+        }
+    ],
+    "com.netease.ldxy.wdj": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.netease.ldxy.wdj/ic_launcher.png",
+            "md5": "http://icon.smartisan.com/info/com.netease.ldxy.wdj/ic_launcher.xml"
+        }
+    ],
+    "com.mm.wxdhtan": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.mm.wxdhtan/ic_launcher.png",
+            "md5": "http://icon.smartisan.com/info/com.mm.wxdhtan/ic_launcher.xml"
+        }
+    ],
+    "com.justing.app": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.justing.app/com.justing.app.png",
+            "md5": "http://icon.smartisan.com/info/com.justing.app/com.justing.app.xml"
+        }
+    ],
+    "jp.co.hit_point.nekoatsume_hh": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/jp.co.hit_point.nekoatsume_hh/icon.png",
+            "md5": "http://icon.smartisan.com/info/jp.co.hit_point.nekoatsume_hh/icon.xml"
+        }
+    ],
+    "com.yodo1.crossyRoad.WANDOUJIA_01": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.yodo1.crossyRoad.WANDOUJIA_01/app_icon.png",
+            "md5": "http://icon.smartisan.com/info/com.yodo1.crossyRoad.WANDOUJIA_01/app_icon.xml"
+        }
+    ],
+    "com.glu.dino.wdj": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.glu.dino.wdj/app_icon.png",
+            "md5": "http://icon.smartisan.com/info/com.glu.dino.wdj/app_icon.xml"
+        }
+    ],
+    "com.apkfuns.lagou": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.apkfuns.lagou/ic_launcher.png",
+            "md5": "http://icon.smartisan.com/info/com.apkfuns.lagou/ic_launcher.xml"
+        }
     ]
 }

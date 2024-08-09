@@ -334,7 +334,7 @@ const crypto = require('crypto');
                 
                             if (!icons[app_id]) {
                                 icons[app_id] = {
-                                    name: app_info[app_id] ? app_info[app_id].name : '',
+                                    name: app_info.find( i => i.id === app_id )?.name ?? '',
                                     icons: [],
                                 }
                             }
@@ -401,7 +401,7 @@ const crypto = require('crypto');
 
                         if (!icons[id]) {
                             icons[id] = {
-                                name: app_info[id] ? app_info[id].name : '',
+                                name: app_info.find( i => i.id === app_id )?.name ?? '',
                                 icons: [],
                             }
                         }
@@ -511,7 +511,7 @@ const crypto = require('crypto');
             return new Date(b.last_update_time) - new Date(a.last_update_time);
         });
 
-        icons[app_id]['name'] = app_info[app_id] ? app_info[app_id].name : '';
+        icons[app_id]['name'] = app_info.find( i => i.id === app_id )?.name ?? '';
 
         icons[app_id]['name'] || statistics.apps_noname.push(app_id);
 

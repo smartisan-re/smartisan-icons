@@ -13012,5 +13012,83 @@
         "file": "icon_provided_by_smartisan.png",
         "md5": "2c2d7c9f3025148b27d0b5c841525289",
         "last_update_time": "2015-12-28 12:03:10"
+    },
+    "com.hundsun.stockwinner.pazqhd": {
+        "package": "com.hundsun.stockwinner.pazqhd",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "5b22d394681525892eea910f57be7708",
+        "last_update_time": "2015-12-25 18:53:37"
+    },
+    "com.ubisoft.pop2": {
+        "package": "com.ubisoft.pop2",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "2dfb854d4ad51178ee38db9cd59bf38c",
+        "last_update_time": "2015-01-20 15:14:31"
+    },
+    "com.ea.thesims3": {
+        "package": "com.ea.thesims3",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "46389e0682a21d4da7c83fc709d76d8d",
+        "last_update_time": "2014-12-16 16:44:43"
+    },
+    "net.qihoo.launcher.widget.nettraffic": {
+        "package": "net.qihoo.launcher.widget.nettraffic",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "b36a7833ff344aa487e680522eacb5b0",
+        "last_update_time": "2015-01-20 15:14:31"
+    },
+    "com.mm.wxdhtan": {
+        "package": "com.mm.wxdhtan",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "33ecf46261242aaa71f26997313b3c20",
+        "last_update_time": "2014-12-16 16:44:43"
+    },
+    "sh.lilith.dgame.lemonfat": {
+        "package": "sh.lilith.dgame.lemonfat",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "20ba8aff424c13d30afa74ffbfda5e73",
+        "last_update_time": "2015-09-29 13:54:40"
+    },
+    "org.cocos2d.fishingjoy3.wdj": {
+        "package": "org.cocos2d.fishingjoy3.wdj",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "6d130959e83e7cbe9620a236efb2f9d4",
+        "last_update_time": "2015-01-20 15:14:31"
+    },
+    "com.netease.ldxy.wdj": {
+        "package": "com.netease.ldxy.wdj",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "dd344de825035c911ccdca24649bd9f0",
+        "last_update_time": "2015-01-20 15:14:31"
+    },
+    "com.apkfuns.lagou": {
+        "package": "com.apkfuns.lagou",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "d1199de52665ebe74ec3cbae37c0e1a6",
+        "last_update_time": "2015-05-25 17:03:00"
+    },
+    "com.justing.app": {
+        "package": "com.justing.app",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "135636302b609cf0393745bd040a65c5",
+        "last_update_time": "2016-03-16 19:41:34"
+    },
+    "com.yodo1.crossyRoad.WANDOUJIA_01": {
+        "package": "com.yodo1.crossyRoad.WANDOUJIA_01",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "0bdf317c24d532c8be54f646d5b0fca5",
+        "last_update_time": "2015-02-02 17:13:02"
+    },
+    "com.glu.dino.wdj": {
+        "package": "com.glu.dino.wdj",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "db8981d41d3806e49502db416eabf975",
+        "last_update_time": "2015-08-27 13:48:03"
+    },
+    "jp.co.hit_point.nekoatsume_hh": {
+        "package": "jp.co.hit_point.nekoatsume_hh",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "f7bc5ec3a8aab951f26a7197c6f4065d",
+        "last_update_time": "2015-08-27 13:48:03"
     }
 }
