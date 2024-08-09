@@ -13090,5 +13090,17 @@
         "file": "icon_provided_by_smartisan.png",
         "md5": "f7bc5ec3a8aab951f26a7197c6f4065d",
         "last_update_time": "2015-08-27 13:48:03"
+    },
+    "com.sevendosoft.everydayaccount": {
+        "package": "com.sevendosoft.everydayaccount",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "26766bf03f5463a199cfcbfb11c249dc",
+        "last_update_time": "2015-12-08 17:10:11"
+    },
+    "com.yinhan.hunter.yh": {
+        "package": "com.yinhan.hunter.yh",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "5db50a220e4b4c63131e8c01d86cddfc",
+        "last_update_time": "2015-09-29 13:54:40"
     }
 }

@@ -14796,5 +14796,23 @@
             "logo": "http://icon.smartisan.com/drawable/com.apkfuns.lagou/ic_launcher.png",
             "md5": "http://icon.smartisan.com/info/com.apkfuns.lagou/ic_launcher.xml"
         }
+    ],
+    "cn.com.qlwb.qiluyidian": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/cn.com.qlwb.qiluyidian/cn.com.qlwb.qiluyidian.png",
+            "md5": "http://icon.smartisan.com/info/cn.com.qlwb.qiluyidian/cn.com.qlwb.qiluyidian.xml"
+        }
+    ],
+    "com.sevendosoft.everydayaccount": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.sevendosoft.everydayaccount/appicon.png",
+            "md5": "http://icon.smartisan.com/info/com.sevendosoft.everydayaccount/appicon.xml"
+        }
+    ],
+    "com.yinhan.hunter.yh": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.yinhan.hunter.yh/icon.png",
+            "md5": "http://icon.smartisan.com/info/com.yinhan.hunter.yh/icon.xml"
+        }
     ]
 }
