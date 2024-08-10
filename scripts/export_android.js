@@ -43,6 +43,9 @@ for (let id in icons) {
     for (let i = icons[id].icons.length - 1; i >= 0; i--) {
         
         const icon = icons[id].icons[i];
+        if (icon.duplicated) {
+            continue;
+        }
         const iconFilename = (iconIndex == 1 ? iconFilenameBasic : `${iconFilenameBasic}_${iconIndex}`);
     
         const sourFilePath = `./${icon.filename}`;
