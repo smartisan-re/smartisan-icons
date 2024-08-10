@@ -35450,16 +35450,16 @@
         "name": "Chrome",
         "icons": [
             {
-                "md5": "73ddbe29171a5664fe9f2f49c3849f00",
-                "last_update_time": "2019-11-03 18:29:07",
-                "from": "api",
-                "filename": "icons/73ddbe29171a5664fe9f2f49c3849f00.png"
-            },
-            {
                 "md5": "4b9ca6f66accec1211887ce3fc2be457",
                 "last_update_time": "2019-10-30 21:54:04",
                 "from": "api",
                 "filename": "icons/4b9ca6f66accec1211887ce3fc2be457.png"
+            },
+            {
+                "md5": "73ddbe29171a5664fe9f2f49c3849f00",
+                "last_update_time": "2019-11-03 18:29:07",
+                "from": "api",
+                "filename": "icons/73ddbe29171a5664fe9f2f49c3849f00.png"
             },
             {
                 "md5": "55483f4e25003363b2a9150dd74ebdb6",
@@ -37432,7 +37432,7 @@
                 "last_update_time": "2017-04-18 17:36:04",
                 "from": "api",
                 "filename": "icons/2127f8b9ecc110a5e9c6a220be115b22.png"
-            },
+            }
         ]
     },
     "com.starbucks.cn": {
