@@ -18101,5 +18101,121 @@
         "activity": [
             "com.zplay.android.sdk.pay.ZplayActivity"
         ]
+    },
+    {
+        "id": "com.mm.wxdh",
+        "name": ""
+    },
+    {
+        "id": "com.fenbi.android.zqcy",
+        "name": ""
+    },
+    {
+        "id": "com.fenbi.android.yijian",
+        "name": ""
+    },
+    {
+        "id": "com.fenbi.android.flgw",
+        "name": ""
+    },
+    {
+        "id": "com.ez08.bendi",
+        "name": ""
+    },
+    {
+        "id": "com.dyj.lottery",
+        "name": ""
+    },
+    {
+        "id": "com.meizu.mzsnssyncservice",
+        "name": ""
+    },
+    {
+        "id": "com.htc.showme",
+        "name": ""
+    },
+    {
+        "id": "com.zeptolab.monsters.free.google",
+        "name": ""
+    },
+    {
+        "id": "com.sonyericsson.updatecenter",
+        "name": ""
+    },
+    {
+        "id": "com.obviousengine.seene.android.core",
+        "name": ""
+    },
+    {
+        "id": "net.mountainsheep.minigore2zombies",
+        "name": ""
+    },
+    {
+        "id": "com.hundsun.stockwinner.pazqhd",
+        "name": ""
+    },
+    {
+        "id": "net.qihoo.launcher.widget.nettraffic",
+        "name": ""
+    },
+    {
+        "id": "com.ubisoft.pop2",
+        "name": ""
+    },
+    {
+        "id": "com.ea.thesims3",
+        "name": ""
+    },
+    {
+        "id": "com.sinomaps.forbiddencity6",
+        "name": ""
+    },
+    {
+        "id": "sh.lilith.dgame.lemonfat",
+        "name": ""
+    },
+    {
+        "id": "org.cocos2d.fishingjoy3.wdj",
+        "name": ""
+    },
+    {
+        "id": "com.netease.ldxy.wdj",
+        "name": ""
+    },
+    {
+        "id": "com.mm.wxdhtan",
+        "name": ""
+    },
+    {
+        "id": "com.justing.app",
+        "name": ""
+    },
+    {
+        "id": "jp.co.hit_point.nekoatsume_hh",
+        "name": ""
+    },
+    {
+        "id": "com.yodo1.crossyRoad.WANDOUJIA_01",
+        "name": ""
+    },
+    {
+        "id": "com.glu.dino.wdj",
+        "name": ""
+    },
+    {
+        "id": "com.apkfuns.lagou",
+        "name": ""
+    },
+    {
+        "id": "cn.com.qlwb.qiluyidian",
+        "name": ""
+    },
+    {
+        "id": "com.sevendosoft.everydayaccount",
+        "name": ""
+    },
+    {
+        "id": "com.yinhan.hunter.yh",
+        "name": ""
     }
 ]
