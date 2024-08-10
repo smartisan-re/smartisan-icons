@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deduplication</title>
+
+    <style>
+        table {
+            border-collapse: collapse;
+        }
+
+        tr + tr {
+            border-top: 1px solid #ccc;
+        }
+
+        th {
+            text-align: start;
+            font-weight: normal;
+            max-width: 16rem;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        td {
+            img {
+                display: block;
+            }
+
+            .box-icon {
+                position: relative;
+
+                &.duplicated {
+                    filter: grayscale(1) opacity(0.5);
+                }
+
+                &.duplicated:hover {
+                    filter: grayscale(0) opacity(1);
+                }
+
+                .img-iconRef {
+                    position: absolute;
+                    inset: 0;
+                    opacity: 0;
+                }
+
+                &:hover .img-iconRef {
+                    opacity: 1;
+                }
+            }
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <table>
+            <tbody>
+    
+            </tbody>
+        </table>
+    </form>
+    
+
+    <script>
+        (async () => {
+            const icons = await (await fetch("../icons.json")).json();
+
+            for (const id in icons) {
+                const app = {
+                    id,
+                    ...icons[id]
+                };
+
+                document.querySelector("tbody").insertAdjacentHTML("beforeend", `
+                    <tr>
+                        <th>${app.name}<br />${app.id}</th>
+                        ${
+                            Array.from(app.icons).sort((a, b) => new Date(b.last_update_time) - new Date(a.last_update_time)).map((icon, index, icons) => {
+                                return `
+                                    <td>
+                                        <label>
+                                            <input type="radio" name="${app.id}" value="${app.id}/${icon.md5}" ${index == 0 ? "checked" : ""} />
+                                            <span>参考</span>
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" name="${app.id}" value="${app.id}/${icon.md5}" ${icon.duplicated ? "checked" : ""} />
+                                            <span>重复</span>
+                                        </label>
+
+                                        <div class="box-icon ${icon.duplicated ? 'duplicated' : ''}">    
+                                            <img class="img-icon" src="/${icon.filename}" width="128" height="128" loading="lazy" />
+                                            <img class="img-iconRef" src="/${icons[0].filename}" width="128" height="128" loading="lazy" />
+                                        </div>
+                                    </td>
+                                `
+                            }).join("")
+                        }
+                    </tr>
+                `);
+            }
+            
+            document.querySelector("form").addEventListener("change", (e) => {
+                if (e.target.type === "radio") {
+                    const img = e.target.closest("td").querySelector(".img-icon");
+                    
+                    e.target.closest("tr").querySelectorAll(".img-iconRef").forEach(imgRef => {                        
+                        imgRef.src = img.src
+                    });
+                }
+
+                if (e.target.type === "checkbox") {
+                   if (e.target.checked) {
+                        e.target.closest("td").querySelector(".box-icon").classList.add("duplicated");
+                        const [id, md5] = e.target.value.split("/");
+                        icons[id].icons.find(icon => icon.md5 === md5).duplicated = true;
+                    } else {
+                        e.target.closest("td").querySelector(".box-icon").classList.remove("duplicated");
+                        const [id, md5] = e.target.value.split("/");
+                        delete icons[id].icons.find(icon => icon.md5 === md5).duplicated;
+                    }
+
+                    console.log(icons);
+                    
+                }
+            })
+        })()
+    </script>
+</body>
+</html>
