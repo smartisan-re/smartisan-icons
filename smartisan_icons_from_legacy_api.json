@@ -13102,5 +13102,23 @@
         "file": "icon_provided_by_smartisan.png",
         "md5": "5db50a220e4b4c63131e8c01d86cddfc",
         "last_update_time": "2015-09-29 13:54:40"
+    },
+    "com.rovio.baba.kunlun.wdj": {
+        "package": "com.rovio.baba.kunlun.wdj",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "a7871e15c49c30eb370dcbcbd0d95714",
+        "last_update_time": "2015-12-25 18:53:37"
+    },
+    "com.cmic.mmnes": {
+        "package": "com.cmic.mmnes",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "c6439f728c5705d6e436e1e947887436",
+        "last_update_time": "2017-11-07 10:50:59"
+    },
+    "com.rovio.angrybirds.wdj": {
+        "package": "com.rovio.angrybirds.wdj",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "ff821444685e9012856ecc58073ef915",
+        "last_update_time": "2014-12-16 16:44:43"
     }
 }

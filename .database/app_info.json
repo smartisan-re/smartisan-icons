@@ -7887,7 +7887,8 @@
         "id": "com.outfit7.mytalkingangelafree",
         "name": "我的安吉拉",
         "activity": [
-            "com.outfit7.mytalkingangela.MyTalkingAngelaNativeActivity"
+            "com.outfit7.mytalkingangela.MyTalkingAngelaNativeActivity",
+            "com.outfit7.sabretooth.MainActivity"
         ]
     },
     {

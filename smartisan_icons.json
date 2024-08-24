@@ -14814,5 +14814,29 @@
             "logo": "http://icon.smartisan.com/drawable/com.yinhan.hunter.yh/icon.png",
             "md5": "http://icon.smartisan.com/info/com.yinhan.hunter.yh/icon.xml"
         }
+    ],
+    "com.rovio.baba.kunlun.wdj": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.rovio.baba.kunlun.wdj/com.rovio.baba.kunlun.wdj.png",
+            "md5": "http://icon.smartisan.com/info/com.rovio.baba.kunlun.wdj/com.rovio.baba.kunlun.wdj.xml"
+        }
+    ],
+    "com.cmic.mmnes": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.cmic.mmnes/com.cmic.mmnes.png",
+            "md5": "http://icon.smartisan.com/info/com.cmic.mmnes/com.cmic.mmnes.xml"
+        }
+    ],
+    "com.game.FarmGame2.wdj": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.game.FarmGame2.wdj/com.game.FarmGame2.wdj.png",
+            "md5": "http://icon.smartisan.com/info/com.game.FarmGame2.wdj/com.game.FarmGame2.wdj.xml"
+        }
+    ],
+    "com.rovio.angrybirds.wdj": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.rovio.angrybirds.wdj/icon.png",
+            "md5": "http://icon.smartisan.com/info/com.rovio.angrybirds.wdj/icon.xml"
+        }
     ]
 }
