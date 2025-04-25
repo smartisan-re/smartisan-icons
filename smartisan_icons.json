@@ -14838,5 +14838,23 @@
             "logo": "http://icon.smartisan.com/drawable/com.rovio.angrybirds.wdj/icon.png",
             "md5": "http://icon.smartisan.com/info/com.rovio.angrybirds.wdj/icon.xml"
         }
+    ],
+    "rca.rc.tvtaobao": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/rca.rc.tvtaobao/rca.rc.tvtaobao.png",
+            "md5": "http://icon.smartisan.com/info/rca.rc.tvtaobao/rca.rc.tvtaobao.xml"
+        }
+    ],
+    "cn.zepeto.main": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/cn.zepeto.main/cn.zepeto.main.png",
+            "md5": "http://icon.smartisan.com/info/cn.zepeto.main/cn.zepeto.main.xml"
+        }
+    ],
+    "com.lightsky.video": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.lightsky.video/com.lightsky.video.png",
+            "md5": "http://icon.smartisan.com/info/com.lightsky.video/com.lightsky.video.xml"
+        }
     ]
 }

@@ -13120,5 +13120,23 @@
         "file": "icon_provided_by_smartisan.png",
         "md5": "ff821444685e9012856ecc58073ef915",
         "last_update_time": "2014-12-16 16:44:43"
+    },
+    "rca.rc.tvtaobao": {
+        "package": "rca.rc.tvtaobao",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "970a08308b27e43ceffe0fbee4bfc35e",
+        "last_update_time": "2021-05-23 11:56:57"
+    },
+    "cn.zepeto.main": {
+        "package": "cn.zepeto.main",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "08b466da60a1e854560168cf070b92e0",
+        "last_update_time": "2019-10-30 21:54:04"
+    },
+    "com.lightsky.video": {
+        "package": "com.lightsky.video",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "2612d87495f919051d13d74bb853bf36",
+        "last_update_time": "2018-07-04 17:03:15"
     }
 }

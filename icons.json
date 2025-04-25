@@ -38763,5 +38763,38 @@
                 "filename": "icons/ff821444685e9012856ecc58073ef915.png"
             }
         ]
+    },
+    "rca.rc.tvtaobao": {
+        "name": "",
+        "icons": [
+            {
+                "md5": "970a08308b27e43ceffe0fbee4bfc35e",
+                "last_update_time": "2021-05-23 11:56:57",
+                "from": "api",
+                "filename": "icons/970a08308b27e43ceffe0fbee4bfc35e.png"
+            }
+        ]
+    },
+    "cn.zepeto.main": {
+        "name": "",
+        "icons": [
+            {
+                "md5": "08b466da60a1e854560168cf070b92e0",
+                "last_update_time": "2019-10-30 21:54:04",
+                "from": "api",
+                "filename": "icons/08b466da60a1e854560168cf070b92e0.png"
+            }
+        ]
+    },
+    "com.lightsky.video": {
+        "name": "",
+        "icons": [
+            {
+                "md5": "2612d87495f919051d13d74bb853bf36",
+                "last_update_time": "2018-07-04 17:03:15",
+                "from": "api",
+                "filename": "icons/2612d87495f919051d13d74bb853bf36.png"
+            }
+        ]
     }
 }
