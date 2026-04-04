@@ -18,6 +18,10 @@
             {
                 "filename": "com.smartisanos.appstore_4.png",
                 "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.appstore_old.png",
+                "comment": ""
             }
         ]
     },
@@ -53,6 +57,10 @@
             },
             {
                 "filename": "com.smartisanos.music_old.png",
+                "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.music_old_2.png",
                 "comment": ""
             }
         ]
@@ -91,7 +99,7 @@
             },
 
             {
-                "filename": "com.android.camera2_mi2.png",
+                "filename": "com.android.camera2_old.png",
                 "comment": ""
             }
         ]
@@ -195,6 +203,10 @@
             {
                 "filename": "com.smartisanos.clock_old.png",
                 "comment": ""
+            },
+            {
+                "filename": "com.smartisanos.clock_old_2.png",
+                "comment": ""
             }
         ]
     },
@@ -215,7 +227,7 @@
                 "comment": ""
             },
             {
-                "filename": "com.smartisanos.weather_extra.png",
+                "filename": "com.smartisanos.weather_old_2.png",
                 "comment": ""
             }
         ]
