@@ -662,12 +662,12 @@
             }
         ]
     },
-    "com.smartisanos.desktop": {
+    "com.smartisanos.launcher": {
         "name": "桌面",
         "comment": "",
         "icons": [
             {
-                "filename": "com.smartisanos.desktop.png",
+                "filename": "com.smartisanos.launcher.png",
                 "comment": ""
             }
         ]
