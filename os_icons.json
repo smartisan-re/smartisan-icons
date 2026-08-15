@@ -272,6 +272,16 @@
             }
         ]
     },
+    "com.smartisanos.voice": {
+        "name": "语音搜索服务",
+        "comment": "",
+        "icons": [
+            {
+                "filename": "com.smartisanos.voice.png",
+                "comment": ""
+            }
+        ]
+    },
     "com.smartisanos.ideapills": {
         "name": "闪念胶囊",
         "comment": "",
