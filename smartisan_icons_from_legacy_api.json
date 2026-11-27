@@ -13138,5 +13138,47 @@
         "file": "icon_provided_by_smartisan.png",
         "md5": "2612d87495f919051d13d74bb853bf36",
         "last_update_time": "2018-07-04 17:03:15"
+    },
+    "com.popcap.pvz2qq": {
+        "package": "com.popcap.pvz2qq",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "782be9f22c3f55b69450e3f6c42a90ff",
+        "last_update_time": "2015-09-29 13:54:40"
+    },
+    "com.tencent.karaoketv": {
+        "package": "com.tencent.karaoketv",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "343f54c5f242d9e2086774c04da3d93c",
+        "last_update_time": "2021-05-23 11:56:57"
+    },
+    "com.voibook.voicebook": {
+        "package": "com.voibook.voicebook",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "001dca248743c68dcf54319448100dcc",
+        "last_update_time": "2019-10-30 21:54:04"
+    },
+    "jianshu.io.app": {
+        "package": "jianshu.io.app",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "e27e603a87351f9d0d7e819ff775ad47",
+        "last_update_time": "2014-12-16 16:44:43"
+    },
+    "com.dota2everything.moon": {
+        "package": "com.dota2everything.moon",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "aeeab4ce82ae44392fbdf425a4a5193d",
+        "last_update_time": "2015-08-27 13:48:03"
+    },
+    "com.mtvndy.oscuraandroid": {
+        "package": "com.mtvndy.oscuraandroid",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "5c1a7c865137caf8e06fe3f5cad232e8",
+        "last_update_time": "2015-03-02 18:15:07"
+    },
+    "com.meizu.flyme.usetips": {
+        "package": "com.meizu.flyme.usetips",
+        "file": "icon_provided_by_smartisan.png",
+        "md5": "26e00f9883c6d7e2edfef25b11c997a7",
+        "last_update_time": "2015-12-28 12:01:14"
     }
 }

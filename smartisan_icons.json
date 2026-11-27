@@ -14856,5 +14856,47 @@
             "logo": "http://icon.smartisan.com/drawable/com.lightsky.video/com.lightsky.video.png",
             "md5": "http://icon.smartisan.com/info/com.lightsky.video/com.lightsky.video.xml"
         }
+    ],
+    "com.tencent.karaoketv": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.tencent.karaoketv/com.tencent.karaoketv.png",
+            "md5": "http://icon.smartisan.com/info/com.tencent.karaoketv/com.tencent.karaoketv.xml"
+        }
+    ],
+    "com.voibook.voicebook": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.voibook.voicebook/com.voibook.voicebook.png",
+            "md5": "http://icon.smartisan.com/info/com.voibook.voicebook/com.voibook.voicebook.xml"
+        }
+    ],
+    "jianshu.io.app": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/jianshu.io.app/ic_launcher.png",
+            "md5": "http://icon.smartisan.com/info/jianshu.io.app/ic_launcher.xml"
+        }
+    ],
+    "com.popcap.pvz2qq": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.popcap.pvz2qq/ic_launcher.png",
+            "md5": "http://icon.smartisan.com/info/com.popcap.pvz2qq/ic_launcher.xml"
+        }
+    ],
+    "com.mtvndy.oscuraandroid": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.mtvndy.oscuraandroid/app_icon.png",
+            "md5": "http://icon.smartisan.com/info/com.mtvndy.oscuraandroid/app_icon.xml"
+        }
+    ],
+    "com.dota2everything.moon": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.dota2everything.moon/dota2_logo.png",
+            "md5": "http://icon.smartisan.com/info/com.dota2everything.moon/dota2_logo.xml"
+        }
+    ],
+    "com.meizu.flyme.usetips": [
+        {
+            "logo": "http://icon.smartisan.com/drawable/com.meizu.flyme.usetips/icon_provided_by_smartisan.png",
+            "md5": "http://icon.smartisan.com/info/com.meizu.flyme.usetips/icon_provided_by_smartisan.xml"
+        }
     ]
 }

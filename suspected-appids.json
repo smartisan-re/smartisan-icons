@@ -1,0 +1,35 @@
+{
+  "CreateXEngine.Launcher.wandoujia": [
+    "CreateXEngine.Launcher_wandoujia"
+  ],
+  "Doit.im": [
+    "com.flextao.doit.android",
+    "im.doit.android",
+    "im.doit.pro"
+  ],
+  "com.RunnerGames.game.JewelsDeluxe.AD": [
+    "com.RunnerGames.game.JewelsDeluxe_AD"
+  ],
+  "com.baidu.wallpaperex": [
+    "com.baidu.wallpaper"
+  ],
+  "com.groupon.dev": [
+    "com.gaopeng",
+    "com.groupon"
+  ],
+  "com.hjclass.mobile": [
+    "com.hjclass_mobile"
+  ],
+  "com.ifttt.iftttgood": [
+    "com.ifttt.ifttt"
+  ],
+  "com.kgkj.zc.fkmm": [
+    "com.kgkj.zc_fkmm"
+  ],
+  "com.soundcloud.androids": [
+    "com.soundcloud.android"
+  ],
+  "com.yodo1.ctr2.WANDOUJIA.01": [
+    "com.yodo1.ctr2.WANDOUJIA_01"
+  ]
+}

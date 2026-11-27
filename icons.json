@@ -35315,16 +35315,16 @@
         "name": "球球大作战",
         "icons": [
             {
-                "md5": "63504fca47393172507024d4ba32e393",
-                "last_update_time": "2019-11-03 18:29:07",
-                "from": "api",
-                "filename": "icons/63504fca47393172507024d4ba32e393.png"
-            },
-            {
                 "md5": "eefed749063b997c443d68b717bb4228",
                 "last_update_time": "2019-10-30 21:54:04",
                 "from": "api",
                 "filename": "icons/eefed749063b997c443d68b717bb4228.png"
+            },
+            {
+                "md5": "63504fca47393172507024d4ba32e393",
+                "last_update_time": "2019-11-03 18:29:07",
+                "from": "api",
+                "filename": "icons/63504fca47393172507024d4ba32e393.png"
             }
         ]
     },
@@ -38284,6 +38284,12 @@
         "name": "简书",
         "icons": [
             {
+                "md5": "e27e603a87351f9d0d7e819ff775ad47",
+                "last_update_time": "2014-12-16 16:44:43",
+                "from": "api_legacy",
+                "filename": "icons/e27e603a87351f9d0d7e819ff775ad47.png"
+            },
+            {
                 "filename": "icons_t1-1.1.0-2014092818/jianshu_io_app_icon.png",
                 "md5": "c10b52df978bb210b209eedaf51c955e",
                 "last_update_time": "2014-09-28 18:00:00",
@@ -38794,6 +38800,72 @@
                 "last_update_time": "2018-07-04 17:03:15",
                 "from": "api",
                 "filename": "icons/2612d87495f919051d13d74bb853bf36.png"
+            }
+        ]
+    },
+    "com.tencent.karaoketv": {
+        "name": "全民K歌 TV版",
+        "icons": [
+            {
+                "md5": "343f54c5f242d9e2086774c04da3d93c",
+                "last_update_time": "2021-05-23 11:56:57",
+                "from": "api",
+                "filename": "icons/343f54c5f242d9e2086774c04da3d93c.png"
+            }
+        ]
+    },
+    "com.voibook.voicebook": {
+        "name": "音书",
+        "icons": [
+            {
+                "md5": "001dca248743c68dcf54319448100dcc",
+                "last_update_time": "2019-10-30 21:54:04",
+                "from": "api",
+                "filename": "icons/001dca248743c68dcf54319448100dcc.png"
+            }
+        ]
+    },
+    "com.popcap.pvz2qq": {
+        "name": "植物大战僵尸2腾讯版",
+        "icons": [
+            {
+                "md5": "782be9f22c3f55b69450e3f6c42a90ff",
+                "last_update_time": "2015-09-29 13:54:40",
+                "from": "api",
+                "filename": "icons/782be9f22c3f55b69450e3f6c42a90ff.png"
+            }
+        ]
+    },
+    "com.mtvndy.oscuraandroid": {
+        "name": "天堂边境",
+        "icons": [
+            {
+                "md5": "5c1a7c865137caf8e06fe3f5cad232e8",
+                "last_update_time": "2015-03-02 18:15:07",
+                "from": "api",
+                "filename": "icons/5c1a7c865137caf8e06fe3f5cad232e8.png"
+            }
+        ]
+    },
+    "com.dota2everything.moon": {
+        "name": "完美DOTA2",
+        "icons": [
+            {
+                "md5": "aeeab4ce82ae44392fbdf425a4a5193d",
+                "last_update_time": "2015-08-27 13:48:03",
+                "from": "api",
+                "filename": "icons/aeeab4ce82ae44392fbdf425a4a5193d.png"
+            }
+        ]
+    },
+    "com.meizu.flyme.usetips": {
+        "name": "使用攻略",
+        "icons": [
+            {
+                "md5": "26e00f9883c6d7e2edfef25b11c997a7",
+                "last_update_time": "2015-12-28 12:01:14",
+                "from": "api",
+                "filename": "icons/26e00f9883c6d7e2edfef25b11c997a7.png"
             }
         ]
     }
