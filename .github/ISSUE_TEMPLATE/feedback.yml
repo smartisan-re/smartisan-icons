@@ -1,0 +1,18 @@
+name: 新建问题
+description: 填写标题和问题描述。
+body:
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: 提交前须知
+      options:
+        - label: 锤子科技的手机业务已经停止，今后也不会再有新的官方重绘图标。本项目仅收集和整理已有的图标，不接受新图标申请。
+          required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 请描述你的问题。
+    validations:
+      required: true
