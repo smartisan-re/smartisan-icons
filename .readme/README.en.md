@@ -83,3 +83,9 @@ Smartisan Replay is a series of projects dedicated to recreating and preserving 
 
 - [Smartisan Replay for Jailbroken iOS ↗](https://github.com/smartisan-re/smartisan-replay-ios-jailbreak) brings Smartisan icons and Lock Screen styles to jailbroken iOS devices.
   ![Smartisan Replay icon theme and Lock Screen styles for jailbroken iOS](./assets/smartisan-replay-for-jailbreak-en.webp)
+
+## Copyright Notice
+
+This project aims to collect, organize, and preserve Smartisan OS icons.
+
+Copyright and other rights in the collected icons remain with their respective owners. This project grants no license to use these icons.

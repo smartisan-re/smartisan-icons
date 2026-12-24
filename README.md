@@ -83,3 +83,9 @@ Smartisan Replay 包含一系列锤子科技复刻、归档计划。除了本项
 
 - [iOS 越狱主题 ↗](https://github.com/smartisan-re/smartisan-replay-ios-jailbreak)，包含图标主题和锁屏样式
   ![Smartisan Replay iOS 越狱主题](./.readme/assets/smartisan-replay-for-jailbreak-cn.webp)
+
+## 版权声明
+
+本项目旨在收集、整理和保存 Smartisan OS 的图标。
+
+所收录图标的版权及其他相关权利归各自权利人所有。本项目不对这些图标授予任何许可。
