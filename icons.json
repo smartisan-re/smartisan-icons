@@ -3591,17 +3591,6 @@
             }
         ]
     },
-    "com.smartisan.mms": {
-        "name": "锤子短信",
-        "icons": [
-            {
-                "md5": "a4804890825504e99e746b07b7be3769",
-                "last_update_time": "2015-12-28 13:23:39",
-                "from": "api",
-                "filename": "icons/a4804890825504e99e746b07b7be3769.png"
-            }
-        ]
-    },
     "com.smartisan.email": {
         "name": "锤子邮件",
         "icons": [
@@ -3621,17 +3610,6 @@
                 "last_update_time": "2015-12-28 13:23:39",
                 "from": "api",
                 "filename": "icons/21dcb49d3291b70593a6a5e7c29d5112.png"
-            }
-        ]
-    },
-    "com.smartisan.contacts": {
-        "name": "电话",
-        "icons": [
-            {
-                "md5": "64be6316341139804c4601d33ed44958",
-                "last_update_time": "2015-12-28 13:23:39",
-                "from": "api",
-                "filename": "icons/64be6316341139804c4601d33ed44958.png"
             }
         ]
     },
@@ -9264,7 +9242,8 @@
                 "md5": "d741a39509dde3f74389de1aab9ae82e",
                 "last_update_time": "2014-12-16 16:44:43",
                 "from": "api",
-                "filename": "icons/d741a39509dde3f74389de1aab9ae82e.png"
+                "filename": "icons/d741a39509dde3f74389de1aab9ae82e.png",
+                "duplicated": true
             },
             {
                 "md5": "90e56267b69b612d975f99cc647f11e7",
@@ -10361,7 +10340,8 @@
                 "md5": "1af06fba7d7cb8bf712e9874f2259e5b",
                 "filename": "icons_t1-1.3.2-2014123015/com_yahoo_mobile_client_android_screen_icon.png",
                 "from": "rom_t1-1.3.2-2014123015",
-                "last_update_time": "2014-12-30 15:00:00"
+                "last_update_time": "2014-12-30 15:00:00",
+                "duplicated": true
             },
             {
                 "md5": "58094ca77e542d27c919a78eae4f0365",
@@ -15891,7 +15871,8 @@
                 "md5": "06e22ae75c5aad573c442d69a68d36fd",
                 "last_update_time": "2014-12-16 16:44:43",
                 "from": "api",
-                "filename": "icons/06e22ae75c5aad573c442d69a68d36fd.png"
+                "filename": "icons/06e22ae75c5aad573c442d69a68d36fd.png",
+                "duplicated": true
             },
             {
                 "md5": "7426798219726d7f410483631f7799ad",
@@ -21539,7 +21520,8 @@
                 "md5": "117bef500f7acfcc78634279cc9be6d1",
                 "last_update_time": "2014-12-16 16:44:43",
                 "from": "api",
-                "filename": "icons/117bef500f7acfcc78634279cc9be6d1.png"
+                "filename": "icons/117bef500f7acfcc78634279cc9be6d1.png",
+                "duplicated": true
             },
             {
                 "md5": "6ac3970ea3e648a1391a176e9f153ce7",
@@ -23457,7 +23439,8 @@
                 "md5": "eb9d4620314dc3e8be10259d7c2332c2",
                 "filename": "icons_t1-1.3.2-2014123015/com_hupu_shihuo_icon.png",
                 "from": "rom_t1-1.3.2-2014123015",
-                "last_update_time": "2014-12-30 15:00:00"
+                "last_update_time": "2014-12-30 15:00:00",
+                "duplicated": true
             },
             {
                 "md5": "fe61d2b9375969155e27cb3199dae36c",
@@ -23644,7 +23627,8 @@
                 "md5": "254bd06679f34a6964fe7ee1899d2667",
                 "last_update_time": "2014-12-16 16:44:43",
                 "from": "api",
-                "filename": "icons/254bd06679f34a6964fe7ee1899d2667.png"
+                "filename": "icons/254bd06679f34a6964fe7ee1899d2667.png",
+                "duplicated": true
             },
             {
                 "md5": "e6ca64a571d857f3a9f87644c43c9e64",
@@ -24551,7 +24535,8 @@
                 "md5": "3e5362d503c6aa0ae86e4a665ac2978a",
                 "filename": "icons_t1-1.3.2-2014123015/com_google_samples_apps_cardboarddemo_icon.png",
                 "from": "rom_t1-1.3.2-2014123015",
-                "last_update_time": "2014-12-30 15:00:00"
+                "last_update_time": "2014-12-30 15:00:00",
+                "duplicated": true
             },
             {
                 "md5": "ac5e2781250fc5ed92dcece196df88c1",
@@ -25885,7 +25870,8 @@
                 "md5": "e8de3215b7b6121ab23e25d03a182c03",
                 "last_update_time": "2014-12-16 16:44:43",
                 "from": "api",
-                "filename": "icons/e8de3215b7b6121ab23e25d03a182c03.png"
+                "filename": "icons/e8de3215b7b6121ab23e25d03a182c03.png",
+                "duplicated": true
             },
             {
                 "md5": "aa94a2a6ed0f1004b487a14a6f6a2efa",
@@ -26443,7 +26429,8 @@
                 "md5": "5687ee44425125a47a68969976630cf0",
                 "last_update_time": "2014-12-16 16:44:43",
                 "from": "api",
-                "filename": "icons/5687ee44425125a47a68969976630cf0.png"
+                "filename": "icons/5687ee44425125a47a68969976630cf0.png",
+                "duplicated": true
             },
             {
                 "md5": "bf284621ee9eda40f7775b6c6ad7a052",
@@ -31801,7 +31788,7 @@
         ]
     },
     "com.aircrunch.shopalerts": {
-        "name": "Shopular: Hot Deals &#38; Coupons",
+        "name": "Shopular: Hot Deals & Coupons",
         "icons": [
             {
                 "md5": "cd03cf36cc73259664b01ed93050e093",
@@ -38287,7 +38274,8 @@
                 "md5": "e27e603a87351f9d0d7e819ff775ad47",
                 "last_update_time": "2014-12-16 16:44:43",
                 "from": "api_legacy",
-                "filename": "icons/e27e603a87351f9d0d7e819ff775ad47.png"
+                "filename": "icons/e27e603a87351f9d0d7e819ff775ad47.png",
+                "duplicated": true
             },
             {
                 "filename": "icons_t1-1.1.0-2014092818/jianshu_io_app_icon.png",
@@ -38456,7 +38444,7 @@
         "icons": [
             {
                 "md5": "fd837774ff1b818f5dd27a99bdc51ec0",
-                "last_update_time": "2015-01-20 15:14:31\n",
+                "last_update_time": "2015-01-20 15:14:31",
                 "from": "api_legacy",
                 "filename": "icons/fd837774ff1b818f5dd27a99bdc51ec0.png"
             }
